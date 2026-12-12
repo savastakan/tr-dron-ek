@@ -1,0 +1,50 @@
+# Python & sanal ortam
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+tmp/
+
+# Büyük derlem ve yeniden üretilebilir sentetik eğitim kümeleri
+veri/derlem/wikipedia/
+veri/derlem/wiki_on.txt
+veri/derlem/onegitim_*.npy
+veri/egitim2/
+veri/egitim3/
+veri/egitim4/
+
+# Büyük GPU kontrol noktaları, öğretmen logitleri ve eğitim günlükleri
+calisma/*
+!calisma/onay/
+calisma/onay/*
+!calisma/onay/sonuc.json
+!calisma/onay2/
+calisma/onay2/*
+!calisma/onay2/sonuc_onay2.json
+!calisma/onay3/
+calisma/onay3/*
+!calisma/onay3/sonuc_onay3.json
+!calisma/tur4/
+calisma/tur4/*
+!calisma/tur4/mcu/
+calisma/tur4/mcu/*
+!calisma/tur4/mcu/v4_bpe_t0.tdk
+!calisma/tur4/mcu/v4_ek2_t0.tdk
+!calisma/tur4/mcu/mcu_rapor.json
+
+# SITL derlenmiş ikili ve geçici koşu dizinleri
+sitl/arducopter
+sitl/calisma/
+
+# LaTeX ara derleme dosyaları (PDF ve kaynaklar korunur)
+makale/*.aux
+makale/*.bbl
+makale/*.blg
+makale/*.fdb_latexmk
+makale/*.fls
+makale/*.log
+makale/*.out
+makale/*.synctex.gz
+makale/*.toc

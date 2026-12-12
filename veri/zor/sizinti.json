@@ -1,0 +1,84 @@
+{
+ "kalip_ayrik": {
+  "birebir": [],
+  "normal_birebir": [],
+  "sayi_maskeli": [],
+  "ortak_yer_alan": [],
+  "metinde_yer_adi": {},
+  "pilot_kalibini_kullanan_oge": 0,
+  "kume_ici_tekrar": 0,
+  "tek_uyeli_cift": 0,
+  "jaccard_ustu_sayi": 2,
+  "jaccard_ornek": [
+   [
+    0.84,
+    "dron fotograf cekeceksin",
+    "dron fotograf ceksin"
+   ],
+   [
+    0.825,
+    "simdi <SAYI> metre yukselmiyor musun",
+    "simdi <SAYI> metre yukseliyor musun"
+   ]
+  ]
+ },
+ "gurultu": {
+  "birebir": [],
+  "normal_birebir": [],
+  "sayi_maskeli": [],
+  "ortak_yer_alan": [],
+  "metinde_yer_adi": {},
+  "pilot_kalibini_kullanan_oge": 1104,
+  "kume_ici_tekrar": 0,
+  "tek_uyeli_cift": 300,
+  "jaccard_ustu_sayi": 2,
+  "jaccard_ornek": [
+   [
+    0.822,
+    "inis yapinca video kaydini baslat lutfen",
+    "lutfen inis yapinca video kaydini baslat"
+   ],
+   [
+    0.804,
+    "hizini saniyede <SAYI> metreye ayarla lutfen",
+    "hizini saniyede <SAYI> metreye ayarla"
+   ]
+  ]
+ },
+ "bozuk_ek": {
+  "birebir": [],
+  "normal_birebir": [],
+  "sayi_maskeli": [],
+  "ortak_yer_alan": [],
+  "metinde_yer_adi": {},
+  "pilot_kalibini_kullanan_oge": 229,
+  "kume_ici_tekrar": 0,
+  "tek_uyeli_cift": 229,
+  "jaccard_ustu_sayi": 0,
+  "jaccard_ornek": []
+ },
+ "uzun": {
+  "birebir": [],
+  "normal_birebir": [],
+  "sayi_maskeli": [],
+  "ortak_yer_alan": [],
+  "metinde_yer_adi": {},
+  "pilot_kalibini_kullanan_oge": 0,
+  "kume_ici_tekrar": 0,
+  "tek_uyeli_cift": 0,
+  "jaccard_ustu_sayi": 0,
+  "jaccard_ornek": []
+ },
+ "yeni_sozcuk": {
+  "birebir": [],
+  "normal_birebir": [],
+  "sayi_maskeli": [],
+  "ortak_yer_alan": [],
+  "metinde_yer_adi": {},
+  "pilot_kalibini_kullanan_oge": 720,
+  "kume_ici_tekrar": 0,
+  "tek_uyeli_cift": 0,
+  "jaccard_ustu_sayi": 0,
+  "jaccard_ornek": []
+ }
+}

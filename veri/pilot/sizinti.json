@@ -1,0 +1,46 @@
+{
+ "egitim-test": {
+  "birebir": [],
+  "normal_birebir": [],
+  "sayi_maskeli": [],
+  "ortak_sablon": [],
+  "ortak_yer_alan": [],
+  "metinde_yer_adi": {},
+  "test_ozel_esanlam_sizan": [],
+  "jaccard_ustu_sayi": 3,
+  "jaccard_ornek": [
+   [
+    0.822,
+    "tamam hizini saniyede <SAYI> metreye ayarla",
+    "hizini saniyede <SAYI> metreye ayarla"
+   ],
+   [
+    0.822,
+    "inis yapinca video kaydini baslat lutfen",
+    "lutfen inis yapinca video kaydini baslat"
+   ],
+   [
+    0.804,
+    "hizini saniyede <SAYI> metreye ayarla lutfen",
+    "hizini saniyede <SAYI> metreye ayarla"
+   ]
+  ]
+ },
+ "gelistirme-test": {
+  "birebir": [],
+  "normal_birebir": [],
+  "sayi_maskeli": [],
+  "ortak_sablon": [],
+  "ortak_yer_alan": [],
+  "metinde_yer_adi": {},
+  "test_ozel_esanlam_sizan": [],
+  "jaccard_ustu_sayi": 0,
+  "jaccard_ornek": []
+ },
+ "egitim-gelistirme": {
+  "birebir": [],
+  "ortak_sablon": [],
+  "ortak_yer_alan": []
+ },
+ "bolunmus_cift": []
+}

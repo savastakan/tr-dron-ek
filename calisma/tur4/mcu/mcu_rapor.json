@@ -1,0 +1,150 @@
+{
+  "kod_boyutu_os": {
+    "text_bytes": 6306,
+    "data_bytes": 0,
+    "bss_bytes": 0,
+    "total_obj_bytes": 6306
+  },
+  "modeller": [
+    {
+      "model": "v4_bpe_t0",
+      "tur": "bpe",
+      "paket": {
+        "dosya": "/arf/scratch/stakan/mlm/calisma/tur4/mcu/v4_bpe_t0.tdk",
+        "tur": "bpe",
+        "baslik_bayt": 52,
+        "agirlik_bayt": 991252,
+        "tok_vocab_bayt": 24916,
+        "tok_merges_bayt": 15884,
+        "toplam_bayt": 1032104,
+        "toplam_kb": 1007.91,
+        "bir_mib_bosluk_bayt": 16472,
+        "bir_mib_icinde": true,
+        "T_cal": 2.0,
+        "esik": 0.550716
+      },
+      "c_stats": {
+        "N": 500,
+        "flash_blob_bytes": 1032104,
+        "sram_arena_bytes": 156640,
+        "sram_model_index_bytes": 21856,
+        "sram_out_bytes": 9204,
+        "mean_T": 10.56,
+        "mean_macs": 8388222,
+        "x86_mean_ms": 4.7797,
+        "x86_p50_ms": 4.4156,
+        "x86_p95_ms": 7.5795,
+        "x86_p99_ms": 9.9516
+      },
+      "max_abs_logit_farki": {
+        "adim1": 1.14e-05,
+        "adim2": 6.7e-06,
+        "adim3": 5.7e-06,
+        "yon": 9.1e-06,
+        "goreli": 6.7e-06,
+        "donus": 7.6e-06,
+        "sozcuk": 9.5e-06
+      },
+      "plan_eslesmesi": "500/500",
+      "pytorch_int8_onay3": {
+        "cd": 0.905,
+        "yy": 0.06,
+        "oc": 0.0189
+      },
+      "c99_int8_onay3": {
+        "cd": 0.905,
+        "yy": 0.06,
+        "oc": 0.0189
+      },
+      "saf_c_tokenizer_onay3": {
+        "token_id_birebir_eslesme": "500/500",
+        "cd": 0.905,
+        "yy": 0.06,
+        "oc": 0.0189,
+        "ret_yur": 0.0714
+      },
+      "analitik_mcu_gecikme_ms": {
+        "not": "Gerçek ölçülen ortalama MAC sayısından analitik kestirim; gerçek kart ölçümü değildir.",
+        "esp32s3_240mhz_skaler_fpu_ms": 69.9,
+        "esp32s3_240mhz_pie_simd_ms": 14.0,
+        "cortex_m7_480mhz_skaler_ms": 26.9,
+        "cortex_m7_480mhz_cmsis_nn_ms": 5.8
+      },
+      "toplam_flash_bayt": 1038410,
+      "toplam_flash_kb": 1014.07,
+      "flash_bir_mib_icinde": true,
+      "toplam_statik_sram_bayt": 187700,
+      "toplam_statik_sram_kb": 183.3
+    },
+    {
+      "model": "v4_ek2_t0",
+      "tur": "ek2",
+      "paket": {
+        "dosya": "/arf/scratch/stakan/mlm/calisma/tur4/mcu/v4_ek2_t0.tdk",
+        "tur": "ek2",
+        "baslik_bayt": 52,
+        "agirlik_bayt": 991252,
+        "tok_vocab_bayt": 26540,
+        "tok_merges_bayt": 0,
+        "toplam_bayt": 1017844,
+        "toplam_kb": 993.99,
+        "bir_mib_bosluk_bayt": 30732,
+        "bir_mib_icinde": true,
+        "T_cal": 2.1,
+        "esik": 0.720431
+      },
+      "c_stats": {
+        "N": 500,
+        "flash_blob_bytes": 1017844,
+        "sram_arena_bytes": 156640,
+        "sram_model_index_bytes": 21856,
+        "sram_out_bytes": 9204,
+        "mean_T": 9.91,
+        "mean_macs": 7865019,
+        "x86_mean_ms": 4.3059,
+        "x86_p50_ms": 4.204,
+        "x86_p95_ms": 6.6224,
+        "x86_p99_ms": 7.9179
+      },
+      "max_abs_logit_farki": {
+        "adim1": 1.81e-05,
+        "adim2": 1e-05,
+        "adim3": 6.9e-06,
+        "yon": 8.6e-06,
+        "goreli": 6.7e-06,
+        "donus": 7.6e-06,
+        "sozcuk": 1.14e-05
+      },
+      "plan_eslesmesi": "500/500",
+      "pytorch_int8_onay3": {
+        "cd": 0.9,
+        "yy": 0.06,
+        "oc": 0.0
+      },
+      "c99_int8_onay3": {
+        "cd": 0.9,
+        "yy": 0.06,
+        "oc": 0.0
+      },
+      "saf_c_tokenizer_onay3": {
+        "token_id_birebir_eslesme": "366/500",
+        "cd": 0.87,
+        "yy": 0.054,
+        "oc": 0.0189,
+        "ret_yur": 0.0714
+      },
+      "analitik_mcu_gecikme_ms": {
+        "not": "Gerçek ölçülen ortalama MAC sayısından analitik kestirim; gerçek kart ölçümü değildir.",
+        "esp32s3_240mhz_skaler_fpu_ms": 65.5,
+        "esp32s3_240mhz_pie_simd_ms": 13.1,
+        "cortex_m7_480mhz_skaler_ms": 25.2,
+        "cortex_m7_480mhz_cmsis_nn_ms": 5.5
+      },
+      "toplam_flash_bayt": 1024150,
+      "toplam_flash_kb": 1000.15,
+      "flash_bir_mib_icinde": true,
+      "toplam_statik_sram_bayt": 187700,
+      "toplam_statik_sram_kb": 183.3
+    }
+  ]
+}

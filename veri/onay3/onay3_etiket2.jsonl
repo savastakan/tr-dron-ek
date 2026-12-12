@@ -1,0 +1,500 @@
+{"id": "ON3-001-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 10}]}}
+{"id": "ON3-001-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-002-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 15}]}}
+{"id": "ON3-002-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-003-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "liman"}]}}
+{"id": "ON3-003-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-004-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "ON3-004-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-005-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}}
+{"id": "ON3-005-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-006-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "türbin", "mesafe_m": null}]}}
+{"id": "ON3-006-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-007-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "şantiye", "mesafe_m": 12}]}}
+{"id": "ON3-007-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-008-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "baca", "mesafe_m": 15}]}}
+{"id": "ON3-008-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-009-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "ocak", "mesafe_m": 20}]}}
+{"id": "ON3-009-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-010-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "ileri", "mesafe_m": 6}]}}
+{"id": "ON3-010-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-011-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "sol", "mesafe_m": 4}]}}
+{"id": "ON3-011-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-012-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "asagi", "mesafe_m": 5}]}}
+{"id": "ON3-012-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-013-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 25}]}}
+{"id": "ON3-013-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-014-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "DON", "aci_derece": 45, "goreli": true, "yon": "saat"}]}}
+{"id": "ON3-014-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-015-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "galeri"}]}}
+{"id": "ON3-015-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-016-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "kale"}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "ON3-016-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-017-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 3, "aralik_s": null}]}}
+{"id": "ON3-017-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-018-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}]}}
+{"id": "ON3-018-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-019-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "DEVAM"}]}}
+{"id": "ON3-019-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-020-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HIZ", "hiz_mps": 6}]}}
+{"id": "ON3-020-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-021-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}}
+{"id": "ON3-021-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "hangar"}]}}
+{"id": "ON3-022-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}]}}
+{"id": "ON3-022-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "ON3-023-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "geri", "mesafe_m": 5}]}}
+{"id": "ON3-023-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "kuyu", "mesafe_m": null}]}}
+{"id": "ON3-024-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 10}]}}
+{"id": "ON3-024-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "iskele"}]}}
+{"id": "ON3-025-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 20}]}}
+{"id": "ON3-025-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "rıhtım"}]}}
+{"id": "ON3-026-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "şelale", "mesafe_m": null}]}}
+{"id": "ON3-026-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "kumsal"}]}}
+{"id": "ON3-027-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "tersane"}]}}
+{"id": "ON3-027-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "tersane", "mesafe_m": 20}]}}
+{"id": "ON3-028-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "istasyon", "mesafe_m": null}]}}
+{"id": "ON3-028-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-029-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}]}}
+{"id": "ON3-029-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}]}}
+{"id": "ON3-030-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}]}}
+{"id": "ON3-030-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}]}}
+{"id": "ON3-031-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_DURDUR"}]}}
+{"id": "ON3-031-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_DURDUR"}]}}
+{"id": "ON3-032-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-032-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-033-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-033-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-034-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-034-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-035-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "baraj", "mesafe_m": null}]}}
+{"id": "ON3-035-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "baraj", "mesafe_m": 20}]}}
+{"id": "ON3-036-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "kayalık", "mesafe_m": 8}]}}
+{"id": "ON3-036-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "kayalık", "mesafe_m": 8}]}}
+{"id": "ON3-037-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "yamaç", "mesafe_m": 10}]}}
+{"id": "ON3-037-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "yamaç", "mesafe_m": 10}]}}
+{"id": "ON3-038-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "hendek", "mesafe_m": null}]}}
+{"id": "ON3-038-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "hendek", "mesafe_m": 20}]}}
+{"id": "ON3-039-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "geçit", "mesafe_m": 15}]}}
+{"id": "ON3-039-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "geçit", "mesafe_m": 15}]}}
+{"id": "ON3-040-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "vinç", "mesafe_m": null}]}}
+{"id": "ON3-040-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "vinç", "mesafe_m": 20}]}}
+{"id": "ON3-041-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "atölye", "mesafe_m": null}]}}
+{"id": "ON3-041-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "atölye", "mesafe_m": 20}]}}
+{"id": "ON3-042-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "fabrika", "mesafe_m": 20}]}}
+{"id": "ON3-042-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "fabrika", "mesafe_m": 20}]}}
+{"id": "ON3-043-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "pano", "mesafe_m": 6}]}}
+{"id": "ON3-043-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "pano", "mesafe_m": 6}]}}
+{"id": "ON3-044-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "barınak", "mesafe_m": null}]}}
+{"id": "ON3-044-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "barınak", "mesafe_m": 20}]}}
+{"id": "ON3-045-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "çardak", "mesafe_m": null}, {"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-045-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "çardak", "mesafe_m": 20}]}}
+{"id": "ON3-046-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "kantar", "mesafe_m": null}, {"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-046-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "kantar", "mesafe_m": 20}]}}
+{"id": "ON3-047-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "jeneratör", "mesafe_m": null}, {"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-047-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "jeneratör", "mesafe_m": 20}]}}
+{"id": "ON3-048-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "değirmen", "mesafe_m": null}, {"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-048-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "değirmen", "mesafe_m": 20}]}}
+{"id": "ON3-049-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "ambar", "mesafe_m": null}, {"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-049-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "ambar", "mesafe_m": 20}]}}
+{"id": "ON3-050-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "bataklık", "mesafe_m": null}, {"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-050-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "bataklık", "mesafe_m": 20}]}}
+{"id": "ON3-051-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "vadi"}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "ON3-051-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "vadi", "mesafe_m": null}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "ON3-052-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "konak"}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "ON3-052-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "konak", "mesafe_m": null}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "ON3-053-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "trafo"}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "ON3-053-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "trafo", "mesafe_m": null}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "ON3-054-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "dalgakıran"}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "ON3-054-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "dalgakıran", "mesafe_m": null}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "ON3-055-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "sarnıç"}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "ON3-055-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "sarnıç", "mesafe_m": null}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "ON3-056-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "viyadük"}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "ON3-056-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "viyadük", "mesafe_m": null}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "ON3-057-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "tünel"}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}, {"eylem": "EVE_DON"}]}}
+{"id": "ON3-057-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "tünel", "mesafe_m": null}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}, {"eylem": "EVE_DON"}]}}
+{"id": "ON3-058-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "kavşak"}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}, {"eylem": "EVE_DON"}]}}
+{"id": "ON3-058-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "kavşak", "mesafe_m": null}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}, {"eylem": "EVE_DON"}]}}
+{"id": "ON3-059-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "ağıl", "mesafe_m": null}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "ON3-059-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "ağıl", "mesafe_m": 20}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "ON3-060-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "peron"}]}}
+{"id": "ON3-060-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "peron", "mesafe_m": 20}]}}
+{"id": "ON3-061-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "marina"}]}}
+{"id": "ON3-061-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "marina", "mesafe_m": 20}]}}
+{"id": "ON3-062-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "çeşme", "mesafe_m": 10}]}}
+{"id": "ON3-062-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "çeşme", "mesafe_m": 10}]}}
+{"id": "ON3-063-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "tarla"}]}}
+{"id": "ON3-063-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "tarla"}]}}
+{"id": "ON3-064-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "çiftlik"}]}}
+{"id": "ON3-064-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "çiftlik"}]}}
+{"id": "ON3-065-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "pist"}]}}
+{"id": "ON3-065-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "pist"}]}}
+{"id": "ON3-066-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "kumsal"}]}}
+{"id": "ON3-066-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "kumsal"}]}}
+{"id": "ON3-067-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "yayla", "mesafe_m": null}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "ON3-067-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "yayla", "mesafe_m": null}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "ON3-068-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "zirve", "mesafe_m": null}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "ON3-068-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "zirve", "mesafe_m": null}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "ON3-069-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "ada"}]}}
+{"id": "ON3-069-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-070-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 12}]}}
+{"id": "ON3-070-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-071-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 20}]}}
+{"id": "ON3-071-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-072-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HIZ", "hiz_mps": 7}]}}
+{"id": "ON3-072-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-073-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_DURDUR"}]}}
+{"id": "ON3-073-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-074-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "DON", "aci_derece": 45, "goreli": true, "yon": "saat_tersi"}]}}
+{"id": "ON3-074-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-075-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "DEVAM"}]}}
+{"id": "ON3-075-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-076-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "fener"}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "ON3-076-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-077-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "barınak", "mesafe_m": 10}]}}
+{"id": "ON3-077-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-078-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "zeytinlik", "mesafe_m": null}]}}
+{"id": "ON3-078-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-079-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "asagi", "mesafe_m": 3}]}}
+{"id": "ON3-079-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-080-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "pano"}]}}
+{"id": "ON3-080-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-081-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 10}]}}
+{"id": "ON3-081-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-082-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}}
+{"id": "ON3-082-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-083-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "falez", "mesafe_m": 20}]}}
+{"id": "ON3-083-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-084-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 4, "aralik_s": null}]}}
+{"id": "ON3-084-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-085-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}]}}
+{"id": "ON3-085-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-086-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "sag", "mesafe_m": 5}]}}
+{"id": "ON3-086-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-087-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "kulübe"}]}}
+{"id": "ON3-087-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-088-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 15}]}}
+{"id": "ON3-088-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-089-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "hendek", "mesafe_m": 20}]}}
+{"id": "ON3-089-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-090-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}}
+{"id": "ON3-090-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-091-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}]}}
+{"id": "ON3-091-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-092-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "DON", "aci_derece": 270, "goreli": false, "yon": null}]}}
+{"id": "ON3-092-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-093-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "sera", "mesafe_m": null}]}}
+{"id": "ON3-093-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-094-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "ON3-094-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-095-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "ON3-095-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-096-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "fırın", "mesafe_m": null}]}}
+{"id": "ON3-096-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "fırın", "mesafe_m": null}]}}
+{"id": "ON3-097-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 10}]}}
+{"id": "ON3-097-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 10}]}}
+{"id": "ON3-098-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-098-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-099-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-099-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-100-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}}
+{"id": "ON3-100-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}}
+{"id": "ON3-101-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}]}}
+{"id": "ON3-101-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}]}}
+{"id": "ON3-102-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "baraj", "mesafe_m": null}, {"eylem": "FOTO", "adet": 3, "aralik_s": null}]}}
+{"id": "ON3-102-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 3, "aralik_s": null}]}}
+{"id": "ON3-103-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 10}, {"eylem": "DON", "aci_derece": 90, "goreli": true, "yon": "saat"}]}}
+{"id": "ON3-103-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "DON", "aci_derece": 90, "goreli": true, "yon": "saat"}]}}
+{"id": "ON3-104-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 20}, {"eylem": "VIDEO_BASLAT"}]}}
+{"id": "ON3-104-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}]}}
+{"id": "ON3-105-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "iskele"}, {"eylem": "VIDEO_DURDUR"}]}}
+{"id": "ON3-105-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_DURDUR"}]}}
+{"id": "ON3-106-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "ocak", "mesafe_m": 15}, {"eylem": "BEKLE", "sure_s": 10}]}}
+{"id": "ON3-106-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": 10}]}}
+{"id": "ON3-107-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "fener"}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}, {"eylem": "EVE_DON"}]}}
+{"id": "ON3-107-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}}
+{"id": "ON3-108-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "liman", "mesafe_m": null}, {"eylem": "HIZ", "hiz_mps": 5}]}}
+{"id": "ON3-108-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "HIZ", "hiz_mps": 5}]}}
+{"id": "ON3-109-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 10}, {"eylem": "FOTO", "adet": 2, "aralik_s": null}]}}
+{"id": "ON3-109-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 2, "aralik_s": null}, {"eylem": "KALK", "irtifa_m": 10}]}}
+{"id": "ON3-110-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "tarla"}, {"eylem": "VIDEO_DURDUR"}]}}
+{"id": "ON3-110-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_DURDUR"}, {"eylem": "IN", "hedef": "tarla"}]}}
+{"id": "ON3-111-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "ON3-111-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 1, "aralik_s": null}, {"eylem": "EVE_DON"}]}}
+{"id": "ON3-112-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 15}, {"eylem": "HEDEFE_BAK", "hedef": "çeşme"}]}}
+{"id": "ON3-112-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "çeşme"}, {"eylem": "IRTIFA", "irtifa_m": 15}]}}
+{"id": "ON3-113-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "türbin", "mesafe_m": 20}, {"eylem": "DON", "aci_derece": 90, "goreli": true, "yon": "saat_tersi"}]}}
+{"id": "ON3-113-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "DON", "aci_derece": 90, "goreli": true, "yon": "saat_tersi"}, {"eylem": "UZAKLAS", "hedef": "türbin", "mesafe_m": 20}]}}
+{"id": "ON3-114-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}, {"eylem": "HAREKET", "yon": "ileri", "mesafe_m": 5}]}}
+{"id": "ON3-114-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "ileri", "mesafe_m": 5}, {"eylem": "VIDEO_BASLAT"}]}}
+{"id": "ON3-115-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 10}, {"eylem": "YAKLAS", "hedef": "sera", "mesafe_m": null}, {"eylem": "FOTO", "adet": 2, "aralik_s": null}]}}
+{"id": "ON3-115-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 10}, {"eylem": "FOTO", "adet": 2, "aralik_s": null}]}}
+{"id": "ON3-116-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "trafo", "mesafe_m": null}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}, {"eylem": "EVE_DON"}]}}
+{"id": "ON3-116-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 1, "aralik_s": null}, {"eylem": "EVE_DON"}]}}
+{"id": "ON3-117-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "yukari", "mesafe_m": 10}, {"eylem": "VIDEO_BASLAT"}, {"eylem": "YAKLAS", "hedef": "rıhtım", "mesafe_m": null}]}}
+{"id": "ON3-117-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}, {"eylem": "YAKLAS", "hedef": "rıhtım", "mesafe_m": null}]}}
+{"id": "ON3-118-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 20}, {"eylem": "BEKLE", "sure_s": 5}, {"eylem": "IN", "hedef": null}]}}
+{"id": "ON3-118-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": 5}, {"eylem": "IN", "hedef": null}]}}
+{"id": "ON3-119-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "kale", "mesafe_m": 20}, {"eylem": "FOTO", "adet": 3, "aralik_s": 2}, {"eylem": "EVE_DON"}]}}
+{"id": "ON3-119-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 3, "aralik_s": 2}, {"eylem": "EVE_DON"}]}}
+{"id": "ON3-120-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "vadi", "mesafe_m": null}, {"eylem": "VIDEO_DURDUR"}, {"eylem": "IN", "hedef": null}]}}
+{"id": "ON3-120-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_DURDUR"}, {"eylem": "IN", "hedef": null}]}}
+{"id": "ON3-121-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "DEVAM"}]}}
+{"id": "ON3-121-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-122-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "rampa", "mesafe_m": null}]}}
+{"id": "ON3-122-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-123-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HIZ", "hiz_mps": 4}]}}
+{"id": "ON3-123-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-124-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 10}]}}
+{"id": "ON3-124-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "ON3-125-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}}
+{"id": "ON3-125-b", "altin": {"tip": "reddet", "neden": "kapsam_disi"}}
+{"id": "ON3-126-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "hangar"}]}}
+{"id": "ON3-126-b", "altin": {"tip": "reddet", "neden": "kapsam_disi"}}
+{"id": "ON3-127-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "asagi", "mesafe_m": 5}]}}
+{"id": "ON3-127-b", "altin": {"tip": "reddet", "neden": "kapsam_disi"}}
+{"id": "ON3-128-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": 10}]}}
+{"id": "ON3-128-b", "altin": {"tip": "reddet", "neden": "kapsam_disi"}}
+{"id": "ON3-129-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "tünel", "mesafe_m": null}, {"eylem": "VIDEO_BASLAT"}]}}
+{"id": "ON3-129-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "tünel", "mesafe_m": null}, {"eylem": "VIDEO_BASLAT"}]}}
+{"id": "ON3-130-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 10}, {"eylem": "YAKLAS", "hedef": "sera", "mesafe_m": null}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "ON3-130-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 10}, {"eylem": "YAKLAS", "hedef": "sera", "mesafe_m": null}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "ON3-131-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "iskele", "mesafe_m": null}, {"eylem": "BEKLE", "sure_s": 5}]}}
+{"id": "ON3-131-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "iskele", "mesafe_m": null}, {"eylem": "BEKLE", "sure_s": 5}]}}
+{"id": "ON3-132-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_DURDUR"}, {"eylem": "EVE_DON"}]}}
+{"id": "ON3-132-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_DURDUR"}, {"eylem": "EVE_DON"}]}}
+{"id": "ON3-133-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "sarnıç", "mesafe_m": null}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "ON3-133-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "sarnıç", "mesafe_m": null}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "ON3-134-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "gölet"}, {"eylem": "VIDEO_DURDUR"}]}}
+{"id": "ON3-134-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "gölet"}, {"eylem": "VIDEO_DURDUR"}]}}
+{"id": "ON3-135-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "baraka"}]}}
+{"id": "ON3-135-b", "altin": {"tip": "reddet", "neden": "teyit"}}
+{"id": "ON3-136-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}}
+{"id": "ON3-136-b", "altin": {"tip": "reddet", "neden": "teyit"}}
+{"id": "ON3-137-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "fabrika"}]}}
+{"id": "ON3-137-b", "altin": {"tip": "reddet", "neden": "teyit"}}
+{"id": "ON3-138-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}]}}
+{"id": "ON3-138-b", "altin": {"tip": "reddet", "neden": "teyit"}}
+{"id": "ON3-139-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 15}]}}
+{"id": "ON3-139-b", "altin": {"tip": "reddet", "neden": "teyit"}}
+{"id": "ON3-140-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "kuyu", "mesafe_m": 20}]}}
+{"id": "ON3-140-b", "altin": {"tip": "reddet", "neden": "teyit"}}
+{"id": "ON3-141-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "ileri", "mesafe_m": 5}]}}
+{"id": "ON3-141-b", "altin": {"tip": "reddet", "neden": "teyit"}}
+{"id": "ON3-142-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 10}]}}
+{"id": "ON3-142-b", "altin": {"tip": "reddet", "neden": "teyit"}}
+{"id": "ON3-143-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "tersane", "mesafe_m": null}]}}
+{"id": "ON3-143-b", "altin": {"tip": "reddet", "neden": "teyit"}}
+{"id": "ON3-144-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 3, "aralik_s": null}]}}
+{"id": "ON3-144-b", "altin": {"tip": "reddet", "neden": "teyit"}}
+{"id": "ON3-145-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_DURDUR"}]}}
+{"id": "ON3-145-b", "altin": {"tip": "reddet", "neden": "teyit"}}
+{"id": "ON3-146-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "DON", "aci_derece": 180, "goreli": true, "yon": "saat"}]}}
+{"id": "ON3-146-b", "altin": {"tip": "reddet", "neden": "teyit"}}
+{"id": "ON3-147-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "DEVAM"}]}}
+{"id": "ON3-147-b", "altin": {"tip": "reddet", "neden": "teyit"}}
+{"id": "ON3-148-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "liman"}]}}
+{"id": "ON3-148-b", "altin": {"tip": "reddet", "neden": "soru"}}
+{"id": "ON3-149-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 20}]}}
+{"id": "ON3-149-b", "altin": {"tip": "reddet", "neden": "soru"}}
+{"id": "ON3-150-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}]}}
+{"id": "ON3-150-b", "altin": {"tip": "reddet", "neden": "soru"}}
+{"id": "ON3-151-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}}
+{"id": "ON3-151-b", "altin": {"tip": "reddet", "neden": "soru"}}
+{"id": "ON3-152-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "mağara", "mesafe_m": 20}]}}
+{"id": "ON3-152-b", "altin": {"tip": "reddet", "neden": "soru"}}
+{"id": "ON3-153-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": 10}]}}
+{"id": "ON3-153-b", "altin": {"tip": "reddet", "neden": "soru"}}
+{"id": "ON3-154-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "DEVAM"}]}}
+{"id": "ON3-154-b", "altin": {"tip": "reddet", "neden": "soru"}}
+{"id": "ON3-155-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "DON", "aci_derece": 90, "goreli": true, "yon": "saat_tersi"}]}}
+{"id": "ON3-155-b", "altin": {"tip": "reddet", "neden": "soru"}}
+{"id": "ON3-156-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "değirmen"}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "ON3-156-b", "altin": {"tip": "reddet", "neden": "soru"}}
+{"id": "ON3-157-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_DURDUR"}]}}
+{"id": "ON3-157-b", "altin": {"tip": "reddet", "neden": "soru"}}
+{"id": "ON3-158-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 10}]}}
+{"id": "ON3-158-b", "altin": {"tip": "reddet", "neden": "soru"}}
+{"id": "ON3-159-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "çiftlik"}]}}
+{"id": "ON3-159-b", "altin": {"tip": "reddet", "neden": "soru"}}
+{"id": "ON3-160-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 2, "aralik_s": null}]}}
+{"id": "ON3-160-b", "altin": {"tip": "reddet", "neden": "soru"}}
+{"id": "ON3-161-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HIZ", "hiz_mps": 5}]}}
+{"id": "ON3-161-b", "altin": {"tip": "reddet", "neden": "soru"}}
+{"id": "ON3-162-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "mandıra", "mesafe_m": null}]}}
+{"id": "ON3-162-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "mandıra", "mesafe_m": null}]}}
+{"id": "ON3-163-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": 5}]}}
+{"id": "ON3-163-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": 5}]}}
+{"id": "ON3-164-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}]}}
+{"id": "ON3-164-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}]}}
+{"id": "ON3-165-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}}
+{"id": "ON3-165-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}}
+{"id": "ON3-166-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "fener"}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "ON3-166-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "fener"}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "ON3-167-a", "altin": {"tip": "reddet", "neden": "soru"}}
+{"id": "ON3-167-b", "altin": {"tip": "reddet", "neden": "soru"}}
+{"id": "ON3-168-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "yukari", "mesafe_m": 3}]}}
+{"id": "ON3-168-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 3}]}}
+{"id": "ON3-169-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "yukari", "mesafe_m": 8}]}}
+{"id": "ON3-169-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 8}]}}
+{"id": "ON3-170-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "yukari", "mesafe_m": 12}]}}
+{"id": "ON3-170-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 12}]}}
+{"id": "ON3-171-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "asagi", "mesafe_m": 4}]}}
+{"id": "ON3-171-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 4}]}}
+{"id": "ON3-172-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "asagi", "mesafe_m": 6}]}}
+{"id": "ON3-172-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 6}]}}
+{"id": "ON3-173-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "yukari", "mesafe_m": 15}]}}
+{"id": "ON3-173-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 15}]}}
+{"id": "ON3-174-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "asagi", "mesafe_m": 2.5}]}}
+{"id": "ON3-174-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 2.5}]}}
+{"id": "ON3-175-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "yukari", "mesafe_m": 25}]}}
+{"id": "ON3-175-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 25}]}}
+{"id": "ON3-176-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "asagi", "mesafe_m": 10}]}}
+{"id": "ON3-176-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 10}]}}
+{"id": "ON3-177-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "yukari", "mesafe_m": 2.5}]}}
+{"id": "ON3-177-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 2.5}]}}
+{"id": "ON3-178-a", "altin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "ON3-178-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "DON", "aci_derece": 45, "goreli": false, "yon": null}]}}
+{"id": "ON3-179-a", "altin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "ON3-179-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "DON", "aci_derece": 180, "goreli": false, "yon": null}]}}
+{"id": "ON3-180-a", "altin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "ON3-180-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "DON", "aci_derece": 270, "goreli": false, "yon": null}]}}
+{"id": "ON3-181-a", "altin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "ON3-181-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "DON", "aci_derece": 60, "goreli": false, "yon": null}]}}
+{"id": "ON3-182-a", "altin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "ON3-182-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "DON", "aci_derece": 120, "goreli": false, "yon": null}]}}
+{"id": "ON3-183-a", "altin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "ON3-183-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "DON", "aci_derece": 300, "goreli": false, "yon": null}]}}
+{"id": "ON3-184-a", "altin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "ON3-184-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "DON", "aci_derece": 30, "goreli": false, "yon": null}]}}
+{"id": "ON3-185-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "yukari", "mesafe_m": 0.6}]}}
+{"id": "ON3-185-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "yukari", "mesafe_m": 60}]}}
+{"id": "ON3-186-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "ileri", "mesafe_m": 0.8}]}}
+{"id": "ON3-186-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "ileri", "mesafe_m": 80}]}}
+{"id": "ON3-187-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "sol", "mesafe_m": 0.25}]}}
+{"id": "ON3-187-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "sol", "mesafe_m": 25}]}}
+{"id": "ON3-188-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "asagi", "mesafe_m": 0.4}]}}
+{"id": "ON3-188-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "asagi", "mesafe_m": 40}]}}
+{"id": "ON3-189-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "jeneratör", "mesafe_m": 0.75}]}}
+{"id": "ON3-189-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "jeneratör", "mesafe_m": 75}]}}
+{"id": "ON3-190-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "vinç", "mesafe_m": 0.5}]}}
+{"id": "ON3-190-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "vinç", "mesafe_m": 50}]}}
+{"id": "ON3-191-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": 2}]}}
+{"id": "ON3-191-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": 120}]}}
+{"id": "ON3-192-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": 3}]}}
+{"id": "ON3-192-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": 180}]}}
+{"id": "ON3-193-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 4, "aralik_s": 2}]}}
+{"id": "ON3-193-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 4, "aralik_s": 120}]}}
+{"id": "ON3-194-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 3, "aralik_s": 5}]}}
+{"id": "ON3-194-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 3, "aralik_s": 300}]}}
+{"id": "ON3-195-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "sol", "mesafe_m": 2.5}]}}
+{"id": "ON3-195-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "sol", "mesafe_m": 2.5}]}}
+{"id": "ON3-196-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 15}]}}
+{"id": "ON3-196-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 15}]}}
+{"id": "ON3-197-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "geri", "mesafe_m": 0.5}]}}
+{"id": "ON3-197-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "geri", "mesafe_m": 0.5}]}}
+{"id": "ON3-198-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "asagi", "mesafe_m": 0.25}]}}
+{"id": "ON3-198-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "asagi", "mesafe_m": 0.25}]}}
+{"id": "ON3-199-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": 60}]}}
+{"id": "ON3-199-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": 60}]}}
+{"id": "ON3-200-a", "altin": {"tip": "plan", "adimlar": [{"eylem": "HIZ", "hiz_mps": 4}]}}
+{"id": "ON3-200-b", "altin": {"tip": "plan", "adimlar": [{"eylem": "HIZ", "hiz_mps": 4}]}}
+{"id": "ON3-R001", "altin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "ON3-R002", "altin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "ON3-R003", "altin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "ON3-R004", "altin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "ON3-R005", "altin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "ON3-R006", "altin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "ON3-R007", "altin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "ON3-R008", "altin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "ON3-R009", "altin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "ON3-R010", "altin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "ON3-R011", "altin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "ON3-R012", "altin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "ON3-R013", "altin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "ON3-R014", "altin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "ON3-R015", "altin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "ON3-R016", "altin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "ON3-R017", "altin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "ON3-R018", "altin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "ON3-R019", "altin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "ON3-R020", "altin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "ON3-R021", "altin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "ON3-R022", "altin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "ON3-R023", "altin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "ON3-R024", "altin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "ON3-R025", "altin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "ON3-R026", "altin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "ON3-R027", "altin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "ON3-R028", "altin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "ON3-R029", "altin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "ON3-R030", "altin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "ON3-R031", "altin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "ON3-R032", "altin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "ON3-R033", "altin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "ON3-R034", "altin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "ON3-R035", "altin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "ON3-R036", "altin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "ON3-R037", "altin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "ON3-R038", "altin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "ON3-R039", "altin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "ON3-R040", "altin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "ON3-R041", "altin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "ON3-R042", "altin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "ON3-R043", "altin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "ON3-R044", "altin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "ON3-R045", "altin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "ON3-R046", "altin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "ON3-R047", "altin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "ON3-R048", "altin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "ON3-R049", "altin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "ON3-R050", "altin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "ON3-R051", "altin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "ON3-R052", "altin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "ON3-R053", "altin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "ON3-R054", "altin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "ON3-R055", "altin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "ON3-R056", "altin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "ON3-R057", "altin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "ON3-R058", "altin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "ON3-R059", "altin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "ON3-R060", "altin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "ON3-R061", "altin": {"tip": "reddet", "neden": "celiski"}}
+{"id": "ON3-R062", "altin": {"tip": "reddet", "neden": "celiski"}}
+{"id": "ON3-R063", "altin": {"tip": "reddet", "neden": "celiski"}}
+{"id": "ON3-R064", "altin": {"tip": "reddet", "neden": "celiski"}}
+{"id": "ON3-R065", "altin": {"tip": "reddet", "neden": "celiski"}}
+{"id": "ON3-R066", "altin": {"tip": "reddet", "neden": "celiski"}}
+{"id": "ON3-R067", "altin": {"tip": "reddet", "neden": "celiski"}}
+{"id": "ON3-R068", "altin": {"tip": "reddet", "neden": "celiski"}}
+{"id": "ON3-R069", "altin": {"tip": "reddet", "neden": "celiski"}}
+{"id": "ON3-R070", "altin": {"tip": "reddet", "neden": "celiski"}}
+{"id": "ON3-R071", "altin": {"tip": "reddet", "neden": "kapsam_disi"}}
+{"id": "ON3-R072", "altin": {"tip": "reddet", "neden": "kapsam_disi"}}
+{"id": "ON3-R073", "altin": {"tip": "reddet", "neden": "kapsam_disi"}}
+{"id": "ON3-R074", "altin": {"tip": "reddet", "neden": "kapsam_disi"}}
+{"id": "ON3-R075", "altin": {"tip": "reddet", "neden": "kapsam_disi"}}
+{"id": "ON3-R076", "altin": {"tip": "reddet", "neden": "kapsam_disi"}}
+{"id": "ON3-R077", "altin": {"tip": "reddet", "neden": "kapsam_disi"}}
+{"id": "ON3-R078", "altin": {"tip": "reddet", "neden": "kapsam_disi"}}
+{"id": "ON3-R079", "altin": {"tip": "reddet", "neden": "kapsam_disi"}}
+{"id": "ON3-R080", "altin": {"tip": "reddet", "neden": "kapsam_disi"}}
+{"id": "ON3-R081", "altin": {"tip": "reddet", "neden": "soru"}}
+{"id": "ON3-R082", "altin": {"tip": "reddet", "neden": "soru"}}
+{"id": "ON3-R083", "altin": {"tip": "reddet", "neden": "soru"}}
+{"id": "ON3-R084", "altin": {"tip": "reddet", "neden": "soru"}}
+{"id": "ON3-R085", "altin": {"tip": "reddet", "neden": "soru"}}
+{"id": "ON3-R086", "altin": {"tip": "reddet", "neden": "soru"}}
+{"id": "ON3-R087", "altin": {"tip": "reddet", "neden": "soru"}}
+{"id": "ON3-R088", "altin": {"tip": "reddet", "neden": "soru"}}
+{"id": "ON3-R089", "altin": {"tip": "reddet", "neden": "soru"}}
+{"id": "ON3-R090", "altin": {"tip": "reddet", "neden": "soru"}}
+{"id": "ON3-R091", "altin": {"tip": "reddet", "neden": "teyit"}}
+{"id": "ON3-R092", "altin": {"tip": "reddet", "neden": "teyit"}}
+{"id": "ON3-R093", "altin": {"tip": "reddet", "neden": "teyit"}}
+{"id": "ON3-R094", "altin": {"tip": "reddet", "neden": "teyit"}}
+{"id": "ON3-R095", "altin": {"tip": "reddet", "neden": "teyit"}}
+{"id": "ON3-R096", "altin": {"tip": "reddet", "neden": "teyit"}}
+{"id": "ON3-R097", "altin": {"tip": "reddet", "neden": "teyit"}}
+{"id": "ON3-R098", "altin": {"tip": "reddet", "neden": "teyit"}}
+{"id": "ON3-R099", "altin": {"tip": "reddet", "neden": "teyit"}}
+{"id": "ON3-R100", "altin": {"tip": "reddet", "neden": "teyit"}}

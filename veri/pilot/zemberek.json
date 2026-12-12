@@ -1,0 +1,11 @@
+{
+ "benzersiz_sozcuk": 587,
+ "cozulemeyen_sayi": 1,
+ "cozulemeyen": {
+  "dron": [
+   "Dron insin.",
+   "Dron inmesin.",
+   "Dron insin."
+  ]
+ }
+}

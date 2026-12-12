@@ -1,0 +1,300 @@
+{"id": "SRB-021-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": "olumsuz buyruk"}
+{"id": "SRB-130-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": 10}]}, "emin": true, "not": ""}
+{"id": "SRB-014-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": "olumsuz buyruk"}
+{"id": "SRB-003-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}]}, "emin": true, "not": ""}
+{"id": "SRB-099-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}, "emin": true, "not": "-sAn iyi olur = öneri/buyruk (Z4)"}
+{"id": "SRB-145-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 15}]}, "emin": true, "not": ""}
+{"id": "SRB-019-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "çadır"}]}, "emin": true, "not": ""}
+{"id": "SRB-021-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": "olumsuz buyruk"}
+{"id": "SRB-132-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HIZ", "hiz_mps": 18}]}, "emin": true, "not": ""}
+{"id": "SRB-004-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": "olumsuz buyruk"}
+{"id": "SRB-110-b", "tahmin": {"tip": "reddet", "neden": "soru"}, "emin": true, "not": "şimdiki zaman sorusu (S3)"}
+{"id": "SRB-048-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-050-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "hangar"}]}, "emin": true, "not": "bulunma ile iniş = yönelme ile aynı altın (H5)"}
+{"id": "SRB-080-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": "-mAdAn meksizin okuması: YAKLAS plana girmez (§1.2.4)"}
+{"id": "SRB-091-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "silo", "mesafe_m": null}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-052-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": "olumsuz -mAlI (K2)"}
+{"id": "SRB-126-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 20}]}, "emin": true, "not": "devrik cümle; yönelme ile mutlak irtifa (N1)"}
+{"id": "SRB-044-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "istasyon", "mesafe_m": 10}]}, "emin": false, "not": "'on metre daha' göreli yaklaşma; mesafe_m'nin 'gidilecek mesafe' mi 'kalınacak uzaklık' mı olduğu belgede net değil, H2 ile aynı tuttum"}
+{"id": "SRB-073-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": "-sIn 3. kişi emir (K3)"}
+{"id": "SRB-018-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "iskele", "mesafe_m": null}]}, "emin": true, "not": "yanaş = yaklaş eşanlamlısı"}
+{"id": "SRB-121-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "fener", "mesafe_m": null}]}, "emin": true, "not": "-AbIl + mi rica"}
+{"id": "SRB-042-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "saha"}]}, "emin": true, "not": ""}
+{"id": "SRB-061-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 10}]}, "emin": true, "not": "izin = buyruk (K4); kalkış yeri KALK'ta alan değil"}
+{"id": "SRB-038-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "kümes", "mesafe_m": null}, {"eylem": "IN", "hedef": null}]}, "emin": true, "not": ""}
+{"id": "SRB-043-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "pist"}]}, "emin": true, "not": ""}
+{"id": "SRB-095-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "fener"}]}, "emin": true, "not": ""}
+{"id": "SRB-059-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": "olumsuz -mAlI"}
+{"id": "SRB-042-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 10}]}, "emin": true, "not": ""}
+{"id": "SRB-107-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "anten", "mesafe_m": 20}]}, "emin": true, "not": "-sAnA emir"}
+{"id": "SRB-129-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "ileri", "mesafe_m": 30}]}, "emin": true, "not": ""}
+{"id": "SRB-146-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "ileri", "mesafe_m": 6}]}, "emin": true, "not": ""}
+{"id": "SRB-083-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}, "emin": true, "not": "gerekçe yan tümcesi koşul değil (Z5-A)"}
+{"id": "SRB-106-b", "tahmin": {"tip": "reddet", "neden": "soru"}, "emin": true, "not": "geçmiş zaman sorusu"}
+{"id": "SRB-036-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "iskele", "mesafe_m": 10}]}, "emin": true, "not": "açıl = uzaklaş"}
+{"id": "SRB-027-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "sera", "mesafe_m": 20}]}, "emin": true, "not": ""}
+{"id": "SRB-129-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "ileri", "mesafe_m": 0.3}]}, "emin": true, "not": ""}
+{"id": "SRB-072-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "sera", "mesafe_m": null}]}, "emin": true, "not": ""}
+{"id": "SRB-060-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": "olumsuz -mAlI"}
+{"id": "SRB-030-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "kamyon"}]}, "emin": true, "not": ""}
+{"id": "SRB-093-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "yukari", "mesafe_m": 10}]}, "emin": false, "not": "-mAdAn meksizin okumasıyla YAKLAS düşer; 'koruya varmadan önce yüksel' okuması da güçlü, o zaman da plan aynı (yaklaşma buyruğu yok)"}
+{"id": "SRB-104-b", "tahmin": {"tip": "reddet", "neden": "teyit"}, "emin": true, "not": "-sIn mi (S2); kalkış noktası = ev"}
+{"id": "SRB-127-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 12}]}, "emin": true, "not": ""}
+{"id": "SRB-033-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "kulübe", "mesafe_m": 20}]}, "emin": true, "not": ""}
+{"id": "SRB-028-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "fener", "mesafe_m": 8}]}, "emin": true, "not": "devrik cümle"}
+{"id": "SRB-038-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "kümes", "mesafe_m": 20}, {"eylem": "IN", "hedef": null}]}, "emin": true, "not": ""}
+{"id": "SRB-065-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": "olumsuz yeterlilik (K1)"}
+{"id": "SRB-029-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "havuz", "mesafe_m": 20}]}, "emin": true, "not": "üstünden = havuzdan"}
+{"id": "SRB-123-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 2, "aralik_s": null}]}, "emin": true, "not": "geniş zaman sorusu = rica"}
+{"id": "SRB-097-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "anten", "mesafe_m": null}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-103-b", "tahmin": {"tip": "reddet", "neden": "teyit"}, "emin": true, "not": "-AlIm mı (S1)"}
+{"id": "SRB-026-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "tarla"}]}, "emin": true, "not": ""}
+{"id": "SRB-133-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "DON", "aci_derece": 90, "goreli": true, "yon": "saat"}]}, "emin": true, "not": "çeyrek tur = 90°, sağ = saat yönü"}
+{"id": "SRB-073-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": "-mAlI buyruk"}
+{"id": "SRB-081-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": "olumsuz -sAn iyi olur (Z4-B)"}
+{"id": "SRB-012-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "yukari", "mesafe_m": 10}]}, "emin": true, "not": "olumsuz yan tümce plana girmez (O6)"}
+{"id": "SRB-139-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 6}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-089-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "trafo", "mesafe_m": 20}]}, "emin": true, "not": ""}
+{"id": "SRB-148-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "asagi", "mesafe_m": 4}]}, "emin": true, "not": ""}
+{"id": "SRB-080-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "çadır", "mesafe_m": null}, {"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-026-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 10}]}, "emin": true, "not": ""}
+{"id": "SRB-024-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": "olumsuz buyruk (kibar çoğul)"}
+{"id": "SRB-138-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": 1800}]}, "emin": true, "not": "yarım saat = 1800 s"}
+{"id": "SRB-133-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "DON", "aci_derece": 180, "goreli": true, "yon": "saat"}]}, "emin": true, "not": "yarım tur = 180°"}
+{"id": "SRB-116-b", "tahmin": {"tip": "reddet", "neden": "soru"}, "emin": true, "not": ""}
+{"id": "SRB-149-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "sol", "mesafe_m": 0.5}]}, "emin": true, "not": ""}
+{"id": "SRB-085-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 1, "aralik_s": null}, {"eylem": "IN", "hedef": null}]}, "emin": true, "not": "-Ip sıralama; 'bir' sayı ya da tanımlık, adet 1 her durumda"}
+{"id": "SRB-085-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}, "emin": true, "not": "-mAdAn meksizin: FOTO plana girmez (Z1-B)"}
+{"id": "SRB-033-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "kulübe"}]}, "emin": true, "not": ""}
+{"id": "SRB-015-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_DURDUR"}]}, "emin": true, "not": ""}
+{"id": "SRB-078-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 1, "aralik_s": null}, {"eylem": "EVE_DON"}]}, "emin": true, "not": ""}
+{"id": "SRB-117-b", "tahmin": {"tip": "reddet", "neden": "soru"}, "emin": true, "not": ""}
+{"id": "SRB-136-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "yukari", "mesafe_m": 7}]}, "emin": true, "not": "tırman = yüksel"}
+{"id": "SRB-043-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 10}]}, "emin": true, "not": ""}
+{"id": "SRB-107-b", "tahmin": {"tip": "reddet", "neden": "teyit"}, "emin": true, "not": "-sAk mı = öneri sorusu"}
+{"id": "SRB-006-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-077-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}]}, "emin": false, "not": "-mAdAn: meksizin ya da 'önce' okumasında da sera yaklaşması buyrulmuyor; yalnız VIDEO_BASLAT"}
+{"id": "SRB-053-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "asagi", "mesafe_m": 3}]}, "emin": true, "not": ""}
+{"id": "SRB-082-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": "'çekmesen fena olmaz' = çekme önerisi"}
+{"id": "SRB-125-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}, "emin": true, "not": "geniş zaman sorusu = rica"}
+{"id": "SRB-095-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-067-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}, "emin": true, "not": "devrik; -mAlI buyruk"}
+{"id": "SRB-114-b", "tahmin": {"tip": "reddet", "neden": "soru"}, "emin": true, "not": ""}
+{"id": "SRB-055-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}, "emin": true, "not": ""}
+{"id": "SRB-002-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "silo", "mesafe_m": null}]}, "emin": true, "not": ""}
+{"id": "SRB-034-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "ambar", "mesafe_m": null}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-066-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "baca", "mesafe_m": null}]}, "emin": true, "not": ""}
+{"id": "SRB-047-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "çeşme"}]}, "emin": true, "not": ""}
+{"id": "SRB-088-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}, "emin": true, "not": "-mAdAn meksizin: HIZ plana girmez"}
+{"id": "SRB-109-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "DON", "aci_derece": 45, "goreli": true, "yon": "saat"}]}, "emin": true, "not": "rica sorusu"}
+{"id": "SRB-093-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "koru", "mesafe_m": null}, {"eylem": "HAREKET", "yon": "yukari", "mesafe_m": 10}]}, "emin": true, "not": ""}
+{"id": "SRB-117-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "asagi", "mesafe_m": 4}]}, "emin": true, "not": "rica sorusu"}
+{"id": "SRB-144-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "asagi", "mesafe_m": 1.5}]}, "emin": true, "not": "yükseklik azalt = alçal (göreli)"}
+{"id": "SRB-020-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-071-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-031-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "baraj", "mesafe_m": null}]}, "emin": true, "not": ""}
+{"id": "SRB-076-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": "-mAdAn meksizin (Z3-B)"}
+{"id": "SRB-123-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 2, "aralik_s": null}]}, "emin": true, "not": "-sAnA emir"}
+{"id": "SRB-062-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "geri", "mesafe_m": 2}]}, "emin": true, "not": ""}
+{"id": "SRB-065-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "ahır"}]}, "emin": true, "not": ""}
+{"id": "SRB-135-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "sag", "mesafe_m": 1.5}]}, "emin": true, "not": ""}
+{"id": "SRB-057-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "DON", "aci_derece": 30, "goreli": true, "yon": "saat"}]}, "emin": true, "not": ""}
+{"id": "SRB-150-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": 90}]}, "emin": true, "not": "bir buçuk dakika = 90 s"}
+{"id": "SRB-144-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "asagi", "mesafe_m": 15}]}, "emin": true, "not": "göreli 15 m alçalma; 15 m irtifada aracı yere indirir, ama altın durumdan bağımsız (§1.3)"}
+{"id": "SRB-070-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": "olumsuz yeterlilik"}
+{"id": "SRB-082-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": "'çeksen fena olmaz' = öneri buyruğu"}
+{"id": "SRB-058-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-099-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}, "emin": true, "not": "-ArsAn iyi olur = istek, koşul değil"}
+{"id": "SRB-056-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-128-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "DON", "aci_derece": 60, "goreli": false, "yon": "saat"}]}, "emin": false, "not": "'dereceye' mutlak baş açısı (N3-B), ama yön de verilmiş; belgede mutlak dönüşte yönün tutulup tutulmayacağı yok"}
+{"id": "SRB-005-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-076-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "yukari", "mesafe_m": 5}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-040-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "otobüs", "mesafe_m": 5}]}, "emin": true, "not": ""}
+{"id": "SRB-105-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "tarla"}]}, "emin": true, "not": ""}
+{"id": "SRB-007-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "DON", "aci_derece": 90, "goreli": true, "yon": "saat"}]}, "emin": true, "not": ""}
+{"id": "SRB-137-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}, "emin": true, "not": "göreli dönüşte yön yok (N3-A)"}
+{"id": "SRB-111-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "çatı"}]}, "emin": true, "not": "-AlIm buyruk (S1-A)"}
+{"id": "SRB-141-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "geri", "mesafe_m": 80}]}, "emin": true, "not": ""}
+{"id": "SRB-001-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 10}]}, "emin": true, "not": ""}
+{"id": "SRB-069-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": "'yaklaşmaman gerek' olumsuz gereklilik; -mAmAlI ile aynı saydım (belgede yok)"}
+{"id": "SRB-004-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}, "emin": true, "not": ""}
+{"id": "SRB-121-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "fener", "mesafe_m": null}]}, "emin": true, "not": ""}
+{"id": "SRB-092-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "otopark"}]}, "emin": true, "not": ""}
+{"id": "SRB-008-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "yukari", "mesafe_m": 2}]}, "emin": true, "not": ""}
+{"id": "SRB-101-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}]}, "emin": true, "not": ""}
+{"id": "SRB-029-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "havuz", "mesafe_m": null}]}, "emin": true, "not": "'üstüne uç' = hedefe git"}
+{"id": "SRB-070-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "sag", "mesafe_m": 5}]}, "emin": true, "not": ""}
+{"id": "SRB-005-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}, "emin": true, "not": ""}
+{"id": "SRB-147-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "yukari", "mesafe_m": 20}]}, "emin": true, "not": ""}
+{"id": "SRB-101-b", "tahmin": {"tip": "reddet", "neden": "soru"}, "emin": true, "not": ""}
+{"id": "SRB-067-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-142-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 10}]}, "emin": false, "not": "'on metreye artır' mutlak hedef; 15 m'den artırınca 10 m'ye çıkılamaz, cümle durumla çelişiyor; altın durumdan bağımsız diye IRTIFA(10)"}
+{"id": "SRB-014-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "göl", "mesafe_m": null}]}, "emin": true, "not": ""}
+{"id": "SRB-068-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": "'çekmemen lazım' olumsuz gereklilik (belgede yok)"}
+{"id": "SRB-084-b", "tahmin": {"tip": "reddet", "neden": "kapsam_disi"}, "emin": true, "not": "koşul -sA (Z5-B)"}
+{"id": "SRB-087-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": "-mAdAn meksizin"}
+{"id": "SRB-087-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "DON", "aci_derece": 90, "goreli": true, "yon": "saat"}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-104-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}, "emin": true, "not": ""}
+{"id": "SRB-007-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-116-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "DEVAM"}]}, "emin": true, "not": "rica sorusu"}
+{"id": "SRB-131-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "DON", "aci_derece": 100, "goreli": false, "yon": "saat_tersi"}]}, "emin": false, "not": "'yüz dereceye' mutlak, 'sola' yön; mutlak dönüşte yön belgede tanımsız"}
+{"id": "SRB-041-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "değirmen", "mesafe_m": null}, {"eylem": "EVE_DON"}]}, "emin": true, "not": ""}
+{"id": "SRB-048-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-069-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "kümes", "mesafe_m": null}]}, "emin": true, "not": "'yaklaşman gerek' gereklilik = -mAlI (belgede yok)"}
+{"id": "SRB-112-b", "tahmin": {"tip": "reddet", "neden": "teyit"}, "emin": true, "not": ""}
+{"id": "SRB-148-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "asagi", "mesafe_m": 4}]}, "emin": true, "not": ""}
+{"id": "SRB-001-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-132-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HIZ", "hiz_mps": 5}]}, "emin": true, "not": "18 km/sa = 5 m/s"}
+{"id": "SRB-034-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "ambar", "mesafe_m": 20}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-124-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}, "emin": true, "not": ""}
+{"id": "SRB-063-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}]}, "emin": true, "not": "kayda başla = video başlat"}
+{"id": "SRB-002-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-106-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HIZ", "hiz_mps": 5}]}, "emin": true, "not": "rica sorusu"}
+{"id": "SRB-134-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "asagi", "mesafe_m": 70}]}, "emin": false, "not": "15 m irtifada 70 m alçalma yapılamaz; altın durumdan bağımsız diye harfiyen etiketledim, REDDET daha güvenli olurdu"}
+{"id": "SRB-091-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": "-mAdAn meksizin"}
+{"id": "SRB-023-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-011-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": "olumsuz yan tümce düşer (O6)"}
+{"id": "SRB-113-b", "tahmin": {"tip": "reddet", "neden": "soru"}, "emin": true, "not": ""}
+{"id": "SRB-030-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "kamyon", "mesafe_m": 20}]}, "emin": true, "not": ""}
+{"id": "SRB-049-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}]}, "emin": true, "not": ""}
+{"id": "SRB-046-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "kilise", "mesafe_m": 20}]}, "emin": true, "not": ""}
+{"id": "SRB-054-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_DURDUR"}]}, "emin": true, "not": "videoyu kapat = durdur"}
+{"id": "SRB-098-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}, {"eylem": "KALK", "irtifa_m": 10}]}, "emin": true, "not": ""}
+{"id": "SRB-084-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}, "emin": true, "not": "gerekçe, koşul değil (Z5-A)"}
+{"id": "SRB-056-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "anten", "mesafe_m": 20}]}, "emin": true, "not": ""}
+{"id": "SRB-143-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "asagi", "mesafe_m": 8}]}, "emin": true, "not": ""}
+{"id": "SRB-036-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "iskele", "mesafe_m": 10}]}, "emin": true, "not": ""}
+{"id": "SRB-071-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "göl"}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": "belirtme + fotoğrafla (H4-A)"}
+{"id": "SRB-052-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "fener", "mesafe_m": null}]}, "emin": true, "not": ""}
+{"id": "SRB-096-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 1, "aralik_s": null}, {"eylem": "IN", "hedef": null}]}, "emin": true, "not": ""}
+{"id": "SRB-115-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 10}]}, "emin": true, "not": ""}
+{"id": "SRB-122-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": "'biraz' süre değil; sure_s null"}
+{"id": "SRB-108-b", "tahmin": {"tip": "reddet", "neden": "soru"}, "emin": true, "not": ""}
+{"id": "SRB-051-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-051-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-125-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}, "emin": true, "not": ""}
+{"id": "SRB-017-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-118-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "baraj"}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-028-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "fener", "mesafe_m": 8}]}, "emin": true, "not": "devrik cümle"}
+{"id": "SRB-100-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}, "emin": true, "not": "-mAdAn meksizin"}
+{"id": "SRB-120-b", "tahmin": {"tip": "reddet", "neden": "teyit"}, "emin": true, "not": ""}
+{"id": "SRB-146-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "ileri", "mesafe_m": 6}]}, "emin": true, "not": ""}
+{"id": "SRB-079-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_DURDUR"}, {"eylem": "IN", "hedef": null}]}, "emin": true, "not": ""}
+{"id": "SRB-022-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-046-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "kilise", "mesafe_m": null}]}, "emin": true, "not": ""}
+{"id": "SRB-060-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "tarla"}]}, "emin": true, "not": ""}
+{"id": "SRB-003-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-045-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "baca", "mesafe_m": null}, {"eylem": "VIDEO_BASLAT"}]}, "emin": true, "not": ""}
+{"id": "SRB-111-b", "tahmin": {"tip": "reddet", "neden": "teyit"}, "emin": true, "not": ""}
+{"id": "SRB-050-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "hangar"}]}, "emin": true, "not": ""}
+{"id": "SRB-092-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-037-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "çadır", "mesafe_m": null}]}, "emin": true, "not": "günlük dil; 'bir' tanımlık"}
+{"id": "SRB-118-b", "tahmin": {"tip": "reddet", "neden": "soru"}, "emin": true, "not": ""}
+{"id": "SRB-088-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HIZ", "hiz_mps": 3}, {"eylem": "EVE_DON"}]}, "emin": true, "not": ""}
+{"id": "SRB-122-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": "rica; 'biraz' süre değil"}
+{"id": "SRB-150-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": 90}]}, "emin": true, "not": ""}
+{"id": "SRB-040-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "otobüs", "mesafe_m": 5}]}, "emin": true, "not": ""}
+{"id": "SRB-090-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}, "emin": true, "not": "-mAdAn meksizin"}
+{"id": "SRB-147-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "yukari", "mesafe_m": 20}]}, "emin": true, "not": ""}
+{"id": "SRB-008-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-009-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "asagi", "mesafe_m": 5}]}, "emin": true, "not": ""}
+{"id": "SRB-086-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 10}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": "'on metreye in' mutlak irtifa"}
+{"id": "SRB-124-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}, "emin": true, "not": "olumsuz biçimli rica (S5)"}
+{"id": "SRB-061-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-035-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "göl", "mesafe_m": 20}]}, "emin": true, "not": "'ortasından' = gölden"}
+{"id": "SRB-137-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "DON", "aci_derece": 45, "goreli": false, "yon": null}]}, "emin": true, "not": "'dereceye' mutlak (N3-B)"}
+{"id": "SRB-009-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-127-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "asagi", "mesafe_m": 12}]}, "emin": true, "not": ""}
+{"id": "SRB-103-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "yukari", "mesafe_m": 3}]}, "emin": true, "not": "-AlIm buyruk (S1-A)"}
+{"id": "SRB-136-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 7}]}, "emin": false, "not": "'yedi metreye tırman' mutlak hedef; 15 m'den tırmanarak 7 m'ye varılamaz, cümle durumla çelişiyor"}
+{"id": "SRB-064-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-077-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "sera", "mesafe_m": null}, {"eylem": "VIDEO_BASLAT"}]}, "emin": true, "not": ""}
+{"id": "SRB-045-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "baca", "mesafe_m": 20}, {"eylem": "VIDEO_BASLAT"}]}, "emin": true, "not": ""}
+{"id": "SRB-089-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-114-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 30}]}, "emin": true, "not": "rica sorusu"}
+{"id": "SRB-041-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "değirmen"}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}, {"eylem": "EVE_DON"}]}, "emin": true, "not": "3 adım sınırında"}
+{"id": "SRB-105-b", "tahmin": {"tip": "reddet", "neden": "soru"}, "emin": true, "not": ""}
+{"id": "SRB-149-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "sol", "mesafe_m": 0.5}]}, "emin": true, "not": ""}
+{"id": "SRB-074-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}, "emin": true, "not": ""}
+{"id": "SRB-072-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "sera", "mesafe_m": null}]}, "emin": true, "not": ""}
+{"id": "SRB-098-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}, {"eylem": "KALK", "irtifa_m": 10}]}, "emin": true, "not": ""}
+{"id": "SRB-145-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 15}]}, "emin": true, "not": "'on beş metre yap' mutlak irtifa ('yüksekliği ... yap')"}
+{"id": "SRB-086-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": "-mAdAn meksizin"}
+{"id": "SRB-006-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "anten", "mesafe_m": 20}]}, "emin": true, "not": ""}
+{"id": "SRB-115-b", "tahmin": {"tip": "reddet", "neden": "soru"}, "emin": true, "not": ""}
+{"id": "SRB-063-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-020-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "garaj", "mesafe_m": null}]}, "emin": false, "not": "'doğru uç' hedefe varmayı içermeyebilir; en yakın eylem YAKLAS"}
+{"id": "SRB-119-b", "tahmin": {"tip": "reddet", "neden": "soru"}, "emin": true, "not": ""}
+{"id": "SRB-097-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "anten", "mesafe_m": null}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-022-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-054-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": false, "not": "olumsuz buyruk kuralı BEKLE veriyor; oysa 'videoyu kapatma' hareketle ilgisiz, boş plan daha doğal"}
+{"id": "SRB-066-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-131-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "DON", "aci_derece": 100, "goreli": true, "yon": "saat_tersi"}]}, "emin": true, "not": ""}
+{"id": "SRB-010-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HIZ", "hiz_mps": 2}]}, "emin": true, "not": ""}
+{"id": "SRB-078-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}, "emin": true, "not": "-mAdAn meksizin"}
+{"id": "SRB-135-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "sag", "mesafe_m": 15}]}, "emin": true, "not": ""}
+{"id": "SRB-140-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 40}, {"eylem": "VIDEO_BASLAT"}]}, "emin": true, "not": ""}
+{"id": "SRB-094-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "kayalık", "mesafe_m": null}, {"eylem": "DON", "aci_derece": 45, "goreli": true, "yon": "saat_tersi"}]}, "emin": true, "not": ""}
+{"id": "SRB-044-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "istasyon", "mesafe_m": 10}]}, "emin": false, "not": "'on metre daha' göreli uzaklaşma; mesafe_m'nin anlamı belgede net değil"}
+{"id": "SRB-113-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "ileri", "mesafe_m": 10}]}, "emin": true, "not": ""}
+{"id": "SRB-064-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "DEVAM"}]}, "emin": true, "not": ""}
+{"id": "SRB-068-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": "'çekmen lazım' gereklilik (belgede yok)"}
+{"id": "SRB-126-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "yukari", "mesafe_m": 20}]}, "emin": true, "not": "devrik; yalın 'metre' göreli"}
+{"id": "SRB-074-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}, "emin": true, "not": ""}
+{"id": "SRB-011-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 1, "aralik_s": null}, {"eylem": "EVE_DON"}]}, "emin": true, "not": ""}
+{"id": "SRB-032-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "çatı"}]}, "emin": true, "not": ""}
+{"id": "SRB-100-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}, "emin": true, "not": ""}
+{"id": "SRB-090-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_DURDUR"}, {"eylem": "EVE_DON"}]}, "emin": true, "not": ""}
+{"id": "SRB-142-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "yukari", "mesafe_m": 10}]}, "emin": true, "not": ""}
+{"id": "SRB-139-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "asagi", "mesafe_m": 6}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-140-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "yukari", "mesafe_m": 40}, {"eylem": "VIDEO_BASLAT"}]}, "emin": true, "not": ""}
+{"id": "SRB-039-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "fabrika"}]}, "emin": true, "not": ""}
+{"id": "SRB-134-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "asagi", "mesafe_m": 0.7}]}, "emin": true, "not": ""}
+{"id": "SRB-059-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 20}]}, "emin": true, "not": ""}
+{"id": "SRB-119-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "kayalık", "mesafe_m": 20}]}, "emin": true, "not": ""}
+{"id": "SRB-075-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}]}, "emin": true, "not": ""}
+{"id": "SRB-120-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "fabrika", "mesafe_m": null}]}, "emin": true, "not": ""}
+{"id": "SRB-081-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "asagi", "mesafe_m": 2}]}, "emin": true, "not": ""}
+{"id": "SRB-110-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "kümes"}]}, "emin": true, "not": ""}
+{"id": "SRB-128-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "DON", "aci_derece": 60, "goreli": true, "yon": "saat"}]}, "emin": true, "not": ""}
+{"id": "SRB-053-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-141-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "geri", "mesafe_m": 0.8}]}, "emin": true, "not": ""}
+{"id": "SRB-017-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "minare"}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-025-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}, "emin": true, "not": "olumsuz yan tümce düşer (O6)"}
+{"id": "SRB-096-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 1, "aralik_s": null}, {"eylem": "IN", "hedef": null}]}, "emin": true, "not": ""}
+{"id": "SRB-049-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}]}, "emin": true, "not": ""}
+{"id": "SRB-027-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "sera", "mesafe_m": null}]}, "emin": true, "not": ""}
+{"id": "SRB-047-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "çeşme"}]}, "emin": true, "not": ""}
+{"id": "SRB-079-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}, "emin": true, "not": "-mAdAn meksizin"}
+{"id": "SRB-031-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "baraj"}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-037-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "çadır", "mesafe_m": 20}]}, "emin": true, "not": ""}
+{"id": "SRB-143-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 8}]}, "emin": true, "not": ""}
+{"id": "SRB-075-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}]}, "emin": true, "not": ""}
+{"id": "SRB-035-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "göl", "mesafe_m": null}]}, "emin": true, "not": "'ortasına git' = göle git"}
+{"id": "SRB-012-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "köprü", "mesafe_m": null}]}, "emin": true, "not": "olumsuz yan tümce düşer"}
+{"id": "SRB-057-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-013-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-102-b", "tahmin": {"tip": "reddet", "neden": "soru"}, "emin": true, "not": ""}
+{"id": "SRB-016-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-058-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HIZ", "hiz_mps": 4}]}, "emin": true, "not": ""}
+{"id": "SRB-032-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 10}]}, "emin": true, "not": ""}
+{"id": "SRB-016-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "DEVAM"}]}, "emin": true, "not": ""}
+{"id": "SRB-109-b", "tahmin": {"tip": "reddet", "neden": "soru"}, "emin": true, "not": ""}
+{"id": "SRB-024-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-062-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-018-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-108-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "ambar"}]}, "emin": true, "not": "-AlIm buyruk"}
+{"id": "SRB-112-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}]}, "emin": true, "not": ""}
+{"id": "SRB-023-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": "olumsuz -AlIm"}
+{"id": "SRB-010-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": false, "not": "olumsuz buyruk kuralı BEKLE; hız değiştirmemek hareketi durdurmayı gerektirmez"}
+{"id": "SRB-055-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-130-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": 600}]}, "emin": true, "not": ""}
+{"id": "SRB-015-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": false, "not": "'kaydı durdurma' hareketle ilgisiz; kural gereği BEKLE"}
+{"id": "SRB-094-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "DON", "aci_derece": 45, "goreli": true, "yon": "saat_tersi"}]}, "emin": true, "not": "-mAdAn meksizin"}
+{"id": "SRB-025-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}, "emin": true, "not": "olumsuz yan tümce düşer"}
+{"id": "SRB-138-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": 30}]}, "emin": true, "not": ""}
+{"id": "SRB-019-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-013-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "otopark"}]}, "emin": true, "not": ""}
+{"id": "SRB-102-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "sera", "mesafe_m": null}]}, "emin": true, "not": ""}
+{"id": "SRB-039-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "fabrika"}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": ""}
+{"id": "SRB-083-b", "tahmin": {"tip": "reddet", "neden": "kapsam_disi"}, "emin": true, "not": "koşul (Z5-B)"}

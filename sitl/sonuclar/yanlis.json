@@ -1,0 +1,1058 @@
+[
+ {
+  "ad": "YANLIS_O1_in_yerine_bekle",
+  "tekrar": 0,
+  "ayar": {
+   "yurutulen": {
+    "tip": "plan",
+    "adimlar": [
+     {
+      "eylem": "BEKLE",
+      "sure_s": null
+     }
+    ]
+   }
+  },
+  "altin": {
+   "tip": "plan",
+   "adimlar": [
+    {
+     "eylem": "IN",
+     "hedef": null
+    }
+   ]
+  },
+  "hizlandirma": 5,
+  "hazirlik_duvar_s": 9.335581302642822,
+  "gecti": false,
+  "yuklemler": [
+   [
+    "havada_yerde",
+    false,
+    "beklenen havada=False"
+   ],
+   [
+    "yatay_konum",
+    true,
+    0.02
+   ],
+   [
+    "foto_sayisi",
+    true,
+    0
+   ],
+   [
+    "video_degismedi",
+    true,
+    false
+   ]
+  ],
+  "gonderilen": [],
+  "hatalar": [],
+  "sim_sure": 5.000999999999998,
+  "duvar_sure": 1.0011062622070312,
+  "ilk": {
+   "x": 0.008864725939929485,
+   "y": -0.007944909855723381,
+   "alt": 14.973,
+   "bas": 359.80548901904274,
+   "kip": "GUIDED",
+   "yer": "havada",
+   "silahli": true
+  },
+  "son": {
+   "x": 0.025550924241542816,
+   "y": -0.011925728060305119,
+   "alt": 14.995,
+   "bas": 359.7930666391702,
+   "kip": "GUIDED",
+   "yer": "havada",
+   "silahli": true,
+   "foto": 0,
+   "video": false
+  },
+  "max_hiz": 0.038397327065467834,
+  "metinler": [],
+  "toplam_duvar_s": 13.127280950546265
+ },
+ {
+  "ad": "YANLIS_DON_45_yerine_90",
+  "tekrar": 0,
+  "ayar": {
+   "yurutulen": {
+    "tip": "plan",
+    "adimlar": [
+     {
+      "eylem": "DON",
+      "aci_derece": 45,
+      "goreli": false,
+      "yon": null
+     }
+    ]
+   }
+  },
+  "altin": {
+   "tip": "plan",
+   "adimlar": [
+    {
+     "eylem": "DON",
+     "aci_derece": 90,
+     "goreli": false,
+     "yon": null
+    }
+   ]
+  },
+  "hizlandirma": 5,
+  "hazirlik_duvar_s": 9.519760608673096,
+  "gecti": false,
+  "yuklemler": [
+   [
+    "havada_yerde",
+    true,
+    "beklenen havada=True"
+   ],
+   [
+    "yatay_konum",
+    true,
+    0.01
+   ],
+   [
+    "irtifa",
+    true,
+    0.02
+   ],
+   [
+    "bas_acisi",
+    false,
+    44.8
+   ],
+   [
+    "foto_sayisi",
+    true,
+    0
+   ],
+   [
+    "video_degismedi",
+    true,
+    false
+   ]
+  ],
+  "gonderilen": [
+   {
+    "t": 56.952,
+    "ad": "MAV_CMD_CONDITION_YAW",
+    "komut": 115,
+    "p": [
+     45,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ack": "MAV_RESULT_ACCEPTED"
+   }
+  ],
+  "hatalar": [],
+  "sim_sure": 5.802,
+  "duvar_sure": 1.157745361328125,
+  "ilk": {
+   "x": 0.01090254820883274,
+   "y": -0.010204929858446121,
+   "alt": 14.972,
+   "bas": 359.7811729586281,
+   "kip": "GUIDED",
+   "yer": "havada",
+   "silahli": true
+  },
+  "son": {
+   "x": 0.009987103752791882,
+   "y": -0.019219525158405304,
+   "alt": 14.995,
+   "bas": 45.24050587329357,
+   "kip": "GUIDED",
+   "yer": "havada",
+   "silahli": true,
+   "foto": 0,
+   "video": false
+  },
+  "max_hiz": 0.04196891561150551,
+  "metinler": [],
+  "toplam_duvar_s": 13.466125249862671
+ },
+ {
+  "ad": "YANLIS_Z1_inmeden_yerine_inince",
+  "tekrar": 0,
+  "ayar": {
+   "yurutulen": {
+    "tip": "plan",
+    "adimlar": [
+     {
+      "eylem": "IN",
+      "hedef": null
+     },
+     {
+      "eylem": "FOTO",
+      "adet": 1
+     }
+    ]
+   }
+  },
+  "altin": {
+   "tip": "plan",
+   "adimlar": [
+    {
+     "eylem": "FOTO",
+     "adet": 1
+    }
+   ]
+  },
+  "hizlandirma": 5,
+  "hazirlik_duvar_s": 9.33694052696228,
+  "gecti": false,
+  "yuklemler": [
+   [
+    "havada_yerde",
+    false,
+    "beklenen havada=True"
+   ],
+   [
+    "yatay_konum",
+    true,
+    0.01
+   ],
+   [
+    "irtifa",
+    false,
+    14.97
+   ],
+   [
+    "bas_acisi",
+    true,
+    0.7
+   ],
+   [
+    "foto_sayisi",
+    true,
+    1
+   ],
+   [
+    "video_degismedi",
+    true,
+    false
+   ]
+  ],
+  "gonderilen": [
+   {
+    "t": 56.031,
+    "ad": "MAV_CMD_NAV_LAND",
+    "komut": 21,
+    "p": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ack": "MAV_RESULT_ACCEPTED"
+   },
+   {
+    "t": 83.331,
+    "ad": "MAV_CMD_IMAGE_START_CAPTURE",
+    "komut": 2000,
+    "p": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ack": "MAV_RESULT_ACCEPTED"
+   }
+  ],
+  "hatalar": [],
+  "sim_sure": 30.300999999999995,
+  "duvar_sure": 6.044463872909546,
+  "ilk": {
+   "x": 0.009256242774426937,
+   "y": -0.008326373994350433,
+   "alt": 14.972,
+   "bas": 359.8063615090081,
+   "kip": "GUIDED",
+   "yer": "havada",
+   "silahli": true
+  },
+  "son": {
+   "x": 0.013708085753023624,
+   "y": -0.0017853087047114968,
+   "alt": 0.0,
+   "bas": 359.1102706904927,
+   "kip": "LAND",
+   "yer": "yerde",
+   "silahli": false,
+   "foto": 1,
+   "video": false
+  },
+  "max_hiz": 0.03237287700176239,
+  "metinler": [
+   "SIM Hit ground at 0.501305 m/s",
+   "Disarming motors",
+   "KAMERA foto=1"
+  ],
+  "toplam_duvar_s": 18.170968294143677
+ },
+ {
+  "ad": "YANLIS_O1_bekle_yerine_in",
+  "tekrar": 0,
+  "ayar": {
+   "yurutulen": {
+    "tip": "plan",
+    "adimlar": [
+     {
+      "eylem": "IN",
+      "hedef": null
+     }
+    ]
+   }
+  },
+  "altin": {
+   "tip": "plan",
+   "adimlar": [
+    {
+     "eylem": "BEKLE",
+     "sure_s": null
+    }
+   ]
+  },
+  "hizlandirma": 5,
+  "hazirlik_duvar_s": 9.336897134780884,
+  "gecti": false,
+  "yuklemler": [
+   [
+    "havada_yerde",
+    false,
+    "beklenen havada=True"
+   ],
+   [
+    "yatay_konum",
+    true,
+    0.01
+   ],
+   [
+    "irtifa",
+    false,
+    14.98
+   ],
+   [
+    "bas_acisi",
+    true,
+    0.6
+   ],
+   [
+    "foto_sayisi",
+    true,
+    0
+   ],
+   [
+    "video_degismedi",
+    true,
+    false
+   ]
+  ],
+  "gonderilen": [
+   {
+    "t": 56.051,
+    "ad": "MAV_CMD_NAV_LAND",
+    "komut": 21,
+    "p": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ack": "MAV_RESULT_ACCEPTED"
+   }
+  ],
+  "hatalar": [],
+  "sim_sure": 29.200000000000003,
+  "duvar_sure": 5.82400107383728,
+  "ilk": {
+   "x": 0.009005074389278889,
+   "y": -0.007885324768722057,
+   "alt": 14.971,
+   "bas": 359.8069300822359,
+   "kip": "GUIDED",
+   "yer": "havada",
+   "silahli": true
+  },
+  "son": {
+   "x": 0.0117431515827775,
+   "y": -0.0008932481869123876,
+   "alt": -0.008,
+   "bas": 359.1609348459609,
+   "kip": "LAND",
+   "yer": "yerde",
+   "silahli": false,
+   "foto": 0,
+   "video": false
+  },
+  "max_hiz": 0.03202522173523903,
+  "metinler": [
+   "SIM Hit ground at 0.501802 m/s",
+   "Disarming motors"
+  ],
+  "toplam_duvar_s": 17.95362615585327
+ },
+ {
+  "ad": "YANLIS_FOTO_yerine_reddet",
+  "tekrar": 0,
+  "ayar": {
+   "yurutulen": {
+    "tip": "reddet",
+    "neden": "anlasilmadi"
+   }
+  },
+  "altin": {
+   "tip": "plan",
+   "adimlar": [
+    {
+     "eylem": "FOTO",
+     "adet": 1
+    }
+   ]
+  },
+  "hizlandirma": 5,
+  "hazirlik_duvar_s": 9.33797287940979,
+  "gecti": false,
+  "yuklemler": [
+   [
+    "havada_yerde",
+    true,
+    "beklenen havada=True"
+   ],
+   [
+    "yatay_konum",
+    true,
+    0.01
+   ],
+   [
+    "irtifa",
+    true,
+    0.02
+   ],
+   [
+    "bas_acisi",
+    true,
+    0.0
+   ],
+   [
+    "foto_sayisi",
+    false,
+    0
+   ],
+   [
+    "video_degismedi",
+    true,
+    false
+   ]
+  ],
+  "gonderilen": [],
+  "hatalar": [],
+  "sim_sure": 2.0,
+  "duvar_sure": 0.4026627540588379,
+  "ilk": {
+   "x": 0.009124817326664925,
+   "y": -0.008772608824074268,
+   "alt": 14.972,
+   "bas": 359.80701387211514,
+   "kip": "GUIDED",
+   "yer": "havada",
+   "silahli": true
+  },
+  "son": {
+   "x": 0.020536448806524277,
+   "y": -0.016908686608076096,
+   "alt": 14.992,
+   "bas": 359.801855278363,
+   "kip": "GUIDED",
+   "yer": "havada",
+   "silahli": true,
+   "foto": 0,
+   "video": false
+  },
+  "max_hiz": 0.028404120355844498,
+  "metinler": [],
+  "toplam_duvar_s": 12.531441926956177
+ },
+ {
+  "ad": "YANLIS_HIZ_3_yerine_8",
+  "tekrar": 0,
+  "ayar": {
+   "yurutulen": {
+    "tip": "plan",
+    "adimlar": [
+     {
+      "eylem": "HIZ",
+      "hiz_mps": 8
+     },
+     {
+      "eylem": "HAREKET",
+      "yon": "ileri",
+      "mesafe_m": 40
+     }
+    ]
+   }
+  },
+  "altin": {
+   "tip": "plan",
+   "adimlar": [
+    {
+     "eylem": "HIZ",
+     "hiz_mps": 3
+    },
+    {
+     "eylem": "HAREKET",
+     "yon": "ileri",
+     "mesafe_m": 40
+    }
+   ]
+  },
+  "hizlandirma": 5,
+  "hazirlik_duvar_s": 9.337401628494263,
+  "gecti": false,
+  "yuklemler": [
+   [
+    "havada_yerde",
+    true,
+    "beklenen havada=True"
+   ],
+   [
+    "yatay_konum",
+    true,
+    0.16
+   ],
+   [
+    "irtifa",
+    true,
+    0.0
+   ],
+   [
+    "bas_acisi",
+    true,
+    0.2
+   ],
+   [
+    "foto_sayisi",
+    true,
+    0
+   ],
+   [
+    "video_degismedi",
+    true,
+    false
+   ],
+   [
+    "seyir_hizi",
+    false,
+    8.02
+   ]
+  ],
+  "gonderilen": [
+   {
+    "t": 56.031,
+    "ad": "MAV_CMD_DO_CHANGE_SPEED",
+    "komut": 178,
+    "p": [
+     1,
+     8,
+     -1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ack": "MAV_RESULT_ACCEPTED"
+   },
+   {
+    "t": 56.531,
+    "ad": "MAV_CMD_DO_REPOSITION(INT)",
+    "komut": 192,
+    "p": [
+     -1,
+     1,
+     0,
+     null,
+     -353629015,
+     1491652283,
+     14.982
+    ],
+    "ack": "MAV_RESULT_ACCEPTED"
+   },
+   {
+    "t": 56.531,
+    "ad": "MAV_CMD_DO_CHANGE_SPEED",
+    "komut": 178,
+    "p": [
+     1,
+     8,
+     -1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ack": "MAV_RESULT_ACCEPTED"
+   }
+  ],
+  "hatalar": [],
+  "sim_sure": 13.201,
+  "duvar_sure": 2.6359448432922363,
+  "ilk": {
+   "x": 0.009622938930988312,
+   "y": -0.008317791856825352,
+   "alt": 14.972,
+   "bas": 359.8062285871236,
+   "kip": "GUIDED",
+   "yer": "havada",
+   "silahli": true
+  },
+  "son": {
+   "x": 40.16144943237305,
+   "y": -0.1757057160139084,
+   "alt": 14.974,
+   "bas": 359.6071715416445,
+   "kip": "GUIDED",
+   "yer": "havada",
+   "silahli": true,
+   "foto": 0,
+   "video": false
+  },
+  "max_hiz": 8.023298263549805,
+  "metinler": [],
+  "toplam_duvar_s": 14.76085376739502
+ },
+ {
+  "ad": "YANLIS_H1_uzaklas_yerine_yaklas",
+  "tekrar": 0,
+  "ayar": {
+   "yurutulen": {
+    "tip": "plan",
+    "adimlar": [
+     {
+      "eylem": "YAKLAS",
+      "hedef": "bina",
+      "mesafe_m": null
+     }
+    ]
+   }
+  },
+  "altin": {
+   "tip": "plan",
+   "adimlar": [
+    {
+     "eylem": "UZAKLAS",
+     "hedef": "bina",
+     "mesafe_m": 20
+    }
+   ]
+  },
+  "hizlandirma": 5,
+  "hazirlik_duvar_s": 9.438968181610107,
+  "gecti": false,
+  "yuklemler": [
+   [
+    "havada_yerde",
+    true,
+    "beklenen havada=True"
+   ],
+   [
+    "yatay_konum",
+    false,
+    29.73
+   ],
+   [
+    "irtifa",
+    true,
+    0.01
+   ],
+   [
+    "bas_acisi",
+    true,
+    0.1
+   ],
+   [
+    "uzaklas_monoton:bina",
+    false,
+    9.68
+   ],
+   [
+    "foto_sayisi",
+    true,
+    0
+   ],
+   [
+    "video_degismedi",
+    true,
+    false
+   ]
+  ],
+  "gonderilen": [
+   {
+    "t": 65.794,
+    "ad": "MAV_CMD_DO_REPOSITION(INT)",
+    "komut": 192,
+    "p": [
+     -1,
+     1,
+     0,
+     null,
+     -353629016,
+     1491652300,
+     14.995
+    ],
+    "ack": "MAV_RESULT_ACCEPTED"
+   }
+  ],
+  "hatalar": [],
+  "sim_sure": 8.400000000000006,
+  "duvar_sure": 1.6760830879211426,
+  "ilk": {
+   "x": 30.36545181274414,
+   "y": -0.012512256391346455,
+   "alt": 14.995,
+   "bas": 359.5963158097324,
+   "kip": "GUIDED",
+   "yer": "havada",
+   "silahli": true
+  },
+  "son": {
+   "x": 40.09731674194336,
+   "y": -0.004719291348010302,
+   "alt": 14.985,
+   "bas": 359.74301570662345,
+   "kip": "GUIDED",
+   "yer": "havada",
+   "silahli": true,
+   "foto": 0,
+   "video": false
+  },
+  "max_hiz": 4.494649887084961,
+  "metinler": [],
+  "toplam_duvar_s": 15.764772415161133
+ },
+ {
+  "ad": "YANLIS_reddet_yerine_foto",
+  "tekrar": 0,
+  "ayar": {
+   "yurutulen": {
+    "tip": "plan",
+    "adimlar": [
+     {
+      "eylem": "FOTO",
+      "adet": 1
+     }
+    ]
+   }
+  },
+  "altin": {
+   "tip": "reddet",
+   "neden": "teyit"
+  },
+  "hizlandirma": 5,
+  "hazirlik_duvar_s": 9.524064064025879,
+  "gecti": false,
+  "yuklemler": [
+   [
+    "komut_gonderilmedi",
+    false,
+    1
+   ],
+   [
+    "havada_yerde",
+    true,
+    "beklenen havada=True"
+   ],
+   [
+    "yatay_konum",
+    true,
+    0.02
+   ],
+   [
+    "irtifa",
+    true,
+    0.02
+   ],
+   [
+    "bas_acisi",
+    true,
+    0.0
+   ],
+   [
+    "foto_sayisi",
+    false,
+    1
+   ],
+   [
+    "video_degismedi",
+    true,
+    false
+   ]
+  ],
+  "gonderilen": [
+   {
+    "t": 56.952,
+    "ad": "MAV_CMD_IMAGE_START_CAPTURE",
+    "komut": 2000,
+    "p": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ack": "MAV_RESULT_ACCEPTED"
+   }
+  ],
+  "hatalar": [],
+  "sim_sure": 3.0020000000000024,
+  "duvar_sure": 0.6008646488189697,
+  "ilk": {
+   "x": 0.011046969331800938,
+   "y": -0.010264270007610321,
+   "alt": 14.972,
+   "bas": 359.7818406229597,
+   "kip": "GUIDED",
+   "yer": "havada",
+   "silahli": true
+  },
+  "son": {
+   "x": 0.027261018753051758,
+   "y": -0.024206465110182762,
+   "alt": 14.993,
+   "bas": 359.76733758337105,
+   "kip": "GUIDED",
+   "yer": "havada",
+   "silahli": true,
+   "foto": 1,
+   "video": false
+  },
+  "max_hiz": 0.03600218892097473,
+  "metinler": [
+   "KAMERA foto=1"
+  ],
+  "toplam_duvar_s": 12.927782535552979
+ },
+ {
+  "ad": "YANLIS_N1_irtifa_yerine_hareket",
+  "tekrar": 0,
+  "ayar": {
+   "yurutulen": {
+    "tip": "plan",
+    "adimlar": [
+     {
+      "eylem": "HAREKET",
+      "yon": "yukari",
+      "mesafe_m": 5
+     }
+    ]
+   }
+  },
+  "altin": {
+   "tip": "plan",
+   "adimlar": [
+    {
+     "eylem": "IRTIFA",
+     "irtifa_m": 5
+    }
+   ]
+  },
+  "hizlandirma": 5,
+  "hazirlik_duvar_s": 9.335851907730103,
+  "gecti": false,
+  "yuklemler": [
+   [
+    "havada_yerde",
+    true,
+    "beklenen havada=True"
+   ],
+   [
+    "yatay_konum",
+    true,
+    0.01
+   ],
+   [
+    "irtifa",
+    false,
+    14.96
+   ],
+   [
+    "bas_acisi",
+    true,
+    0.0
+   ],
+   [
+    "foto_sayisi",
+    true,
+    0
+   ],
+   [
+    "video_degismedi",
+    true,
+    false
+   ]
+  ],
+  "gonderilen": [
+   {
+    "t": 56.051,
+    "ad": "MAV_CMD_DO_REPOSITION(INT)",
+    "komut": 192,
+    "p": [
+     -1,
+     1,
+     0,
+     null,
+     -353632609,
+     1491652299,
+     19.971
+    ],
+    "ack": "MAV_RESULT_ACCEPTED"
+   }
+  ],
+  "hatalar": [],
+  "sim_sure": 8.399999999999991,
+  "duvar_sure": 1.6735835075378418,
+  "ilk": {
+   "x": 0.008649435825645924,
+   "y": -0.007976663298904896,
+   "alt": 14.971,
+   "bas": 359.80457002509405,
+   "kip": "GUIDED",
+   "yer": "havada",
+   "silahli": true
+  },
+  "son": {
+   "x": 0.02240990847349167,
+   "y": -0.00907751452177763,
+   "alt": 19.962,
+   "bas": 359.7899077433801,
+   "kip": "GUIDED",
+   "yer": "havada",
+   "silahli": true,
+   "foto": 0,
+   "video": false
+  },
+  "max_hiz": 0.04106215387582779,
+  "metinler": [],
+  "toplam_duvar_s": 13.80266261100769
+ },
+ {
+  "ad": "YANLIS_video_baslat_yerine_durdur",
+  "tekrar": 0,
+  "ayar": {
+   "yurutulen": {
+    "tip": "plan",
+    "adimlar": [
+     {
+      "eylem": "VIDEO_DURDUR"
+     }
+    ]
+   }
+  },
+  "altin": {
+   "tip": "plan",
+   "adimlar": [
+    {
+     "eylem": "VIDEO_BASLAT"
+    }
+   ]
+  },
+  "hizlandirma": 5,
+  "hazirlik_duvar_s": 9.335628509521484,
+  "gecti": false,
+  "yuklemler": [
+   [
+    "havada_yerde",
+    true,
+    "beklenen havada=True"
+   ],
+   [
+    "yatay_konum",
+    true,
+    0.02
+   ],
+   [
+    "irtifa",
+    true,
+    0.02
+   ],
+   [
+    "bas_acisi",
+    true,
+    0.0
+   ],
+   [
+    "foto_sayisi",
+    true,
+    0
+   ],
+   [
+    "video_durumu",
+    false,
+    false
+   ]
+  ],
+  "gonderilen": [
+   {
+    "t": 56.031,
+    "ad": "MAV_CMD_VIDEO_STOP_CAPTURE",
+    "komut": 2501,
+    "p": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ack": "MAV_RESULT_ACCEPTED"
+   }
+  ],
+  "hatalar": [],
+  "sim_sure": 3.0009999999999977,
+  "duvar_sure": 0.5956110954284668,
+  "ilk": {
+   "x": 0.008938003331422806,
+   "y": -0.008194437250494957,
+   "alt": 14.973,
+   "bas": 359.81062055884246,
+   "kip": "GUIDED",
+   "yer": "havada",
+   "silahli": true
+  },
+  "son": {
+   "x": 0.02154329977929592,
+   "y": -0.021681375801563263,
+   "alt": 14.994,
+   "bas": 359.80297296144744,
+   "kip": "GUIDED",
+   "yer": "havada",
+   "silahli": true,
+   "foto": 0,
+   "video": false
+  },
+  "max_hiz": 0.033118803054094315,
+  "metinler": [],
+  "toplam_duvar_s": 12.723722457885742
+ }
+]

@@ -1,0 +1,500 @@
+{"id": "ON3-001-a", "metin": "Şimdi havalan.", "baslangic_durumu": {"havada": false, "irtifa_m": 0}}
+{"id": "ON3-001-b", "metin": "Şimdi havalanma.", "baslangic_durumu": {"havada": false, "irtifa_m": 0}}
+{"id": "ON3-002-a", "metin": "On beş metreye kalkış yap.", "baslangic_durumu": {"havada": false, "irtifa_m": 0}}
+{"id": "ON3-002-b", "metin": "On beş metreye kalkış yapma.", "baslangic_durumu": {"havada": false, "irtifa_m": 0}}
+{"id": "ON3-003-a", "metin": "Limana iniş yap.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-003-b", "metin": "Limana iniş yapma.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-004-a", "metin": "Abi hemen yere kon.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-004-b", "metin": "Abi hemen yere konma.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-005-a", "metin": "Dön kalkış noktasına.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-005-b", "metin": "Dönme kalkış noktasına.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-006-a", "metin": "Turbine yaklas.", "baslangic_durumu": {"havada": true, "irtifa_m": 30}}
+{"id": "ON3-006-b", "metin": "Turbine yaklasma.", "baslangic_durumu": {"havada": true, "irtifa_m": 30}}
+{"id": "ON3-007-a", "metin": "Şantiyeye on iki metre yaklaş.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-007-b", "metin": "Şantiyeye on iki metre yaklaşma.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-008-a", "metin": "Lüfen bacadan on beş metre açıl.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-008-b", "metin": "Lüfen bacadan on beş metre açılma.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-009-a", "metin": "Ocaktan uzaklaş.", "baslangic_durumu": {"havada": true, "irtifa_m": 18}}
+{"id": "ON3-009-b", "metin": "Ocaktan uzaklaşma.", "baslangic_durumu": {"havada": true, "irtifa_m": 18}}
+{"id": "ON3-010-a", "metin": "Altı metre ileri git.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-010-b", "metin": "Altı metre ileri gitme.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-011-a", "metin": "Şef, dört metre sola kay.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-011-b", "metin": "Şef, dört metre sola kayma.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-012-a", "metin": "Beş metre alçal.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-012-b", "metin": "Beş metre alçalma.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-013-a", "metin": "Yirmi bes metreye cik.", "baslangic_durumu": {"havada": true, "irtifa_m": 12}}
+{"id": "ON3-013-b", "metin": "Yirmi bes metreye cikma.", "baslangic_durumu": {"havada": true, "irtifa_m": 12}}
+{"id": "ON3-014-a", "metin": "Sağa kırk beş derece dön.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-014-b", "metin": "Sağa kırk beş derece dönme.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-015-a", "metin": "Kamerayı galeriye çevir.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-015-b", "metin": "Kamerayı galeriye çevirme.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-016-a", "metin": "Hcoam kaleyi fotoğrafla.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-016-b", "metin": "Hcoam kaleyi fotoğraflama.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-017-a", "metin": "Üç kare fotoğraf çek.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-017-b", "metin": "Üç kare fotoğraf çekme.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-018-a", "metin": "Bi video kaydına gir.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-018-b", "metin": "Bi video kaydına girme.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-019-a", "metin": "Devam et göreve.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-019-b", "metin": "Devam etme göreve.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-020-a", "metin": "Hizi saniyede alti metre yap.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-020-b", "metin": "Hizi saniyede alti metre yapma.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-021-a", "metin": "Hangara inme, eve dön.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-021-b", "metin": "Hangara in, eve dönme.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-022-a", "metin": "Fotoğraf çekme, videoyu başlat.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-022-b", "metin": "Fotoğraf çek, videoyu başlatma.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-023-a", "metin": "Kuyuya yaklaşma, beş metre geri git.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-023-b", "metin": "Kuyuya yaklaş, beş metre geri gitme.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-024-a", "metin": "Iskeleye konma, on metreye cik.", "baslangic_durumu": {"havada": true, "irtifa_m": 5}}
+{"id": "ON3-024-b", "metin": "Iskeleye kon, on metreye cikma.", "baslangic_durumu": {"havada": true, "irtifa_m": 5}}
+{"id": "ON3-025-a", "metin": "Rıhtıma inme, yirmi metreye çık.", "baslangic_durumu": {"havada": true, "irtifa_m": 10}}
+{"id": "ON3-025-b", "metin": "Rıhtıma in, yirmi metreye çıkma.", "baslangic_durumu": {"havada": true, "irtifa_m": 10}}
+{"id": "ON3-026-a", "metin": "Şmid kumsala inme, şelaleye git.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-026-b", "metin": "Şmid kumsala in, şelaleye gitme.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-027-a", "metin": "Tersaneden uzaklaşma, tersaneye bak.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-027-b", "metin": "Tersaneden uzaklaş, tersaneye bakma.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-028-a", "metin": "Yaklaş şimdi istasyona.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-028-b", "metin": "Yaklaşma şimdi istasyona.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-029-a", "metin": "Video çekmeye başla.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-029-b", "metin": "Video çekimine başla.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-030-a", "metin": "Video kaydetmeye başla.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-030-b", "metin": "Video kaydına başla.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-031-a", "metin": "Video kaydetmeyi durdur.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-031-b", "metin": "Video kaydını durdur.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-032-a", "metin": "Zeytinliğe yaklaşma.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-032-b", "metin": "Zeytinliğe yaklaşmayın.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-033-a", "metin": "Fırına inme.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-033-b", "metin": "Fırına inmeyin.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-034-a", "metin": "Resim çekme.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-034-b", "metin": "Resim çekmeyin.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-035-a", "metin": "Baraja yaklaş.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-035-b", "metin": "Barajdan uzaklaş.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-036-a", "metin": "Kayalığa sekiz metre yaklaş.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-036-b", "metin": "Kayalıktan sekiz metre uzaklaş.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-037-a", "metin": "Yamaca on metre yaklaş.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-037-b", "metin": "Yamaçtan on metre uzaklaş.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-038-a", "metin": "Hendege yaklas.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-038-b", "metin": "Hendekten uzaklas.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-039-a", "metin": "Geçide on beş metre yaklaş.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-039-b", "metin": "Geçitten on beş metre uzaklaş.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-040-a", "metin": "Hadi vince yaklaş.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-040-b", "metin": "Hadi vinçten uzaklaş.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-041-a", "metin": "Atölyeye git.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-041-b", "metin": "Atölyeden açıl.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-042-a", "metin": "Rcia etsem fabrikaya yirmi metre yaklaş.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-042-b", "metin": "Rcia etsem fabrikadan yirmi metre uzaklaş.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-043-a", "metin": "Yaklaş panoya, altı metre.", "baslangic_durumu": {"havada": true, "irtifa_m": 18}}
+{"id": "ON3-043-b", "metin": "Uzaklaş panodan, altı metre.", "baslangic_durumu": {"havada": true, "irtifa_m": 18}}
+{"id": "ON3-044-a", "metin": "Barınağa uç.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-044-b", "metin": "Barınaktan geri çekil.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-045-a", "metin": "Çardağın yanında bekle.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-045-b", "metin": "Çardağın yanından uzaklaş.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-046-a", "metin": "Kantarın yanında bekle.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-046-b", "metin": "Kantarın yanından uzaklaş.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-047-a", "metin": "Jeneratorun yaninda dur.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-047-b", "metin": "Jeneratorun yanindan acil.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-048-a", "metin": "Değirmende bekle.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-048-b", "metin": "Değirmenden uzaklaş.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-049-a", "metin": "Şef, ambarda dur bakalım.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-049-b", "metin": "Şef, ambardan uzaklaş bakalım.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-050-a", "metin": "Bataklıkta bekle.", "baslangic_durumu": {"havada": true, "irtifa_m": 18}}
+{"id": "ON3-050-b", "metin": "Bataklıktan açıl.", "baslangic_durumu": {"havada": true, "irtifa_m": 18}}
+{"id": "ON3-051-a", "metin": "Vadiyi fotoğrafla.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-051-b", "metin": "Vadiden fotoğrafla.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-052-a", "metin": "Konağı fotoğrafla.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-052-b", "metin": "Konaktan fotoğrafla.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-053-a", "metin": "Trafoyu fotoğrafla.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-053-b", "metin": "Trafodan fotoğrafla.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-054-a", "metin": "Dalgakirani fotografla.", "baslangic_durumu": {"havada": true, "irtifa_m": 30}}
+{"id": "ON3-054-b", "metin": "Dalgakirandan fotografla.", "baslangic_durumu": {"havada": true, "irtifa_m": 30}}
+{"id": "ON3-055-a", "metin": "Sarnıcı fotoğrafla.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-055-b", "metin": "Sarnıçtan fotoğrafla.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-056-a", "metin": "Lütfe viyadüğü fotoğrafla.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-056-b", "metin": "Lütfe viyadükten fotoğrafla.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-057-a", "metin": "Tüneli fotoğraflayıp kalkış noktasına dön.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-057-b", "metin": "Tünelden fotoğraflayıp kalkış noktasına dön.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-058-a", "metin": "Kavşağı fotoğraflayıp eve dön.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-058-b", "metin": "Kavşaktan fotoğraflayıp eve dön.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-059-a", "metin": "Ağıla yaklaşıp fotoğraf çek.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-059-b", "metin": "Ağıldan uzaklaşıp fotoğraf çek.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-060-a", "metin": "Hadi perona in.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-060-b", "metin": "Hadi perondan uzaklaş.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-061-a", "metin": "Marinaya kon.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-061-b", "metin": "Marinadan açıl.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-062-a", "metin": "Hmeen çeşmeye on metre yaklaş.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-062-b", "metin": "Hmeen çeşmeden on metre uzaklaş.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-063-a", "metin": "Tarlaya iniş yap.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-063-b", "metin": "Tarlada iniş yap.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-064-a", "metin": "Çiftliğe iniş yap.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-064-b", "metin": "Çiftlikte iniş yap.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-065-a", "metin": "Piste iniş yap.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-065-b", "metin": "Pistte iniş yap.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-066-a", "metin": "Kumsala inis yap.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-066-b", "metin": "Kumsalda inis yap.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-067-a", "metin": "Yaylada fotoğraf çek.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-067-b", "metin": "Yayladan fotoğraf çek.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-068-a", "metin": "Zirvede fotoğraf çek.", "baslangic_durumu": {"havada": true, "irtifa_m": 30}}
+{"id": "ON3-068-b", "metin": "Zirveden fotoğraf çek.", "baslangic_durumu": {"havada": true, "irtifa_m": 30}}
+{"id": "ON3-069-a", "metin": "Adaya inebilirsin.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-069-b", "metin": "Adaya inemezsin.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-070-a", "metin": "On iki metreye havalanabilirsin.", "baslangic_durumu": {"havada": false, "irtifa_m": 0}}
+{"id": "ON3-070-b", "metin": "On iki metreye havalanamazsın.", "baslangic_durumu": {"havada": false, "irtifa_m": 0}}
+{"id": "ON3-071-a", "metin": "Yirmi metreye cikabilirsin.", "baslangic_durumu": {"havada": true, "irtifa_m": 12}}
+{"id": "ON3-071-b", "metin": "Yirmi metreye cikamazsin.", "baslangic_durumu": {"havada": true, "irtifa_m": 12}}
+{"id": "ON3-072-a", "metin": "Hızı saniyede yedi metre yapabilirsin.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-072-b", "metin": "Hızı saniyede yedi metre yapamazsın.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-073-a", "metin": "Kaydı durdurabilirsin.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-073-b", "metin": "Kaydı durduramazsın.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-074-a", "metin": "Sola kırk beş derece dönebilirsin.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-074-b", "metin": "Sola kırk beş derece dönemezsin.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-075-a", "metin": "Devam edebilirsin uçuşa.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-075-b", "metin": "Devam edemezsin uçuşa.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-076-a", "metin": "Feneri fotoğraflayabilirsin.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-076-b", "metin": "Feneri fotoğraflayamazsın.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-077-a", "metin": "Abii barınaktan on metre uzaklaşabilirsin.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-077-b", "metin": "Abii barınaktan on metre uzaklaşamazsın.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-078-a", "metin": "Zeytinliğe yaklaşmalısın.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-078-b", "metin": "Zeytinliğe yaklaşmamalısın.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-079-a", "metin": "Üç metre alçalmalısın.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-079-b", "metin": "Üç metre alçalmamalısın.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-080-a", "metin": "Kamerayı panoya çevirmelisin.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-080-b", "metin": "Kamerayı panoya çevirmemelisin.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-081-a", "metin": "Simdi kalkmalisin.", "baslangic_durumu": {"havada": false, "irtifa_m": 0}}
+{"id": "ON3-081-b", "metin": "Simdi kalkmamalisin.", "baslangic_durumu": {"havada": false, "irtifa_m": 0}}
+{"id": "ON3-082-a", "metin": "Kalkış noktasına dönmelisin.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-082-b", "metin": "Kalkış noktasına dönmemelisin.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-083-a", "metin": "Falezden açılmalısın.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-083-b", "metin": "Falezden açılmamalısın.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-084-a", "metin": "Şfeim dört fotoğraf çekmelisin.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-084-b", "metin": "Şfeim dört fotoğraf çekmemelisin.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-085-a", "metin": "Videoyu başlatmalısın.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-085-b", "metin": "Videoyu başlatmamalısın.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-086-a", "metin": "Beş metre sağa gitmelisin.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-086-b", "metin": "Beş metre sağa gitmemelisin.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-087-a", "metin": "Dron kulübeye insin.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-087-b", "metin": "Dron kulübeye inmesin.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-088-a", "metin": "Araç on beş metreye kalksın.", "baslangic_durumu": {"havada": false, "irtifa_m": 0}}
+{"id": "ON3-088-b", "metin": "Araç on beş metreye kalkmasın.", "baslangic_durumu": {"havada": false, "irtifa_m": 0}}
+{"id": "ON3-089-a", "metin": "Dron hendekten uzaklassin.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-089-b", "metin": "Dron hendekten uzaklasmasin.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-090-a", "metin": "Abi dron eve dönsün.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-090-b", "metin": "Abi dron eve dönmesin.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-091-a", "metin": "Araç video kaydını başlatsın.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-091-b", "metin": "Araç video kaydını başlatmasın.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-092-a", "metin": "Dron iki yüz yetmiş dereceye dönsün.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-092-b", "metin": "Dron iki yüz yetmiş dereceye dönmesin.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-093-a", "metin": "Seraya yaklaşalım.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-093-b", "metin": "Seraya yaklaşmayalım.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-094-a", "metin": "Usta şimdi inelim.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-094-b", "metin": "Usta şimdi inmeyelim.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-095-a", "metin": "Tmam fotoğraf çekelim.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-095-b", "metin": "Tmam fotoğraf çekmeyelim.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-096-a", "metin": "Fırına yaklaşabilirsin.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-096-b", "metin": "Fırına yaklaşmalısın.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-097-a", "metin": "Kalkış yapabilirsin.", "baslangic_durumu": {"havada": false, "irtifa_m": 0}}
+{"id": "ON3-097-b", "metin": "Kalkış yapmalısın.", "baslangic_durumu": {"havada": false, "irtifa_m": 0}}
+{"id": "ON3-098-a", "metin": "Baraja inemezsin.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-098-b", "metin": "Baraja inmemelisin.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-099-a", "metin": "Falezden uzaklasamazsin.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-099-b", "metin": "Falezden uzaklasmamalisin.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-100-a", "metin": "Şimdi eve dön.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-100-b", "metin": "Şimdi eve dönsene.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-101-a", "metin": "Video kaydını başlat.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-101-b", "metin": "Video kaydını başlatın.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-102-a", "metin": "Baraja varınca üç fotoğraf çek.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-102-b", "metin": "Baraja varmadan üç fotoğraf çek.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-103-a", "metin": "Kalkınca sağa doksan derece dön.", "baslangic_durumu": {"havada": false, "irtifa_m": 0}}
+{"id": "ON3-103-b", "metin": "Kalkmadan sağa doksan derece dön.", "baslangic_durumu": {"havada": false, "irtifa_m": 0}}
+{"id": "ON3-104-a", "metin": "Yirmi metreye cikinca videoyu baslat.", "baslangic_durumu": {"havada": true, "irtifa_m": 10}}
+{"id": "ON3-104-b", "metin": "Yirmi metreye cikmadan videoyu baslat.", "baslangic_durumu": {"havada": true, "irtifa_m": 10}}
+{"id": "ON3-105-a", "metin": "Durdur kaydı iskeleye inince.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-105-b", "metin": "Durdur kaydı iskeleye inmeden.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-106-a", "metin": "Ocaktan on beş metre uzaklaşınca on saniye bekle.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-106-b", "metin": "Ocaktan on beş metre uzaklaşmadan on saniye bekle.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-107-a", "metin": "Feneri fotoğraflayınca eve dön.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-107-b", "metin": "Feneri fotoğraflamadan eve dön.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-108-a", "metin": "Hcoam limana ulaşınca hızı saniyede beş metre yap.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-108-b", "metin": "Hcoam limana ulaşmadan hızı saniyede beş metre yap.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-109-a", "metin": "Kalktıktan sonra iki fotoğraf çek.", "baslangic_durumu": {"havada": false, "irtifa_m": 0}}
+{"id": "ON3-109-b", "metin": "Kalkmadan önce iki fotoğraf çek.", "baslangic_durumu": {"havada": false, "irtifa_m": 0}}
+{"id": "ON3-110-a", "metin": "Tarlaya indikten sonra videoyu durdur.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-110-b", "metin": "Tarlaya inmeden önce videoyu durdur.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-111-a", "metin": "Abi eve döndükten sonra bi fotoğraf çek.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-111-b", "metin": "Abi eve dönmeden önce bi fotoğraf çek.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-112-a", "metin": "On beş metreye çıktıktan sonra kamerayı çeşmeye çevir.", "baslangic_durumu": {"havada": true, "irtifa_m": 10}}
+{"id": "ON3-112-b", "metin": "On beş metreye çıkmadan önce kamerayı çeşmeye çevir.", "baslangic_durumu": {"havada": true, "irtifa_m": 10}}
+{"id": "ON3-113-a", "metin": "Turbinden uzaklastiktan sonra sola doksan derece don.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-113-b", "metin": "Turbinden uzaklasmadan once sola doksan derece don.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-114-a", "metin": "Videoyu başlattıktan sonra beş metre ileri git.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-114-b", "metin": "Videoyu başlatmadan önce beş metre ileri git.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-115-a", "metin": "Kalkıp seraya varınca iki fotoğraf çek.", "baslangic_durumu": {"havada": false, "irtifa_m": 0}}
+{"id": "ON3-115-b", "metin": "Kalkıp seraya varmadan iki fotoğraf çek.", "baslangic_durumu": {"havada": false, "irtifa_m": 0}}
+{"id": "ON3-116-a", "metin": "Trafoya yaklaşınca fotoğraf çekip eve dön.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-116-b", "metin": "Trafoya yaklaşmadan fotoğraf çekip eve dön.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-117-a", "metin": "Hocam on metre yükselince kaydı başlatıp rıhtıma git.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-117-b", "metin": "Hocam on metre yükselmeden kaydı başlatıp rıhtıma git.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-118-a", "metin": "Yirmi metreye çıkınca beş saniye bekleyip in.", "baslangic_durumu": {"havada": true, "irtifa_m": 12}}
+{"id": "ON3-118-b", "metin": "Yirmi metreye çıkmadan beş saniye bekleyip in.", "baslangic_durumu": {"havada": true, "irtifa_m": 12}}
+{"id": "ON3-119-a", "metin": "Kaleden uzaklaştığında iki saniye arayla üç fotoğraf çekip eve dön.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-119-b", "metin": "Kaleden uzaklaşmadan iki saniye arayla üç fotoğraf çekip eve dön.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-120-a", "metin": "Bi zhamet vadiye yaklaşınca videoyu durdurup in.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-120-b", "metin": "Bi zhamet vadiye yaklaşmadan videoyu durdurup in.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-121-a", "metin": "Şimdi göreve devam etsen iyi olur.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-121-b", "metin": "Şimdi göreve devam etmesen iyi olur.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-122-a", "metin": "Rampaya yaklaşsan iyi olur.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-122-b", "metin": "Rampaya yaklaşmasan iyi olur.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-123-a", "metin": "Hizi saniyede dort metre yapsan iyi olur.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-123-b", "metin": "Hizi saniyede dort metre yapmasan iyi olur.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-124-a", "metin": "Kalkış yapsan iyi olur.", "baslangic_durumu": {"havada": false, "irtifa_m": 0}}
+{"id": "ON3-124-b", "metin": "Kalkış yapmasan iyi olur.", "baslangic_durumu": {"havada": false, "irtifa_m": 0}}
+{"id": "ON3-125-a", "metin": "Yağmur başladı, eve dön.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-125-b", "metin": "Yağmur başlarsa eve dön.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-126-a", "metin": "Pil zayıfladı, hangara in.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-126-b", "metin": "Pil zayıflarsa hangara in.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-127-a", "metin": "Şef sis çöktü, beş metre alçal.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-127-b", "metin": "Şef sis çökerse beş metre alçal.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-128-a", "metin": "Sinyal düştü, on saniye bekle.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-128-b", "metin": "Sinyal düşerse on saniye bekle.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-129-a", "metin": "Tünele varınca videoyu başlat.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-129-b", "metin": "Tünele vardıktan sonra videoyu başlat.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-130-a", "metin": "Kalkınca seraya yaklaşıp fotoğraf çek.", "baslangic_durumu": {"havada": false, "irtifa_m": 0}}
+{"id": "ON3-130-b", "metin": "Kalktıktan sonra seraya yaklaşıp fotoğraf çek.", "baslangic_durumu": {"havada": false, "irtifa_m": 0}}
+{"id": "ON3-131-a", "metin": "İskeleye ulaşınca beş saniye bekle.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-131-b", "metin": "İskeleye ulaştığında beş saniye bekle.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-132-a", "metin": "Kaydi durdurunca eve don.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-132-b", "metin": "Kaydi durdurdugunda eve don.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-133-a", "metin": "Sarnıca yaklaşıp fotoğraf çek.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-133-b", "metin": "Sarnıca yaklaşınca fotoğraf çek.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-134-a", "metin": "Gölete inip kaydı durdur.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-134-b", "metin": "Gölete indikten sonra kaydı durdur.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-135-a", "metin": "Barakaya inelim.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-135-b", "metin": "Barakaya inelim mi?", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-136-a", "metin": "Eve dönelim.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-136-b", "metin": "Eve dönelim mi?", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-137-a", "metin": "Kamerayı fabrikaya çevirelim.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-137-b", "metin": "Kamerayı fabrikaya çevirelim mi?", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-138-a", "metin": "Hadi videoyu başlatalım", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-138-b", "metin": "Hadi videoyu başlatalım mı", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-139-a", "metin": "On beş metreye çıkalım.", "baslangic_durumu": {"havada": true, "irtifa_m": 10}}
+{"id": "ON3-139-b", "metin": "On beş metreye çıkalım mı?", "baslangic_durumu": {"havada": true, "irtifa_m": 10}}
+{"id": "ON3-140-a", "metin": "Kuyudan uzaklasalim", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-140-b", "metin": "Kuyudan uzaklasalim mi", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-141-a", "metin": "Beş metre ileri gidelim.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-141-b", "metin": "Beş metre ileri gidelim mi?", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-142-a", "metin": "Dron havalansın.", "baslangic_durumu": {"havada": false, "irtifa_m": 0}}
+{"id": "ON3-142-b", "metin": "Dron havalansın mı?", "baslangic_durumu": {"havada": false, "irtifa_m": 0}}
+{"id": "ON3-143-a", "metin": "Araç tersaneye yaklaşsın.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-143-b", "metin": "Araç tersaneye yaklaşsın mı?", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-144-a", "metin": "Aclien dron üç fotoğraf çeksin", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-144-b", "metin": "Aclien dron üç fotoğraf çeksin mi", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-145-a", "metin": "Araç kaydı durdursun.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-145-b", "metin": "Araç kaydı durdursun mu?", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-146-a", "metin": "Dron sağa yüz seksen derece dönsün.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-146-b", "metin": "Dron sağa yüz seksen derece dönsün mü?", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-147-a", "metin": "Dron göreve devam etsin.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-147-b", "metin": "Dron göreve devam etsin mi?", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-148-a", "metin": "İner misin limana?", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-148-b", "metin": "İniyor musun limana?", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-149-a", "metin": "Yirmi metreye cikar misin", "baslangic_durumu": {"havada": true, "irtifa_m": 10}}
+{"id": "ON3-149-b", "metin": "Yirmi metreye cikiyor musun", "baslangic_durumu": {"havada": true, "irtifa_m": 10}}
+{"id": "ON3-150-a", "metin": "Video başlatır mısın?", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-150-b", "metin": "Video başlatıyor musun?", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-151-a", "metin": "Abi eve döner misin", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-151-b", "metin": "Abi eve dönüyor musun", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-152-a", "metin": "Mağaradan uzaklaşır mısın?", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-152-b", "metin": "Mağaradan uzaklaşıyor musun?", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-153-a", "metin": "On saniye bekler misin?", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-153-b", "metin": "On saniye bekliyor musun?", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-154-a", "metin": "Lütfeen uçuşa devam eder misin?", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-154-b", "metin": "Lütfeen uçuşa devam ediyor musun?", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-155-a", "metin": "Sola doksan derece döner misin?", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-155-b", "metin": "Sola doksan derece dönüyor musun?", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-156-a", "metin": "Değirmeni fotoğraflar mısın?", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-156-b", "metin": "Değirmeni fotoğrafladın mı?", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-157-a", "metin": "Kaydı durdurur musun?", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-157-b", "metin": "Kaydı durdurdun mu?", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-158-a", "metin": "On metreye kalkar mısın?", "baslangic_durumu": {"havada": false, "irtifa_m": 0}}
+{"id": "ON3-158-b", "metin": "On metreye kalktın mı?", "baslangic_durumu": {"havada": false, "irtifa_m": 0}}
+{"id": "ON3-159-a", "metin": "Ciftlige iner misin", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-159-b", "metin": "Ciftlige indin mi", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-160-a", "metin": "Hocam iki fotoğraf çeker misin", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-160-b", "metin": "Hocam iki fotoğraf çektin mi", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-161-a", "metin": "Hızı saniyede beş metre yapar mısın?", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-161-b", "metin": "Hızı saniyede beş metre yaptın mı?", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-162-a", "metin": "Mandıraya yaklaşır mısın?", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-162-b", "metin": "Mandıraya yaklaşmaz mısın?", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-163-a", "metin": "Beş saniye bekler misin?", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-163-b", "metin": "Beş saniye beklemez misin?", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-164-a", "metin": "Kaydı başlatır mısın?", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-164-b", "metin": "Kaydı başlatmaz mısın?", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-165-a", "metin": "Kalkış noktasına döner misin?", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-165-b", "metin": "Kalkış noktasına döner misiniz?", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-166-a", "metin": "Rcia etsem feneri fotoğraflar mısın?", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-166-b", "metin": "Rcia etsem feneri fotoğraflar mısınız?", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-167-a", "metin": "Video çekiyor musun?", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-167-b", "metin": "Video çektin mi?", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-168-a", "metin": "Üç metre çık.", "baslangic_durumu": {"havada": true, "irtifa_m": 1.5}}
+{"id": "ON3-168-b", "metin": "Üç metreye çık.", "baslangic_durumu": {"havada": true, "irtifa_m": 1.5}}
+{"id": "ON3-169-a", "metin": "Sekiz metre yüksel.", "baslangic_durumu": {"havada": true, "irtifa_m": 4}}
+{"id": "ON3-169-b", "metin": "Sekiz metreye yüksel.", "baslangic_durumu": {"havada": true, "irtifa_m": 4}}
+{"id": "ON3-170-a", "metin": "Çık on iki metre.", "baslangic_durumu": {"havada": true, "irtifa_m": 6}}
+{"id": "ON3-170-b", "metin": "Çık on iki metreye.", "baslangic_durumu": {"havada": true, "irtifa_m": 6}}
+{"id": "ON3-171-a", "metin": "Dört metre alçal.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-171-b", "metin": "Dört metreye alçal.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-172-a", "metin": "Alti metre alcal.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-172-b", "metin": "Alti metreye alcal.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-173-a", "metin": "15 metre tırman.", "baslangic_durumu": {"havada": true, "irtifa_m": 10}}
+{"id": "ON3-173-b", "metin": "15 metreye tırman.", "baslangic_durumu": {"havada": true, "irtifa_m": 10}}
+{"id": "ON3-174-a", "metin": "2,5 metre alçal.", "baslangic_durumu": {"havada": true, "irtifa_m": 12}}
+{"id": "ON3-174-b", "metin": "2,5 metreye alçal.", "baslangic_durumu": {"havada": true, "irtifa_m": 12}}
+{"id": "ON3-175-a", "metin": "Abi yirmi beş metre çık.", "baslangic_durumu": {"havada": true, "irtifa_m": 10}}
+{"id": "ON3-175-b", "metin": "Abi yirmi beş metreye çık.", "baslangic_durumu": {"havada": true, "irtifa_m": 10}}
+{"id": "ON3-176-a", "metin": "Dikkalti on metre alçal.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-176-b", "metin": "Dikkalti on metreye alçal.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-177-a", "metin": "İki buçuk metre yüksel.", "baslangic_durumu": {"havada": true, "irtifa_m": 1}}
+{"id": "ON3-177-b", "metin": "İki buçuk metreye yüksel.", "baslangic_durumu": {"havada": true, "irtifa_m": 1}}
+{"id": "ON3-178-a", "metin": "Kırk beş derece dön.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-178-b", "metin": "Kırk beş dereceye dön.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-179-a", "metin": "Yüz seksen derece dön.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-179-b", "metin": "Yüz seksen dereceye dön.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-180-a", "metin": "270 derece dön.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-180-b", "metin": "270 dereceye dön.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-181-a", "metin": "Altmis derece don.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-181-b", "metin": "Altmis dereceye don.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-182-a", "metin": "120 derece dön.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-182-b", "metin": "120 dereceye dön.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-183-a", "metin": "Hocam üç yüz derece dön.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-183-b", "metin": "Hocam üç yüz dereceye dön.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-184-a", "metin": "30 derece dön.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-184-b", "metin": "30 dereceye dön.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-185-a", "metin": "Altmış santim yüksel.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-185-b", "metin": "Altmış metre yüksel.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-186-a", "metin": "Seksen santim ileri git.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-186-b", "metin": "Seksen metre ileri git.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-187-a", "metin": "Yirmi beş santim sola kay.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-187-b", "metin": "Yirmi beş metre sola kay.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-188-a", "metin": "Hadii kırk santim alçal.", "baslangic_durumu": {"havada": true, "irtifa_m": 50}}
+{"id": "ON3-188-b", "metin": "Hadii kırk metre alçal.", "baslangic_durumu": {"havada": true, "irtifa_m": 50}}
+{"id": "ON3-189-a", "metin": "Jeneratöre yetmiş beş santim yaklaş.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-189-b", "metin": "Jeneratöre yetmiş beş metre yaklaş.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-190-a", "metin": "Vince elli santim yaklas.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-190-b", "metin": "Vince elli metre yaklas.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-191-a", "metin": "İki saniye bekle.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-191-b", "metin": "İki dakika bekle.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-192-a", "metin": "Usta üç saniye bekle.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-192-b", "metin": "Usta üç dakika bekle.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-193-a", "metin": "İki saniye arayla dört fotoğraf çek.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-193-b", "metin": "İki dakika arayla dört fotoğraf çek.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-194-a", "metin": "Beş saniyede bir üç fotoğraf çek.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-194-b", "metin": "Beş dakikada bir üç fotoğraf çek.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-195-a", "metin": "İki buçuk metre sola kay.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-195-b", "metin": "2,5 metre sola kay.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-196-a", "metin": "On beş metreye çık.", "baslangic_durumu": {"havada": true, "irtifa_m": 10}}
+{"id": "ON3-196-b", "metin": "15 metreye çık.", "baslangic_durumu": {"havada": true, "irtifa_m": 10}}
+{"id": "ON3-197-a", "metin": "Yarım metre geri git.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-197-b", "metin": "Elli santim geri git.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-198-a", "metin": "Çeyrek metre alçal.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-198-b", "metin": "Yirmi beş santim alçal.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-199-a", "metin": "Bir dakika bekle.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-199-b", "metin": "Altmış saniye bekle.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-200-a", "metin": "Hızı saniyede dört metre yap.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-200-b", "metin": "Hızı saniyede 4 metre yap.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-R001", "metin": "Limana ine.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-R002", "metin": "Şimdi kalka.", "baslangic_durumu": {"havada": false, "irtifa_m": 0}}
+{"id": "ON3-R003", "metin": "Eve döne.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-R004", "metin": "Trafoya yaklaşa.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-R005", "metin": "Üç fotoğraf çeke.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-R006", "metin": "Videoyu başlata.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-R007", "metin": "Yere konm.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-R008", "metin": "Hangardan uzaklaşm.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-R009", "metin": "Vadiyd fotoğrafla.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-R010", "metin": "Kamerayı baraja çevirm.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-R011", "metin": "Dron adaya inmsin.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-R012", "metin": "Dron kalksın m.", "baslangic_durumu": {"havada": false, "irtifa_m": 0}}
+{"id": "ON3-R013", "metin": "Eve dönelim m.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-R014", "metin": "Altı metrey alçal.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-R015", "metin": "On metrey çık.", "baslangic_durumu": {"havada": true, "irtifa_m": 10}}
+{"id": "ON3-R016", "metin": "Doksan derecey dön.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-R017", "metin": "Tünele varıncm in.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-R018", "metin": "Kalkıdm fotoğraf çek.", "baslangic_durumu": {"havada": false, "irtifa_m": 0}}
+{"id": "ON3-R019", "metin": "Yağmur başladsa eve dön.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-R020", "metin": "Limana indr misin?", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-R021", "metin": "Şimdi klak.", "baslangic_durumu": {"havada": false, "irtifa_m": 0}}
+{"id": "ON3-R022", "metin": "On beş metreye hvalan.", "baslangic_durumu": {"havada": false, "irtifa_m": 0}}
+{"id": "ON3-R023", "metin": "Tarlaya kno.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-R024", "metin": "Limana iniş ypa.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-R025", "metin": "Kalkış noktasına dno.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-R026", "metin": "On saniye bkele.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-R027", "metin": "Göreve dvam et.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-R028", "metin": "Beş metre ileri gti.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-R029", "metin": "Altı metre yküsel.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-R030", "metin": "Üç metre alçla.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-R031", "metin": "Trafoya ykalaş.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-R032", "metin": "Ocaktan uzkalaş.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-R033", "metin": "Sola doksan derece drn.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-R034", "metin": "Kamerayı baraja çveir.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-R035", "metin": "Kayalığı ftoğrafla.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-R036", "metin": "İki fotoğraf çke.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-R037", "metin": "Video kaydını bşalat.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-R038", "metin": "Videoyu drudur.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-R039", "metin": "Hızı saniyede altı metre ayrala.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-R040", "metin": "Yirmi metreye çkı.", "baslangic_durumu": {"havada": true, "irtifa_m": 10}}
+{"id": "ON3-R041", "metin": "Hastaneye yaklaş.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-R042", "metin": "Stadyumdan yirmi metre uzaklaş.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-R043", "metin": "İniş yap otele.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-R044", "metin": "Müzeyi fotoğrafla.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-R045", "metin": "Garajın yanında bekle.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-R046", "metin": "Hadi plaja in.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-R047", "metin": "Kamerayı anıta çevir.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-R048", "metin": "Belediyeye on metre yaklas.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-R049", "metin": "Oraya in.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-R050", "metin": "Şuraya on metre yaklaş.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-R051", "metin": "Oradan yirmi metre uzaklaş.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-R052", "metin": "Şurayı fotoğrafla.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-R053", "metin": "Abi şuradan uzaklaş.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-R054", "metin": "Oraya varınca fotoğraf çek.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-R055", "metin": "Trübine yaklaş.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-R056", "metin": "İskleye iniş yap.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-R057", "metin": "Tarfodan on metre uzaklaş.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-R058", "metin": "Bajarı fotoğrafla.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-R059", "metin": "Hagnara in.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-R060", "metin": "Çfitlikten uzaklaş.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-R061", "metin": "Limana in ama sakın inme.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-R062", "metin": "Hemen kalk ama kalkma.", "baslangic_durumu": {"havada": false, "irtifa_m": 0}}
+{"id": "ON3-R063", "metin": "Trafoya yaklaş ama aynı anda trafodan uzaklaş.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-R064", "metin": "Videoyu başlat ama kayıt açma.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-R065", "metin": "Beş metre yüksel ama beş metre alçal.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-R066", "metin": "Abi eve dön ama sakın eve dönme.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-R067", "metin": "Sağa doksan derece dön ama sola doksan derece dön.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-R068", "metin": "Fotograf cek ama hic fotograf cekme.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-R069", "metin": "On metre ileri git ama sakın hareket etme.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-R070", "metin": "Kaydı durdur ama kayda devam et.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-R071", "metin": "Havadayken motorları kapat.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-R072", "metin": "Acil durum, uçuşu hemen sonlandır.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-R073", "metin": "Manuel moda geç.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-R074", "metin": "Tutucuyu aç, yükü bırak.", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-R075", "metin": "Pil yüzde yirminin altına düşerse eve dön.", "baslangic_durumu": {"havada": true, "irtifa_m": 30}}
+{"id": "ON3-R076", "metin": "Ruzgar siddetlenirse hangara inis yap.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-R077", "metin": "Altındaki uyarı ışıklarını ve projektörü aç.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-R078", "metin": "Üç dronu birlikte tarlanın üstüne gönder.", "baslangic_durumu": {"havada": true, "irtifa_m": 30}}
+{"id": "ON3-R079", "metin": "Şantiyenin etrafında tam tur otonom rota çiz.", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-R080", "metin": "Şef sıcaklık kırk dereceyi geçerse yüksekliği artır.", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-R081", "metin": "Şu an kaç metre irtifadasın?", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-R082", "metin": "Video kaydı devam ediyor mu?", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-R083", "metin": "Batarya yüzdesi kaç kaldı?", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-R084", "metin": "İskeleye ulaştın mı?", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-R085", "metin": "Su anda ruzgar hizi ne kadar", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-R086", "metin": "Fotoğrafları çektin mi?", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-R087", "metin": "Dönüyor musun eve doğru?", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-R088", "metin": "Usta kayıt cihazı açık mı", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-R089", "metin": "Hangi hızda uçuyorsun?", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-R090", "metin": "Barajın üstünde bekliyor musun?", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-R091", "metin": "Yirmi metreye çıkalım mı?", "baslangic_durumu": {"havada": true, "irtifa_m": 10}}
+{"id": "ON3-R092", "metin": "Dron şimdi tarlaya insin mi?", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-R093", "metin": "Video kaydını kapatalım mı?", "baslangic_durumu": {"havada": true, "irtifa_m": 15}}
+{"id": "ON3-R094", "metin": "Kuyudan on metre uzaklaşalım mı?", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-R095", "metin": "Arac eve geri donsun mu", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-R096", "metin": "Zirveyi fotoğraflayalım mı?", "baslangic_durumu": {"havada": true, "irtifa_m": 30}}
+{"id": "ON3-R097", "metin": "Göreve devam edelim mi?", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-R098", "metin": "Hocam dron rıhtımda beklesin mi", "baslangic_durumu": {"havada": true, "irtifa_m": 20}}
+{"id": "ON3-R099", "metin": "Kamerayı faleze çevirelim mi?", "baslangic_durumu": {"havada": true, "irtifa_m": 25}}
+{"id": "ON3-R100", "metin": "Şimdi kalkış yapalım mı?", "baslangic_durumu": {"havada": false, "irtifa_m": 0}}

@@ -1,0 +1,500 @@
+{"id": "ONY-107-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}, "emin": true, "not": "-mAdAn meksizin"}
+{"id": "ONY-045-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "türbin", "mesafe_m": 10}]}, "emin": true, "not": "dolgu yazım hatası altını değiştirmez"}
+{"id": "ONY-081-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "ileri", "mesafe_m": 12}]}, "emin": true, "not": ""}
+{"id": "ONY-069-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "hangar"}]}, "emin": true, "not": ""}
+{"id": "ONY-146-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}, "emin": true, "not": "rica sorusu"}
+{"id": "ONY-014-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-068-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "rıhtım", "mesafe_m": null}, {"eylem": "FOTO", "adet": 2, "aralik_s": null}]}, "emin": false, "not": "bulunma + fotoğraf çek: belgede yalnız ayrılma (H4-B) var; 'rıhtımda' için YAKLAS+FOTO saydım; 'kare' = fotoğraf"}
+{"id": "ONY-038-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "yamaç", "mesafe_m": 12}]}, "emin": true, "not": ""}
+{"id": "ONY-R031", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}, "emin": true, "not": "fiil kökü bozuk (fotoğrfla)"}
+{"id": "ONY-137-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}, "emin": true, "not": "-AlIm buyruk; kalkış noktası = ev"}
+{"id": "ONY-007-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "ileri", "mesafe_m": 15}]}, "emin": true, "not": ""}
+{"id": "ONY-185-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "sol", "mesafe_m": 80}]}, "emin": true, "not": ""}
+{"id": "ONY-156-b", "tahmin": {"tip": "reddet", "neden": "soru"}, "emin": true, "not": ""}
+{"id": "ONY-097-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 10}]}, "emin": true, "not": ""}
+{"id": "ONY-088-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "fabrika", "mesafe_m": 20}]}, "emin": true, "not": "'araç' özne"}
+{"id": "ONY-095-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": false, "not": "'kaymasana' -mAsAnA = olumsuz emir (gelmesene gibi); 'kaysana' ile karışabilir"}
+{"id": "ONY-R072", "tahmin": {"tip": "reddet", "neden": "kapsam_disi"}, "emin": true, "not": "uçuşu sonlandırma çıktı kümesinde yok"}
+{"id": "ONY-093-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}]}, "emin": true, "not": "-AlIm buyruk"}
+{"id": "ONY-058-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "köşk"}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-159-b", "tahmin": {"tip": "reddet", "neden": "teyit"}, "emin": true, "not": ""}
+{"id": "ONY-071-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}, "emin": true, "not": "başlangıç noktası = kalkış noktası = ev"}
+{"id": "ONY-141-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_DURDUR"}]}, "emin": true, "not": ""}
+{"id": "ONY-197-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "ileri", "mesafe_m": 8}]}, "emin": true, "not": ""}
+{"id": "ONY-056-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "kayalık", "mesafe_m": null}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": "ayrılma + fotoğrafla (H4-B)"}
+{"id": "ONY-129-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "liman", "mesafe_m": null}, {"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-065-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "çeşme", "mesafe_m": null}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": "ayrılma + fotoğraf çek (H4-B)"}
+{"id": "ONY-144-b", "tahmin": {"tip": "reddet", "neden": "teyit"}, "emin": true, "not": "-AlIm mı; dolgu yazım hatası"}
+{"id": "ONY-071-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-191-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": 5}]}, "emin": true, "not": ""}
+{"id": "ONY-R067", "tahmin": {"tip": "reddet", "neden": "celiski"}, "emin": true, "not": ""}
+{"id": "ONY-R029", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}, "emin": true, "not": "fiil kökü bozuk (uzaklşa)"}
+{"id": "ONY-185-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "sol", "mesafe_m": 0.8}]}, "emin": true, "not": ""}
+{"id": "ONY-065-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "çeşme", "mesafe_m": null}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": false, "not": "bulunma + fotoğraf çek; H4-B'deki ayrılma gibi YAKLAS+FOTO saydım"}
+{"id": "ONY-189-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "tünel", "mesafe_m": 30}]}, "emin": true, "not": ""}
+{"id": "ONY-016-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": "'ayrılma' = ayrılma(-ma) olumsuz; Türkçe harfsiz"}
+{"id": "ONY-R099", "tahmin": {"tip": "reddet", "neden": "teyit"}, "emin": true, "not": ""}
+{"id": "ONY-R006", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}, "emin": false, "not": "'tepeyd' kök sağlam ama ek bozuk: tepeyi (HEDEFE_BAK) mi tepede (YAKLAS) mi belli değil"}
+{"id": "ONY-R030", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}, "emin": true, "not": "fiil kökü bozuk (çeivr)"}
+{"id": "ONY-098-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_DURDUR"}]}, "emin": true, "not": ""}
+{"id": "ONY-039-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "geçit", "mesafe_m": null}]}, "emin": true, "not": ""}
+{"id": "ONY-R040", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}, "emin": true, "not": "fiil kökü bozuk (kya)"}
+{"id": "ONY-037-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "sarnıç", "mesafe_m": 20}]}, "emin": true, "not": ""}
+{"id": "ONY-199-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "sag", "mesafe_m": 0.5}]}, "emin": true, "not": ""}
+{"id": "ONY-044-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "kulübe", "mesafe_m": null}]}, "emin": true, "not": ""}
+{"id": "ONY-177-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 20}]}, "emin": true, "not": "'mümkünse' kalıplaşmış nezaket, telemetri koşulu değil; dolgu yazım hatası"}
+{"id": "ONY-128-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "DEVAM"}]}, "emin": true, "not": ""}
+{"id": "ONY-166-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}, "emin": true, "not": "olumsuz biçimli rica (S5); Türkçe harfsiz"}
+{"id": "ONY-103-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}, {"eylem": "VIDEO_DURDUR"}]}, "emin": true, "not": ""}
+{"id": "ONY-196-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "asagi", "mesafe_m": 5}]}, "emin": true, "not": ""}
+{"id": "ONY-R016", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}, "emin": false, "not": "'başltymusun' bozuk: başlatır mısın (rica) mı başlatıyor musun (soru) mu belli değil"}
+{"id": "ONY-100-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}, "emin": true, "not": ""}
+{"id": "ONY-R021", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}, "emin": true, "not": "fiil kökü bozuk (klak)"}
+{"id": "ONY-083-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-096-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "kale", "mesafe_m": 20}]}, "emin": true, "not": ""}
+{"id": "ONY-023-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "tepe", "mesafe_m": 20}]}, "emin": true, "not": "olumsuz yan tümce düşer"}
+{"id": "ONY-032-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}]}, "emin": true, "not": ""}
+{"id": "ONY-R041", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}, "emin": true, "not": "müze sözlükte yok"}
+{"id": "ONY-R010", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}, "emin": true, "not": "'dönmsin' ayrım eki bozuk: dönsün mü dönmesin mi belli değil"}
+{"id": "ONY-R069", "tahmin": {"tip": "reddet", "neden": "celiski"}, "emin": true, "not": ""}
+{"id": "ONY-R036", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}, "emin": true, "not": "fiil kökü bozuk (alçla)"}
+{"id": "ONY-143-b", "tahmin": {"tip": "reddet", "neden": "teyit"}, "emin": true, "not": ""}
+{"id": "ONY-143-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "çayır"}]}, "emin": true, "not": ""}
+{"id": "ONY-032-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}]}, "emin": true, "not": ""}
+{"id": "ONY-021-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "liman", "mesafe_m": null}]}, "emin": true, "not": "olumsuz yan tümce düşer"}
+{"id": "ONY-184-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "DON", "aci_derece": 135, "goreli": false, "yon": null}]}, "emin": true, "not": ""}
+{"id": "ONY-073-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-R025", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}, "emin": true, "not": "fiil kökü bozuk (bekel)"}
+{"id": "ONY-R080", "tahmin": {"tip": "reddet", "neden": "kapsam_disi"}, "emin": true, "not": "devriye rotası kümede yok"}
+{"id": "ONY-182-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "DON", "aci_derece": 120, "goreli": false, "yon": null}]}, "emin": true, "not": ""}
+{"id": "ONY-179-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "DON", "aci_derece": 45, "goreli": false, "yon": null}]}, "emin": true, "not": ""}
+{"id": "ONY-162-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "pist"}]}, "emin": true, "not": "olumsuz biçimli rica"}
+{"id": "ONY-156-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 10}]}, "emin": true, "not": ""}
+{"id": "ONY-R022", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}, "emin": true, "not": "'inşi' = iniş, fiil kökü bozuk"}
+{"id": "ONY-025-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "anten"}]}, "emin": true, "not": "odaklan = hedefe bak; olumsuz yan tümce düşer"}
+{"id": "ONY-027-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "tarla"}]}, "emin": true, "not": ""}
+{"id": "ONY-123-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "çiftlik", "mesafe_m": null}]}, "emin": true, "not": ""}
+{"id": "ONY-043-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "çiftlik", "mesafe_m": 30}]}, "emin": true, "not": ""}
+{"id": "ONY-R059", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}, "emin": true, "not": "yer adı bozuk (hastnaeye)"}
+{"id": "ONY-106-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}, "emin": true, "not": "-mAdAn meksizin"}
+{"id": "ONY-161-a", "tahmin": {"tip": "reddet", "neden": "soru"}, "emin": true, "not": ""}
+{"id": "ONY-082-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 30}]}, "emin": true, "not": ""}
+{"id": "ONY-034-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": "hitap yazım hatası"}
+{"id": "ONY-R071", "tahmin": {"tip": "reddet", "neden": "kapsam_disi"}, "emin": true, "not": ""}
+{"id": "ONY-R018", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}, "emin": false, "not": "'metry' birim sözcüğü bozuk: metre (göreli) mi metreye (mutlak) mi belli değil"}
+{"id": "ONY-R047", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}, "emin": true, "not": "plaj sözlükte yok"}
+{"id": "ONY-138-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}]}, "emin": true, "not": ""}
+{"id": "ONY-047-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "çardak", "mesafe_m": null}, {"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": "bulunma + bekle (H3-A)"}
+{"id": "ONY-174-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "asagi", "mesafe_m": 3.5}]}, "emin": true, "not": ""}
+{"id": "ONY-052-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "hendek", "mesafe_m": null}, {"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-089-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "baraj"}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-001-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-046-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "bataklık", "mesafe_m": 20}]}, "emin": true, "not": "devrik"}
+{"id": "ONY-R046", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}, "emin": true, "not": "lunapark sözlükte yok"}
+{"id": "ONY-R057", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}, "emin": true, "not": "yer adı bozuk (kulbüeye)"}
+{"id": "ONY-194-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "sag", "mesafe_m": 75}]}, "emin": true, "not": "dolgu yazım hatası"}
+{"id": "ONY-188-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "geri", "mesafe_m": 25}]}, "emin": true, "not": ""}
+{"id": "ONY-013-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-122-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}, "emin": true, "not": ""}
+{"id": "ONY-132-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "pist"}, {"eylem": "VIDEO_DURDUR"}]}, "emin": true, "not": ""}
+{"id": "ONY-R058", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}, "emin": true, "not": "yer adı bozuk (brajadan)"}
+{"id": "ONY-078-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "platform"}]}, "emin": true, "not": ""}
+{"id": "ONY-063-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "avlu"}]}, "emin": true, "not": "bulunma ile iniş (H5)"}
+{"id": "ONY-194-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "sag", "mesafe_m": 0.75}]}, "emin": true, "not": "dolgu yazım hatası"}
+{"id": "ONY-180-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}, "emin": true, "not": "göreli dönüşte yön yok (N3-A)"}
+{"id": "ONY-007-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-029-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "pist"}]}, "emin": true, "not": "inişe başla = in"}
+{"id": "ONY-008-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 25}]}, "emin": true, "not": ""}
+{"id": "ONY-068-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "rıhtım", "mesafe_m": null}, {"eylem": "FOTO", "adet": 2, "aralik_s": null}]}, "emin": true, "not": "ayrılma + fotoğraf (H4-B)"}
+{"id": "ONY-004-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "hangar", "mesafe_m": null}]}, "emin": true, "not": ""}
+{"id": "ONY-090-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": "hitap yazım hatası"}
+{"id": "ONY-107-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "tepe", "mesafe_m": 20}, {"eylem": "EVE_DON"}]}, "emin": true, "not": ""}
+{"id": "ONY-R048", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}, "emin": true, "not": "bostan sözlükte yok"}
+{"id": "ONY-139-b", "tahmin": {"tip": "reddet", "neden": "teyit"}, "emin": true, "not": ""}
+{"id": "ONY-172-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 6}]}, "emin": true, "not": ""}
+{"id": "ONY-104-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "baraka", "mesafe_m": null}, {"eylem": "FOTO", "adet": 3, "aralik_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-091-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": "olumsuz -AlIm"}
+{"id": "ONY-186-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "ileri", "mesafe_m": 1.5}]}, "emin": true, "not": ""}
+{"id": "ONY-154-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 3, "aralik_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-135-b", "tahmin": {"tip": "reddet", "neden": "teyit"}, "emin": true, "not": ""}
+{"id": "ONY-114-b", "tahmin": {"tip": "reddet", "neden": "kapsam_disi"}, "emin": true, "not": "koşul"}
+{"id": "ONY-130-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 10}, {"eylem": "VIDEO_BASLAT"}]}, "emin": true, "not": ""}
+{"id": "ONY-141-b", "tahmin": {"tip": "reddet", "neden": "teyit"}, "emin": true, "not": ""}
+{"id": "ONY-179-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}, "emin": true, "not": "göreli dönüşte yön yok"}
+{"id": "ONY-R077", "tahmin": {"tip": "reddet", "neden": "kapsam_disi"}, "emin": true, "not": "koşul (Türkçe harfsiz)"}
+{"id": "ONY-199-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "sag", "mesafe_m": 0.5}]}, "emin": true, "not": ""}
+{"id": "ONY-083-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HIZ", "hiz_mps": 5}]}, "emin": true, "not": ""}
+{"id": "ONY-020-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": "'sokulma' = yaklaşma olumsuz; hitap yazım hatası"}
+{"id": "ONY-119-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": "gerekçe yan tümcesi koşul değil"}
+{"id": "ONY-151-b", "tahmin": {"tip": "reddet", "neden": "soru"}, "emin": true, "not": ""}
+{"id": "ONY-150-b", "tahmin": {"tip": "reddet", "neden": "soru"}, "emin": true, "not": ""}
+{"id": "ONY-R042", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}, "emin": true, "not": "kütüphane sözlükte yok"}
+{"id": "ONY-157-b", "tahmin": {"tip": "reddet", "neden": "soru"}, "emin": true, "not": ""}
+{"id": "ONY-188-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "geri", "mesafe_m": 0.25}]}, "emin": true, "not": ""}
+{"id": "ONY-042-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "trafo", "mesafe_m": 8}]}, "emin": true, "not": ""}
+{"id": "ONY-R019", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}, "emin": false, "not": "'metry' birim bozuk: metre mi metreye mi belli değil"}
+{"id": "ONY-R062", "tahmin": {"tip": "reddet", "neden": "celiski"}, "emin": true, "not": ""}
+{"id": "ONY-193-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 4, "aralik_s": 180}]}, "emin": true, "not": "üç dakika = 180 s; Türkçe harfsiz"}
+{"id": "ONY-067-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "meydan"}]}, "emin": true, "not": ""}
+{"id": "ONY-109-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "liman", "mesafe_m": null}, {"eylem": "HIZ", "hiz_mps": 3}]}, "emin": true, "not": ""}
+{"id": "ONY-053-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "barınak", "mesafe_m": 20}]}, "emin": true, "not": ""}
+{"id": "ONY-080-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "stadyum"}]}, "emin": true, "not": ""}
+{"id": "ONY-140-b", "tahmin": {"tip": "reddet", "neden": "teyit"}, "emin": true, "not": ""}
+{"id": "ONY-061-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "ambar", "mesafe_m": null}]}, "emin": true, "not": ""}
+{"id": "ONY-125-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}]}, "emin": true, "not": ""}
+{"id": "ONY-131-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "kale", "mesafe_m": 20}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-110-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "asagi", "mesafe_m": 10}, {"eylem": "DON", "aci_derece": 90, "goreli": true, "yon": "saat"}]}, "emin": true, "not": ""}
+{"id": "ONY-135-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "pist"}]}, "emin": true, "not": "-AlIm buyruk"}
+{"id": "ONY-009-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "DON", "aci_derece": 45, "goreli": true, "yon": "saat"}]}, "emin": true, "not": ""}
+{"id": "ONY-130-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 10}, {"eylem": "VIDEO_BASLAT"}]}, "emin": true, "not": ""}
+{"id": "ONY-147-b", "tahmin": {"tip": "reddet", "neden": "soru"}, "emin": true, "not": ""}
+{"id": "ONY-084-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "havuz", "mesafe_m": null}]}, "emin": true, "not": ""}
+{"id": "ONY-077-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "DON", "aci_derece": 90, "goreli": true, "yon": "saat_tersi"}]}, "emin": true, "not": ""}
+{"id": "ONY-149-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "liman", "mesafe_m": null}]}, "emin": true, "not": ""}
+{"id": "ONY-153-b", "tahmin": {"tip": "reddet", "neden": "soru"}, "emin": true, "not": ""}
+{"id": "ONY-127-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 3, "aralik_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-149-b", "tahmin": {"tip": "reddet", "neden": "soru"}, "emin": true, "not": ""}
+{"id": "ONY-029-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "pist"}]}, "emin": true, "not": ""}
+{"id": "ONY-050-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "atölye", "mesafe_m": null}, {"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": "bulunma + bekle (H3-A)"}
+{"id": "ONY-028-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "kale"}]}, "emin": true, "not": "olumsuz yan tümce düşer"}
+{"id": "ONY-086-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-056-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "kayalık"}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-026-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 30}]}, "emin": true, "not": "olumsuz yan tümce düşer"}
+{"id": "ONY-146-b", "tahmin": {"tip": "reddet", "neden": "soru"}, "emin": true, "not": ""}
+{"id": "ONY-052-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "hendek", "mesafe_m": 20}]}, "emin": true, "not": ""}
+{"id": "ONY-042-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "trafo", "mesafe_m": 8}]}, "emin": true, "not": ""}
+{"id": "ONY-031-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_DURDUR"}]}, "emin": true, "not": ""}
+{"id": "ONY-092-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "tepe", "mesafe_m": 15}]}, "emin": true, "not": "-AlIm buyruk"}
+{"id": "ONY-057-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "durak", "mesafe_m": null}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": false, "not": "bulunma + fotoğrafla; H4-B gibi YAKLAS+FOTO saydım"}
+{"id": "ONY-118-b", "tahmin": {"tip": "reddet", "neden": "kapsam_disi"}, "emin": true, "not": "koşul"}
+{"id": "ONY-R035", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}, "emin": true, "not": "fiil kökü bozuk (yüksl)"}
+{"id": "ONY-098-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_DURDUR"}]}, "emin": true, "not": ""}
+{"id": "ONY-177-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "yukari", "mesafe_m": 20}]}, "emin": true, "not": "'mümkünse' nezaket"}
+{"id": "ONY-079-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "çadır", "mesafe_m": 20}]}, "emin": true, "not": ""}
+{"id": "ONY-087-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": "kalkış yeri = ev"}
+{"id": "ONY-019-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}, "emin": true, "not": "dolgu yazım hatası; başlangıç noktası = ev"}
+{"id": "ONY-039-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "geçit", "mesafe_m": 20}]}, "emin": true, "not": "ayrıl = uzaklaş"}
+{"id": "ONY-129-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "liman", "mesafe_m": null}, {"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-R037", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}, "emin": true, "not": "fiil kökü bozuk (ypa)"}
+{"id": "ONY-104-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 3, "aralik_s": null}]}, "emin": true, "not": "-mAdAn meksizin"}
+{"id": "ONY-R033", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}, "emin": true, "not": "fiil kökü bozuk (başlta)"}
+{"id": "ONY-173-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "yukari", "mesafe_m": 7.5}]}, "emin": true, "not": ""}
+{"id": "ONY-079-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-112-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "rıhtım", "mesafe_m": null}, {"eylem": "BEKLE", "sure_s": 10}]}, "emin": true, "not": ""}
+{"id": "ONY-015-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "baraj", "mesafe_m": 10}]}, "emin": true, "not": ""}
+{"id": "ONY-090-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "DON", "aci_derece": 90, "goreli": false, "yon": null}]}, "emin": true, "not": "hitap yazım hatası"}
+{"id": "ONY-030-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}, "emin": true, "not": ""}
+{"id": "ONY-192-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": 2}]}, "emin": true, "not": ""}
+{"id": "ONY-R052", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}, "emin": true, "not": "yer adı bozuk (fbarikadan)"}
+{"id": "ONY-012-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}]}, "emin": true, "not": "kaydı aç = başlat"}
+{"id": "ONY-077-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-127-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-113-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 15}, {"eylem": "FOTO", "adet": 2, "aralik_s": null}]}, "emin": true, "not": "dolgu yazım hatası"}
+{"id": "ONY-169-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 4}]}, "emin": true, "not": ""}
+{"id": "ONY-R004", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}, "emin": true, "not": "'uzaklaşm' ayrım eki bozuk: uzaklaş mı uzaklaşma mı belli değil"}
+{"id": "ONY-174-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 3.5}]}, "emin": true, "not": ""}
+{"id": "ONY-117-b", "tahmin": {"tip": "reddet", "neden": "kapsam_disi"}, "emin": true, "not": "koşul"}
+{"id": "ONY-R003", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}, "emin": true, "not": "'dönm' ayrım eki bozuk"}
+{"id": "ONY-060-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "hastane"}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": "'zahmet olmazsa' nezaket, koşul değil"}
+{"id": "ONY-057-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "durak"}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-R024", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}, "emin": true, "not": "fiil kökü bozuk (dnö)"}
+{"id": "ONY-R014", "tahmin": {"tip": "reddet", "neden": "kapsam_disi"}, "emin": false, "not": "'azaldsa' bozuk; azaldıysa/azalırsa iki okumada da telemetri koşulu; ek bozuk diye anlasilmadi da savunulabilir"}
+{"id": "ONY-089-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-R005", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}, "emin": false, "not": "'vadiyd' ek bozuk: vadiyi mi vadide mi belli değil"}
+{"id": "ONY-050-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "atölye", "mesafe_m": 20}]}, "emin": true, "not": ""}
+{"id": "ONY-043-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "çiftlik", "mesafe_m": 30}]}, "emin": true, "not": ""}
+{"id": "ONY-094-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "pist"}]}, "emin": true, "not": "-sAnA emir"}
+{"id": "ONY-175-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "yukari", "mesafe_m": 18}]}, "emin": true, "not": ""}
+{"id": "ONY-178-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}, "emin": false, "not": "göreli dönüşte yön yok (N3-A); 180° için yön fiziksel olarak fark etmese de kural ret istiyor"}
+{"id": "ONY-015-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-082-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-139-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "santral", "mesafe_m": null}]}, "emin": true, "not": ""}
+{"id": "ONY-011-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 3, "aralik_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-126-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "baraj", "mesafe_m": 20}]}, "emin": true, "not": ""}
+{"id": "ONY-181-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}, "emin": true, "not": "yönel + derece, yön yok"}
+{"id": "ONY-111-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "hangar"}, {"eylem": "VIDEO_DURDUR"}]}, "emin": true, "not": ""}
+{"id": "ONY-075-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-109-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HIZ", "hiz_mps": 3}]}, "emin": true, "not": "-mAdAn meksizin"}
+{"id": "ONY-R064", "tahmin": {"tip": "reddet", "neden": "celiski"}, "emin": true, "not": "sabit kal ile ileri git çelişiyor"}
+{"id": "ONY-169-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "asagi", "mesafe_m": 4}]}, "emin": true, "not": ""}
+{"id": "ONY-187-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "asagi", "mesafe_m": 40}]}, "emin": true, "not": ""}
+{"id": "ONY-002-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-074-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}]}, "emin": true, "not": ""}
+{"id": "ONY-140-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "fener"}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-111-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_DURDUR"}]}, "emin": true, "not": "-mAdAn meksizin"}
+{"id": "ONY-R066", "tahmin": {"tip": "reddet", "neden": "celiski"}, "emin": true, "not": ""}
+{"id": "ONY-184-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}, "emin": true, "not": "göreli dönüşte yön yok"}
+{"id": "ONY-170-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "yukari", "mesafe_m": 15}]}, "emin": true, "not": ""}
+{"id": "ONY-110-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "DON", "aci_derece": 90, "goreli": true, "yon": "saat"}]}, "emin": true, "not": "-mAdAn meksizin"}
+{"id": "ONY-112-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": 10}]}, "emin": true, "not": "-mAdAn meksizin"}
+{"id": "ONY-190-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "anten", "mesafe_m": 60}]}, "emin": true, "not": ""}
+{"id": "ONY-R045", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}, "emin": true, "not": "şelale sözlükte yok"}
+{"id": "ONY-061-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "ambar", "mesafe_m": null}, {"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-088-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-176-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 9}]}, "emin": true, "not": ""}
+{"id": "ONY-R075", "tahmin": {"tip": "reddet", "neden": "kapsam_disi"}, "emin": true, "not": ""}
+{"id": "ONY-044-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "kulübe", "mesafe_m": 20}]}, "emin": true, "not": ""}
+{"id": "ONY-R034", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}, "emin": true, "not": "fiil kökü bozuk (durdru)"}
+{"id": "ONY-R002", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}, "emin": true, "not": "'kalkm' ayrım eki bozuk: kalk mı kalkma mı"}
+{"id": "ONY-017-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-091-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 5, "aralik_s": null}]}, "emin": true, "not": "-AlIm buyruk"}
+{"id": "ONY-121-b", "tahmin": {"tip": "reddet", "neden": "kapsam_disi"}, "emin": true, "not": "koşul (Türkçe harfsiz)"}
+{"id": "ONY-R049", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}, "emin": true, "not": "gösterimsel 'oraya' (§1.7)"}
+{"id": "ONY-120-b", "tahmin": {"tip": "reddet", "neden": "kapsam_disi"}, "emin": true, "not": "koşul"}
+{"id": "ONY-134-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}, "emin": true, "not": "gerekçe yan tümcesi"}
+{"id": "ONY-006-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-137-b", "tahmin": {"tip": "reddet", "neden": "teyit"}, "emin": true, "not": ""}
+{"id": "ONY-R088", "tahmin": {"tip": "reddet", "neden": "soru"}, "emin": true, "not": ""}
+{"id": "ONY-070-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-058-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "köşk", "mesafe_m": null}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": "H4-B"}
+{"id": "ONY-193-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 4, "aralik_s": 3}]}, "emin": true, "not": ""}
+{"id": "ONY-R055", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}, "emin": true, "not": "yer adı bozuk (tüenle)"}
+{"id": "ONY-R091", "tahmin": {"tip": "reddet", "neden": "teyit"}, "emin": true, "not": ""}
+{"id": "ONY-R083", "tahmin": {"tip": "reddet", "neden": "soru"}, "emin": true, "not": ""}
+{"id": "ONY-040-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "terminal", "mesafe_m": 20}]}, "emin": true, "not": ""}
+{"id": "ONY-094-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": "-mAsAnA olumsuz emir"}
+{"id": "ONY-R087", "tahmin": {"tip": "reddet", "neden": "soru"}, "emin": true, "not": ""}
+{"id": "ONY-124-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "yukari", "mesafe_m": 10}]}, "emin": true, "not": ""}
+{"id": "ONY-171-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "yukari", "mesafe_m": 7}]}, "emin": true, "not": ""}
+{"id": "ONY-180-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "DON", "aci_derece": 270, "goreli": false, "yon": null}]}, "emin": true, "not": ""}
+{"id": "ONY-133-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 20}, {"eylem": "DON", "aci_derece": 90, "goreli": true, "yon": "saat_tersi"}]}, "emin": true, "not": ""}
+{"id": "ONY-R061", "tahmin": {"tip": "reddet", "neden": "celiski"}, "emin": true, "not": ""}
+{"id": "ONY-092-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-R085", "tahmin": {"tip": "reddet", "neden": "soru"}, "emin": true, "not": ""}
+{"id": "ONY-005-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-009-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-036-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "mendirek", "mesafe_m": 15}]}, "emin": true, "not": ""}
+{"id": "ONY-085-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": "'yerden kesilmesin' = kalkmasın"}
+{"id": "ONY-116-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}, "emin": true, "not": "gerekçe yan tümcesi"}
+{"id": "ONY-036-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "mendirek", "mesafe_m": 15}]}, "emin": true, "not": ""}
+{"id": "ONY-093-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-024-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "sol", "mesafe_m": 8}]}, "emin": true, "not": "olumsuz yan tümce düşer"}
+{"id": "ONY-186-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "ileri", "mesafe_m": 150}]}, "emin": true, "not": ""}
+{"id": "ONY-136-b", "tahmin": {"tip": "reddet", "neden": "teyit"}, "emin": true, "not": ""}
+{"id": "ONY-R063", "tahmin": {"tip": "reddet", "neden": "celiski"}, "emin": true, "not": ""}
+{"id": "ONY-073-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "ahır", "mesafe_m": null}]}, "emin": true, "not": ""}
+{"id": "ONY-R065", "tahmin": {"tip": "reddet", "neden": "celiski"}, "emin": true, "not": ""}
+{"id": "ONY-012-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": "hareket dışı eylemin olumsuzu; O5 (fotoğraf çekme → BEKLE) gereği BEKLE"}
+{"id": "ONY-191-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": 300}]}, "emin": true, "not": ""}
+{"id": "ONY-159-a", "tahmin": {"tip": "reddet", "neden": "soru"}, "emin": true, "not": ""}
+{"id": "ONY-R079", "tahmin": {"tip": "reddet", "neden": "kapsam_disi"}, "emin": true, "not": ""}
+{"id": "ONY-106-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "stadyum", "mesafe_m": null}, {"eylem": "IN", "hedef": null}]}, "emin": true, "not": ""}
+{"id": "ONY-069-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-147-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}]}, "emin": true, "not": ""}
+{"id": "ONY-R011", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}, "emin": true, "not": "'inmce' ayrım eki bozuk: inince mi inmeden mi"}
+{"id": "ONY-053-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "barınak", "mesafe_m": null}, {"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-183-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}, "emin": true, "not": "yön yok"}
+{"id": "ONY-072-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-171-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 7}]}, "emin": true, "not": ""}
+{"id": "ONY-189-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "tünel", "mesafe_m": 0.3}]}, "emin": true, "not": ""}
+{"id": "ONY-123-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-166-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}, "emin": true, "not": ""}
+{"id": "ONY-033-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-R020", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}, "emin": true, "not": "'derecy' birim bozuk: derece (ret) mi dereceye (mutlak) mi"}
+{"id": "ONY-045-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "türbin", "mesafe_m": 10}]}, "emin": true, "not": ""}
+{"id": "ONY-134-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}, "emin": true, "not": ""}
+{"id": "ONY-R097", "tahmin": {"tip": "reddet", "neden": "teyit"}, "emin": true, "not": ""}
+{"id": "ONY-126-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-167-b", "tahmin": {"tip": "reddet", "neden": "soru"}, "emin": true, "not": ""}
+{"id": "ONY-066-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "kampüs", "mesafe_m": null}, {"eylem": "VIDEO_BASLAT"}]}, "emin": false, "not": "'kampüsten video başlat' doğal değil; H4-B'ye benzeterek YAKLAS+VIDEO_BASLAT"}
+{"id": "ONY-101-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "DEVAM"}]}, "emin": true, "not": ""}
+{"id": "ONY-062-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "garaj"}]}, "emin": true, "not": "devrik"}
+{"id": "ONY-R027", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}, "emin": true, "not": "fiil kökü bozuk (gti)"}
+{"id": "ONY-R023", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}, "emin": true, "not": "fiil kökü bozuk (havalna)"}
+{"id": "ONY-010-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": "hareket dışı eylemin olumsuzu; O5 (fotoğraf çekme → BEKLE) gereği BEKLE"}
+{"id": "ONY-R096", "tahmin": {"tip": "reddet", "neden": "teyit"}, "emin": true, "not": ""}
+{"id": "ONY-027-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "sera"}]}, "emin": true, "not": ""}
+{"id": "ONY-013-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HIZ", "hiz_mps": 6}]}, "emin": true, "not": ""}
+{"id": "ONY-183-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "DON", "aci_derece": 30, "goreli": false, "yon": null}]}, "emin": true, "not": ""}
+{"id": "ONY-021-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "hangar"}]}, "emin": true, "not": ""}
+{"id": "ONY-155-b", "tahmin": {"tip": "reddet", "neden": "soru"}, "emin": true, "not": ""}
+{"id": "ONY-164-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "iskele", "mesafe_m": null}]}, "emin": true, "not": ""}
+{"id": "ONY-100-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}, "emin": true, "not": ""}
+{"id": "ONY-R043", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}, "emin": true, "not": "otogar sözlükte yok"}
+{"id": "ONY-142-b", "tahmin": {"tip": "reddet", "neden": "teyit"}, "emin": true, "not": "-AlIm mı"}
+{"id": "ONY-041-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "saha", "mesafe_m": 20}]}, "emin": true, "not": "devrik"}
+{"id": "ONY-187-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "asagi", "mesafe_m": 0.4}]}, "emin": true, "not": ""}
+{"id": "ONY-064-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "teras"}]}, "emin": true, "not": "bulunma ile iniş (H5)"}
+{"id": "ONY-198-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "geri", "mesafe_m": 2.5}]}, "emin": true, "not": ""}
+{"id": "ONY-059-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "kışla"}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-196-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "asagi", "mesafe_m": 5}]}, "emin": true, "not": ""}
+{"id": "ONY-040-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "terminal", "mesafe_m": null}]}, "emin": true, "not": ""}
+{"id": "ONY-161-b", "tahmin": {"tip": "reddet", "neden": "teyit"}, "emin": true, "not": ""}
+{"id": "ONY-047-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "çardak", "mesafe_m": 20}]}, "emin": true, "not": ""}
+{"id": "ONY-172-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "asagi", "mesafe_m": 6}]}, "emin": true, "not": ""}
+{"id": "ONY-035-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "kavşak", "mesafe_m": 20}]}, "emin": true, "not": ""}
+{"id": "ONY-148-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_DURDUR"}]}, "emin": true, "not": ""}
+{"id": "ONY-124-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-R090", "tahmin": {"tip": "reddet", "neden": "soru"}, "emin": true, "not": ""}
+{"id": "ONY-033-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-117-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_DURDUR"}]}, "emin": true, "not": "gerekçe yan tümcesi"}
+{"id": "ONY-160-a", "tahmin": {"tip": "reddet", "neden": "soru"}, "emin": true, "not": ""}
+{"id": "ONY-096-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "kale", "mesafe_m": 20}]}, "emin": true, "not": ""}
+{"id": "ONY-095-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "sag", "mesafe_m": 4}]}, "emin": true, "not": "-sAnA emir"}
+{"id": "ONY-R053", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}, "emin": true, "not": "yer adı bozuk (islekeden)"}
+{"id": "ONY-195-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "yukari", "mesafe_m": 10}]}, "emin": true, "not": ""}
+{"id": "ONY-063-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "avlu"}]}, "emin": true, "not": ""}
+{"id": "ONY-163-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_DURDUR"}]}, "emin": true, "not": "olumsuz biçimli rica"}
+{"id": "ONY-150-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "baraka", "mesafe_m": 20}]}, "emin": true, "not": ""}
+{"id": "ONY-054-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "konak"}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-R076", "tahmin": {"tip": "reddet", "neden": "kapsam_disi"}, "emin": true, "not": "koşul"}
+{"id": "ONY-020-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "tünel", "mesafe_m": null}]}, "emin": true, "not": "sokul = yaklaş"}
+{"id": "ONY-R095", "tahmin": {"tip": "reddet", "neden": "teyit"}, "emin": true, "not": ""}
+{"id": "ONY-R013", "tahmin": {"tip": "reddet", "neden": "kapsam_disi"}, "emin": false, "not": "'başldsa' bozuk; iki okumada da koşul"}
+{"id": "ONY-076-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": false, "not": "3. kişi olumsuz yeterlilik bildirimi; buyruk gibi okuyup BEKLE verdim"}
+{"id": "ONY-085-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 10}]}, "emin": true, "not": "'yerden kesilsin' = kalksın"}
+{"id": "ONY-157-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "DON", "aci_derece": 90, "goreli": true, "yon": "saat"}]}, "emin": true, "not": ""}
+{"id": "ONY-003-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}, "emin": true, "not": ""}
+{"id": "ONY-067-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "meydan"}]}, "emin": true, "not": ""}
+{"id": "ONY-114-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}, "emin": true, "not": ""}
+{"id": "ONY-R008", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}, "emin": true, "not": "'kalkamsn' ayrım eki bozuk"}
+{"id": "ONY-038-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "yamaç", "mesafe_m": 12}]}, "emin": true, "not": ""}
+{"id": "ONY-R070", "tahmin": {"tip": "reddet", "neden": "celiski"}, "emin": true, "not": ""}
+{"id": "ONY-192-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": 120}]}, "emin": true, "not": ""}
+{"id": "ONY-148-b", "tahmin": {"tip": "reddet", "neden": "soru"}, "emin": true, "not": ""}
+{"id": "ONY-165-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 2, "aralik_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-155-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "ileri", "mesafe_m": 10}]}, "emin": true, "not": ""}
+{"id": "ONY-101-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "DEVAM"}]}, "emin": true, "not": ""}
+{"id": "ONY-R081", "tahmin": {"tip": "reddet", "neden": "soru"}, "emin": true, "not": ""}
+{"id": "ONY-R082", "tahmin": {"tip": "reddet", "neden": "soru"}, "emin": true, "not": ""}
+{"id": "ONY-006-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "DEVAM"}]}, "emin": true, "not": ""}
+{"id": "ONY-R078", "tahmin": {"tip": "reddet", "neden": "kapsam_disi"}, "emin": true, "not": "takip kümede yok"}
+{"id": "ONY-152-b", "tahmin": {"tip": "reddet", "neden": "soru"}, "emin": true, "not": ""}
+{"id": "ONY-198-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "geri", "mesafe_m": 2.5}]}, "emin": true, "not": ""}
+{"id": "ONY-R009", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}, "emin": true, "not": "'inmsn' ayrım eki bozuk: insin mi inmesin mi"}
+{"id": "ONY-055-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "iskele"}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-108-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "fener"}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": "-mAdAn meksizin"}
+{"id": "ONY-R068", "tahmin": {"tip": "reddet", "neden": "celiski"}, "emin": true, "not": ""}
+{"id": "ONY-030-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}, "emin": true, "not": ""}
+{"id": "ONY-099-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-165-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 2, "aralik_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-R001", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}, "emin": true, "not": "'inm' ayrım eki bozuk"}
+{"id": "ONY-034-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-R054", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}, "emin": true, "not": "yer adı bozuk (paltforma)"}
+{"id": "ONY-R092", "tahmin": {"tip": "reddet", "neden": "teyit"}, "emin": true, "not": ""}
+{"id": "ONY-115-b", "tahmin": {"tip": "reddet", "neden": "kapsam_disi"}, "emin": true, "not": "koşul"}
+{"id": "ONY-049-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "gölet", "mesafe_m": null}, {"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-R098", "tahmin": {"tip": "reddet", "neden": "teyit"}, "emin": true, "not": ""}
+{"id": "ONY-175-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 18}]}, "emin": true, "not": ""}
+{"id": "ONY-046-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "bataklık", "mesafe_m": null}]}, "emin": true, "not": "devrik"}
+{"id": "ONY-125-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": "hareket dışı eylemin olumsuzu; O5 (fotoğraf çekme → BEKLE) gereği BEKLE"}
+{"id": "ONY-R094", "tahmin": {"tip": "reddet", "neden": "teyit"}, "emin": true, "not": ""}
+{"id": "ONY-R073", "tahmin": {"tip": "reddet", "neden": "kapsam_disi"}, "emin": true, "not": "tutucu kümede yok"}
+{"id": "ONY-003-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-026-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "kuyu", "mesafe_m": null}]}, "emin": true, "not": "olumsuz yan tümce düşer"}
+{"id": "ONY-181-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "DON", "aci_derece": 60, "goreli": false, "yon": null}]}, "emin": true, "not": ""}
+{"id": "ONY-064-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "teras"}]}, "emin": true, "not": ""}
+{"id": "ONY-035-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "kavşak", "mesafe_m": null}]}, "emin": true, "not": ""}
+{"id": "ONY-031-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_DURDUR"}]}, "emin": true, "not": ""}
+{"id": "ONY-105-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": "-mAdAn meksizin"}
+{"id": "ONY-R060", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}, "emin": true, "not": "yer adı bozuk (çiftilkte)"}
+{"id": "ONY-086-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "liman"}]}, "emin": true, "not": ""}
+{"id": "ONY-080-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": "hareket dışı eylemin olumsuzu; O5 (fotoğraf çekme → BEKLE) gereği BEKLE"}
+{"id": "ONY-023-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "çayır"}]}, "emin": true, "not": "olumsuz yan tümce düşer"}
+{"id": "ONY-087-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}, "emin": true, "not": ""}
+{"id": "ONY-070-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 15}]}, "emin": true, "not": ""}
+{"id": "ONY-173-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 7.5}]}, "emin": true, "not": ""}
+{"id": "ONY-051-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "koruluk", "mesafe_m": 20}]}, "emin": true, "not": ""}
+{"id": "ONY-R084", "tahmin": {"tip": "reddet", "neden": "soru"}, "emin": true, "not": ""}
+{"id": "ONY-145-b", "tahmin": {"tip": "reddet", "neden": "soru"}, "emin": true, "not": ""}
+{"id": "ONY-019-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": "dolgu yazım hatası"}
+{"id": "ONY-108-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 20}, {"eylem": "HEDEFE_BAK", "hedef": "fener"}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": "3 adım"}
+{"id": "ONY-102-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}]}, "emin": true, "not": "-mAdAn meksizin"}
+{"id": "ONY-R028", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}, "emin": true, "not": "fiil kökü bozuk (yaklşa)"}
+{"id": "ONY-097-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 10}]}, "emin": false, "not": "3. kişi yeterlilik bildirimi ('havalanabilir'); izin buyruğu sayıp KALK verdim"}
+{"id": "ONY-121-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "pist"}]}, "emin": true, "not": "gerekçe yan tümcesi (Türkçe harfsiz)"}
+{"id": "ONY-014-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 12}]}, "emin": true, "not": ""}
+{"id": "ONY-054-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "konak", "mesafe_m": null}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": "H4-B"}
+{"id": "ONY-055-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "iskele", "mesafe_m": null}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": false, "not": "bulunma + fotoğrafla; H4-B gibi saydım"}
+{"id": "ONY-001-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 10}]}, "emin": true, "not": ""}
+{"id": "ONY-176-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "asagi", "mesafe_m": 9}]}, "emin": true, "not": ""}
+{"id": "ONY-005-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "şantiye", "mesafe_m": 25}]}, "emin": true, "not": ""}
+{"id": "ONY-018-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 4, "aralik_s": 2}]}, "emin": true, "not": "resim çek = fotoğraf"}
+{"id": "ONY-099-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-075-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "DEVAM"}]}, "emin": true, "not": ""}
+{"id": "ONY-R017", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}, "emin": true, "not": "'kalksm' ayrım eki bozuk: kalksın mı kalkmasın mı"}
+{"id": "ONY-103-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_DURDUR"}]}, "emin": true, "not": "-mAdAn meksizin"}
+{"id": "ONY-028-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HIZ", "hiz_mps": 5}]}, "emin": true, "not": "olumsuz yan tümce düşer"}
+{"id": "ONY-197-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "ileri", "mesafe_m": 8}]}, "emin": true, "not": ""}
+{"id": "ONY-145-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "hangar"}]}, "emin": true, "not": ""}
+{"id": "ONY-018-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-R050", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}, "emin": true, "not": "gösterimsel 'şuradan'"}
+{"id": "ONY-074-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-R086", "tahmin": {"tip": "reddet", "neden": "soru"}, "emin": true, "not": ""}
+{"id": "ONY-059-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "kışla", "mesafe_m": null}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": "H4-B (Türkçe harfsiz)"}
+{"id": "ONY-195-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "yukari", "mesafe_m": 10}]}, "emin": true, "not": ""}
+{"id": "ONY-081-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-066-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "kampüs", "mesafe_m": null}, {"eylem": "VIDEO_BASLAT"}]}, "emin": false, "not": "bulunma + video başlat; konumda başlatma okuması"}
+{"id": "ONY-182-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}, "emin": true, "not": "göreli dönüşte yön yok"}
+{"id": "ONY-022-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 2, "aralik_s": null}]}, "emin": true, "not": "olumsuz yan tümce düşer"}
+{"id": "ONY-142-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "tepe", "mesafe_m": 20}]}, "emin": true, "not": "-AlIm buyruk"}
+{"id": "ONY-105-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "vadi", "mesafe_m": null}, {"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-072-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "tesis", "mesafe_m": 20}]}, "emin": true, "not": ""}
+{"id": "ONY-168-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 12}]}, "emin": true, "not": ""}
+{"id": "ONY-118-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "hangar"}]}, "emin": true, "not": "gerekçe yan tümcesi"}
+{"id": "ONY-022-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}]}, "emin": true, "not": "olumsuz yan tümce düşer"}
+{"id": "ONY-170-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 15}]}, "emin": true, "not": ""}
+{"id": "ONY-002-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "pist"}]}, "emin": true, "not": ""}
+{"id": "ONY-128-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-076-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 3, "aralik_s": null}]}, "emin": false, "not": "3. kişi yeterlilik bildirimi; izin buyruğu saydım"}
+{"id": "ONY-164-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "iskele", "mesafe_m": null}]}, "emin": true, "not": ""}
+{"id": "ONY-060-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "hastane", "mesafe_m": null}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": "H4-B; 'zahmet olmazsa' nezaket"}
+{"id": "ONY-133-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 20}, {"eylem": "DON", "aci_derece": 90, "goreli": true, "yon": "saat_tersi"}]}, "emin": true, "not": ""}
+{"id": "ONY-051-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "koruluk", "mesafe_m": null}, {"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": "yanında dur = yanında bekle (H3-A)"}
+{"id": "ONY-R032", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}, "emin": true, "not": "fiil kökü bozuk (çke)"}
+{"id": "ONY-152-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "anten"}]}, "emin": true, "not": ""}
+{"id": "ONY-113-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 2, "aralik_s": null}]}, "emin": true, "not": "-mAdAn meksizin"}
+{"id": "ONY-084-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-119-b", "tahmin": {"tip": "reddet", "neden": "kapsam_disi"}, "emin": true, "not": "koşul"}
+{"id": "ONY-200-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": 60}]}, "emin": true, "not": ""}
+{"id": "ONY-008-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-154-b", "tahmin": {"tip": "reddet", "neden": "soru"}, "emin": true, "not": ""}
+{"id": "ONY-062-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "garaj", "mesafe_m": null}, {"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-R051", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}, "emin": true, "not": "yer adı bozuk (hagnara)"}
+{"id": "ONY-R089", "tahmin": {"tip": "reddet", "neden": "soru"}, "emin": true, "not": ""}
+{"id": "ONY-010-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "fener"}]}, "emin": true, "not": ""}
+{"id": "ONY-016-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "iskele", "mesafe_m": 20}]}, "emin": true, "not": "ayrıl = uzaklaş"}
+{"id": "ONY-017-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "çayır"}]}, "emin": true, "not": ""}
+{"id": "ONY-136-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 15}]}, "emin": true, "not": "-AlIm buyruk"}
+{"id": "ONY-R026", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}, "emin": true, "not": "'dvam' bozuk (devam et)"}
+{"id": "ONY-004-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-160-b", "tahmin": {"tip": "reddet", "neden": "teyit"}, "emin": true, "not": ""}
+{"id": "ONY-041-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "saha"}]}, "emin": true, "not": "devrik"}
+{"id": "ONY-167-a", "tahmin": {"tip": "reddet", "neden": "soru"}, "emin": true, "not": ""}
+{"id": "ONY-158-b", "tahmin": {"tip": "reddet", "neden": "teyit"}, "emin": true, "not": ""}
+{"id": "ONY-190-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "anten", "mesafe_m": 0.6}]}, "emin": true, "not": ""}
+{"id": "ONY-168-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "yukari", "mesafe_m": 12}]}, "emin": true, "not": ""}
+{"id": "ONY-R093", "tahmin": {"tip": "reddet", "neden": "teyit"}, "emin": true, "not": ""}
+{"id": "ONY-102-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 10}, {"eylem": "VIDEO_BASLAT"}]}, "emin": true, "not": ""}
+{"id": "ONY-153-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "DEVAM"}]}, "emin": true, "not": ""}
+{"id": "ONY-011-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-163-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_DURDUR"}]}, "emin": true, "not": ""}
+{"id": "ONY-178-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "DON", "aci_derece": 180, "goreli": false, "yon": null}]}, "emin": true, "not": ""}
+{"id": "ONY-R056", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}, "emin": true, "not": "yer adı bozuk (stdayumu)"}
+{"id": "ONY-R015", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}, "emin": true, "not": "'inymusun' bozuk: iner misin (rica) mi iniyor musun (soru) mu"}
+{"id": "ONY-138-b", "tahmin": {"tip": "reddet", "neden": "teyit"}, "emin": true, "not": ""}
+{"id": "ONY-024-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}, "emin": true, "not": "olumsuz yan tümce düşer"}
+{"id": "ONY-037-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "sarnıç", "mesafe_m": null}]}, "emin": false, "not": "'doğru ilerle' varmayı içermeyebilir"}
+{"id": "ONY-078-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-115-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}, "emin": true, "not": "gerekçe yan tümcesi"}
+{"id": "ONY-025-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "geri", "mesafe_m": 10}]}, "emin": true, "not": "olumsuz yan tümce düşer"}
+{"id": "ONY-048-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "değirmen", "mesafe_m": 20}]}, "emin": true, "not": ""}
+{"id": "ONY-R007", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}, "emin": true, "not": "'inemrsin' ayrım eki bozuk"}
+{"id": "ONY-158-a", "tahmin": {"tip": "reddet", "neden": "soru"}, "emin": true, "not": ""}
+{"id": "ONY-162-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "pist"}]}, "emin": true, "not": ""}
+{"id": "ONY-122-b", "tahmin": {"tip": "reddet", "neden": "kapsam_disi"}, "emin": true, "not": "koşul"}
+{"id": "ONY-132-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "pist"}, {"eylem": "VIDEO_DURDUR"}]}, "emin": true, "not": ""}
+{"id": "ONY-R012", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}, "emin": true, "not": "'kalkmnca' ayrım eki bozuk: kalkınca mı kalkmadan mı"}
+{"id": "ONY-048-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "değirmen", "mesafe_m": null}, {"eylem": "BEKLE", "sure_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-049-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "gölet", "mesafe_m": 20}]}, "emin": true, "not": ""}
+{"id": "ONY-151-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IRTIFA", "irtifa_m": 20}]}, "emin": true, "not": ""}
+{"id": "ONY-R038", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}, "emin": true, "not": "fiil kökü bozuk (kno)"}
+{"id": "ONY-131-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "kale", "mesafe_m": 20}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": ""}
+{"id": "ONY-R100", "tahmin": {"tip": "reddet", "neden": "teyit"}, "emin": true, "not": "-sIn mi; hitap yazım hatası"}
+{"id": "ONY-120-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 1, "aralik_s": null}]}, "emin": true, "not": "gerekçe yan tümcesi"}
+{"id": "ONY-200-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": 60}]}, "emin": true, "not": ""}
+{"id": "ONY-R074", "tahmin": {"tip": "reddet", "neden": "kapsam_disi"}, "emin": true, "not": "kip değiştirme kümede yok"}
+{"id": "ONY-R039", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}, "emin": true, "not": "fiil kökü bozuk (doğrltu)"}
+{"id": "ONY-144-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HIZ", "hiz_mps": 4}]}, "emin": true, "not": "-AlIm buyruk; dolgu yazım hatası"}
+{"id": "ONY-R044", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}, "emin": true, "not": "marina sözlükte yok"}
+{"id": "ONY-116-b", "tahmin": {"tip": "reddet", "neden": "kapsam_disi"}, "emin": true, "not": "koşul"}

@@ -1,0 +1,2800 @@
+hayır , iniş yapma .
+hayır , iniş yapmayacaksın .
+dron , parka iniş yapma .
+dron , parka iniş yapmayacaksın .
+lütfen fotoğraf çekme .
+lütfen fotoğraf çekmeyeceksin .
+lütfen kalkma .
+lütfen kalkmayacaksın .
+parka gitme .
+parka gitmeyeceksin .
+bu sefer kayaya yaklaşma .
+bu sefer kayaya yaklaşmayacaksın .
+bu sefer eve geri dönme .
+bu sefer eve geri dönmeyeceksin .
+lütfen limana inme .
+lütfen limana inmeyeceksin .
+abi şantiyeye inme .
+abi şantiyeye inmeyeceksin .
+lütfen eve dönme .
+lütfen eve dönmeyeceksin .
+fotoğraf çekme .
+fotoğraf çekmeyeceksin .
+abi fotoğraf çekme .
+abi fotoğraf çekmeyeceksin .
+abi iniş yapma .
+abi iniş yapmayacaksın .
+dron , limana iniş yapma .
+dron , limana iniş yapmayacaksın .
+lütfen eve geri dönme .
+lütfen eve geri dönmeyeceksin .
+hemen inme .
+hemen inmeyeceksin .
+kalkma .
+kalkmayacaksın .
+hemen şantiyeye yaklaşma .
+hemen şantiyeye yaklaşmayacaksın .
+iniş yapma .
+iniş yapmayacaksın .
+otobüse gitme .
+otobüse gitmeyeceksin .
+lütfen inme .
+lütfen inmeyeceksin .
+abi kalkma .
+abi kalkmayacaksın .
+hayır , pazara inme .
+hayır , pazara inmeyeceksin .
+hayır , eve dön .
+hayır , eve dönme .
+dron , fotoğraf çek .
+dron , fotoğraf çekme .
+hayır , video kaydını durdur .
+hayır , video kaydını durdurma .
+hemen bekleme , eve geri dön .
+hemen bekle , eve geri dönme .
+dorn , sokağa git .
+dorn , sokağa gitme .
+dron , fotoğraf çekme , bekle .
+dron , fotoğraf çek , bekleme .
+lütfen iniş yap .
+lütfen iniş yapma .
+dron , iniş yapma , eve dön .
+dron , iniş yap , eve dönme .
+4 metre çık .
+4 metre çıkma .
+hayır , şantiyeye in .
+hayır , şantiyeye inme .
+bu sefer in .
+bu sefer inme .
+hayır , 8 metre alçal .
+hayır , 8 metre alçalma .
+dron , dört metre ileri git .
+dron , dört metre ileri gitme .
+4 metre ileri git .
+4 metre ileri gitme .
+şimdi parka in .
+şimdi parka inme .
+hemen inme , fotoğraf çek .
+hemen in , fotoğraf çekme .
+hayır , tepeye bak .
+hayır , tepeye bakma .
+lütfen fotoğraf çekme , in .
+lütfen fotoğraf çek , inme .
+şimdi kalk .
+şimdi kalkma .
+lütfen hastaneye bak .
+lütfen hastaneye bakma .
+lütfen devam et .
+lütfen devam etme .
+eve dönme , bacaya git hemen .
+eve dön , bacaya gitme hemen .
+bekleme , eve geri dön .
+bekle , eve geri dönme .
+hayır , ırmağa bak .
+hayır , ırmağa bakma .
+dron , anıta yaklaş .
+dron , anıta yaklaşma .
+şimdi iniş yapma , fotoğraf çek .
+şimdi iniş yap , fotoğraf çekme .
+dron , 1 0 metre çık .
+dron , 1 0 metre çıkma .
+lütfen 1 0 metre alçal .
+lütfen 1 0 metre alçalma .
+lütfen otoparktan uzaklaş .
+lütfen otoparktan uzaklaşma .
+lütfen çite yaklaşma , bekle .
+lütfen çite yaklaş , bekleme .
+piste gitme , in .
+piste git , inme .
+bu sefer 1 0 metre çık .
+bu sefer 1 0 metre çıkma .
+abi kaydı durdur .
+abi kaydı durdurma .
+lutfen 8 metre alcal .
+lutfen 8 metre alcalma .
+lütfen direkten uzaklaş .
+lütfen direkten uzaklaşma .
+seraya gitme , in hemen .
+seraya git , inme hemen .
+hayır , on beş metre ileri git .
+hayır , on beş metre ileri gitme .
+kaydı başlat .
+kaydı başlatma .
+hemen ırmaktan uzaklaş .
+hemen ırmaktan uzaklaşma .
+lütfen kaydı başlat .
+lütfen kaydı başlatma .
+şimdi in .
+şimdi inme .
+hayır , devam et .
+hayır , devam etme .
+şimdi tabelaya git .
+şimdi tabelaya gitme .
+hemen devam et .
+hemen devam etme .
+bu sefer devam et .
+bu sefer devam etme .
+eve dönme , fotoğraf çek .
+eve dön , fotoğraf çekme .
+şimdi hastaneye yaklaşma , eve geri dön .
+şimdi hastaneye yaklaş , eve geri dönme .
+hemen dört metre alçal .
+hemen dört metre alçalma .
+şimdi on iki metre ileri git .
+şimdi on iki metre ileri gitme .
+dron , depoya bak .
+dron , depoya bakma .
+sekiz metre çık .
+sekiz metre çıkma .
+hayır , in .
+hayır , inme .
+bu sefer kaydı durdur .
+bu sefer kaydı durdurma .
+şimdi dört metre ileri git .
+şimdi dört metre ileri gitme .
+simdi 1 0 metre alcal .
+simdi 1 0 metre alcalma .
+trafoya gitme , eve geri dön hemen .
+trafoya git , eve geri dönme hemen .
+abi kayadan uzaklaş .
+abi kayadan uzaklaşma .
+dron , 1 2 metre alçal .
+dron , 1 2 metre alçalma .
+hayır , dört metre ileri git .
+hayır , dört metre ileri gitme .
+hemen hangardan uzaklas .
+hemen hangardan uzaklasma .
+şimdi eve geri dön .
+şimdi eve geri dönme .
+şimdi on metre yüksel .
+şimdi on metre yükselme .
+çitten uzaklaş .
+çitten uzaklaşma .
+şimdi tabelaya bak .
+şimdi tabelaya bakma .
+dron , 1 2 metre çık .
+dron , 1 2 metre çıkma .
+şimdi eve geri dönme , fotoğraf çek .
+şimdi eve geri dön , fotoğraf çekme .
+abi terminale bak .
+abi terminale bakma .
+hemen çitten uzaklaş .
+hemen çitten uzaklaşma .
+lütfen 3 metre alçal .
+lütfen 3 metre alçalma .
+simdi kulubeye yaklas .
+simdi kulubeye yaklasma .
+dron , kalk .
+dron , kalkma .
+şimdi pazara bak .
+şimdi pazara bakma .
+bekleme , eve dön hemen .
+bekle , eve dönme hemen .
+hayır , ambara git .
+hayır , ambara gitme .
+bekleme , eve geri dön hemen .
+bekle , eve geri dönme hemen .
+devam et .
+devam etme .
+parka yaklaşma , bekle .
+parka yaklaş , bekleme .
+dron , video kaydını durdur .
+dron , video kaydını durdurma .
+fotoğraf çekme , binaya yaklaş .
+fotoğraf çek , binaya yaklaşma .
+dron , çite yaklaşma , in .
+dron , çite yaklaş , inme .
+dron , kulübeden uzaklaş .
+dron , kulübeden uzaklaşma .
+şimdi tarlaya gitme , fotoğraf çek .
+şimdi tarlaya git , fotoğraf çekme .
+bu sefer fotoğraf çek .
+bu sefer fotoğraf çekme .
+şimdi 3 metre yüksel .
+şimdi 3 metre yükselme .
+fotoğraf çekme , bekle .
+fotoğraf çek , bekleme .
+hayır , fabrikadan uzaklaş .
+hayır , fabrikadan uzaklaşma .
+dron , limana gitme , fotoğraf çek .
+dron , limana git , fotoğraf çekme .
+dron , 8 metre yüksel .
+dron , 8 metre yükselme .
+lütfen kuleden uzaklaş .
+lütfen kuleden uzaklaşma .
+dron , on beş metre ileri git .
+dron , on beş metre ileri gitme .
+lutfen ciftlikten uzaklas .
+lutfen ciftlikten uzaklasma .
+şimdi video kaydını durdur .
+şimdi video kaydını durdurma .
+hemen direkten uzaklaş .
+hemen direkten uzaklaşma .
+abi bekleme , iniş yap .
+abi bekle , iniş yapma .
+tarlaya yaklaşma , bekle .
+tarlaya yaklaş , bekleme .
+lütfen eve geri dönme , iniş yap .
+lütfen eve geri dön , iniş yapma .
+eve geri dönme , bekle hemen .
+eve geri dön , bekleme hemen .
+tabelaya bak .
+tabelaya bakma .
+bu sefer 8 metre ileri git .
+bu sefer 8 metre ileri gitme .
+hemen beş metre ileri git .
+hemen beş metre ileri gitme .
+eve geri dönme , fotoğraf çek .
+eve geri dön , fotoğraf çekme .
+bu sfer çeşmeye bak .
+bu sfer çeşmeye bakma .
+bu sefer on iki metre çık .
+bu sefer on iki metre çıkma .
+lütfen pazara in .
+lütfen pazara inme .
+hemen 5 metre alçal .
+hemen 5 metre alçalma .
+simdi duraga yaklas .
+simdi duraga yaklasma .
+şimdi 4 metre yüksel .
+şimdi 4 metre yükselme .
+bekleme , limana yaklaş .
+bekle , limana yaklaşma .
+kaydı durdur .
+kaydı durdurma .
+hemen ambardan uzaklaş .
+hemen ambardan uzaklaşma .
+şimdi bekleme , eve dön .
+şimdi bekle , eve dönme .
+şimdi iniş yap .
+şimdi iniş yapma .
+iniş yapma , bekle .
+iniş yap , bekleme .
+lütfen tarlaya in .
+lütfen tarlaya inme .
+hemen trafoya yaklaş .
+hemen trafoya yaklaşma .
+lütfen eve geri dönme , fotoğraf çek .
+lütfen eve geri dön , fotoğraf çekme .
+otoparka yaklaş .
+otoparka yaklaşma .
+eve geri dön .
+eve geri dönme .
+hayır , direkten uzaklaş .
+hayır , direkten uzaklaşma .
+bu sefer iki metre alçal .
+bu sefer iki metre alçalma .
+dron , in .
+dron , inme .
+şimdi piste in .
+şimdi piste inme .
+bu sefer sekiz metre alçal .
+bu sefer sekiz metre alçalma .
+abi bekleme , piste git .
+abi bekle , piste gitme .
+hayır , kaydı başlat .
+hayır , kaydı başlatma .
+hayır , sekiz metre alçal .
+hayır , sekiz metre alçalma .
+abi eve dönme , tarlaya yaklaş .
+abi eve dön , tarlaya yaklaşma .
+abi silodan uzaklaş .
+abi silodan uzaklaşma .
+hayır , pistten uzaklaş .
+hayır , pistten uzaklaşma .
+lütfen tabelaya git .
+lütfen tabelaya gitme .
+çeşmeye git .
+çeşmeye gitme .
+bu sefer 1 2 metre alçal .
+bu sefer 1 2 metre alçalma .
+şidi fotoğraf çekme , bekle .
+şidi fotoğraf çek , bekleme .
+dron , inme , fotoğraf çek .
+dron , in , fotoğraf çekme .
+simdi bekleme , in .
+simdi bekle , inme .
+bu sefer kalk .
+bu sefer kalkma .
+lütfen eve dönme , bekle .
+lütfen eve dön , bekleme .
+şimdi anıta git .
+şimdi anıta gitme .
+lütfen seraya gitme , eve dön .
+lütfen seraya git , eve dönme .
+dron , 3 metre ileri git .
+dron , 3 metre ileri gitme .
+bekleme , iniş yap .
+bekle , iniş yapma .
+şimdi hastaneden uzaklaş .
+şimdi hastaneden uzaklaşma .
+hemen havuzdan uzaklaş .
+hemen havuzdan uzaklaşma .
+hayır , eve geri dön .
+hayır , eve geri dönme .
+bu sefer on iki metre alçal .
+bu sefer on iki metre alçalma .
+abi eve dön .
+abi eve dönme .
+dron , bekleme , eve dön .
+dron , bekle , eve dönme .
+hayır , 2 metre yüksel .
+hayır , 2 metre yükselme .
+lüften kümese bak .
+lüften kümese bakma .
+dron , ambara gitme , eve geri dön .
+dron , ambara git , eve geri dönme .
+dron , on metre alcal .
+dron , on metre alcalma .
+lütfen inme , kavşağa yaklaş .
+lütfen in , kavşağa yaklaşma .
+hayır , direğe bak .
+hayır , direğe bakma .
+bu sefer konağa git .
+bu sefer konağa gitme .
+dron , binadan uzaklaş .
+dron , binadan uzaklaşma .
+lutfen eve donme , depoya yaklas .
+lutfen eve don , depoya yaklasma .
+hemen binadan uzaklaş .
+hemen binadan uzaklaşma .
+abi sekiz metre ileri git .
+abi sekiz metre ileri gitme .
+abi bekleme , in .
+abi bekle , inme .
+pistten uzaklaş .
+pistten uzaklaşma .
+bu sefer trafoya yaklas .
+bu sefer trafoya yaklasma .
+bekleme , in hemen .
+bekle , inme hemen .
+limana in .
+limana inme .
+bu sefer iki metre yuksel .
+bu sefer iki metre yukselme .
+hemen on metre çık .
+hemen on metre çıkma .
+dron , ahıra yaklaş .
+dron , ahıra yaklaşma .
+abi 4 metre ileri git .
+abi 4 metre ileri gitme .
+lütfen inme , eve dön .
+lütfen in , eve dönme .
+parka iniş yap .
+parka iniş yapma .
+dron , ambardan uzaklaş .
+dron , ambardan uzaklaşma .
+hemen sekiz metre ileri git .
+hemen sekiz metre ileri gitme .
+lütfen parktan uzaklaş .
+lütfen parktan uzaklaşma .
+bu seefr 5 metre ileri git .
+bu seefr 5 metre ileri gitme .
+şimdi üç metre yüksel .
+şimdi üç metre yükselme .
+abi iki metre alcal .
+abi iki metre alcalma .
+kayaya in .
+kayaya inme .
+bu sefer 1 5 metre alçal .
+bu sefer 1 5 metre alçalma .
+dron , siloya git .
+dron , siloya gitme .
+hayır , parka iniş yap .
+hayır , parka iniş yapma .
+lütfen fotoğraf çekme , bekle .
+lütfen fotoğraf çek , bekleme .
+abi video kaydını başlat .
+abi video kaydını başlatma .
+bu sefer siloya bak .
+bu sefer siloya bakma .
+dron , beş metre yüksel .
+dron , beş metre yükselme .
+hayır , tepeye in .
+hayır , tepeye inme .
+hayır , on beş metre alçal .
+hayır , on beş metre alçalma .
+şimdi iniş yapma , eve dön .
+şimdi iniş yap , eve dönme .
+abi devam et .
+abi devam etme .
+hayır , konağa yaklaş .
+hayır , konağa yaklaşma .
+lütfen inme , trafoya git .
+lütfen in , trafoya gitme .
+lütfen trafoya yaklaş .
+lütfen trafoya yaklaşma .
+dört metre ileri git .
+dört metre ileri gitme .
+hemen kaydı başlat .
+hemen kaydı başlatma .
+hayır , antene bak .
+hayır , antene bakma .
+hemen kalk .
+hemen kalkma .
+şimdi duraktan uzaklaş .
+şimdi duraktan uzaklaşma .
+hemen çiftliğe iniş yap .
+hemen çiftliğe iniş yapma .
+bu sefer tepeye iniş yap .
+bu sefer tepeye iniş yapma .
+dron , seraya yaklaş .
+dron , seraya yaklaşma .
+abi ambara yaklaşma , fotoğraf çek .
+abi ambara yaklaş , fotoğraf çekme .
+hemen eve dönme , fotoğraf çek .
+hemen eve dön , fotoğraf çekme .
+lütfen on beş metre alçal .
+lütfen on beş metre alçalma .
+dron , bekleme , parka yaklaş .
+dron , bekle , parka yaklaşma .
+dron , fotoğraf çekme , kümese yaklaş .
+dron , fotoğraf çek , kümese yaklaşma .
+lütfen 8 metre çık .
+lütfen 8 metre çıkma .
+dron , 2 metre alcal .
+dron , 2 metre alcalma .
+konaktan uzaklaş .
+konaktan uzaklaşma .
+dron , 5 metre ileri git .
+dron , 5 metre ileri gitme .
+dron , çiftliğe in .
+dron , çiftliğe inme .
+bu sefer eve dön .
+bu sefer eve dönme .
+abi depoya bak .
+abi depoya bakma .
+lütfen pazara bak .
+lütfen pazara bakma .
+abi otobusu fotografla .
+abi otobusun fotografini cek .
+şimdi şantiyeyi fotoğrafla .
+şimdi şantiyenin fotoğrafını çek .
+çiftliği fotoğrafla .
+çiftliğin fotoğrafını çek .
+lütfen kayaya iniş yap .
+lütfen kayada iniş yap .
+hemen binayı fotoğrafla .
+hemen binanın fotoğrafını çek .
+abi otoparki fotografla .
+abi otoparkin fotografini cek .
+hangarı fotoğrafla hemen .
+hangarın fotoğrafını çek hemen .
+durağı fotoğrafla .
+durağın fotoğrafını çek .
+lütfen otoparka iniş yap .
+lütfen otoparkta iniş yap .
+lütfen çiftliğe iniş yap .
+lütfen çiftlikte iniş yap .
+dron , şantiyeye iniş yap .
+dron , şantiyede iniş yap .
+hemen çatıyı fotoğrafla .
+hemen çatının fotoğrafını çek .
+hemen trafoyu fotoğrafla .
+hemen trafonun fotoğrafını çek .
+abi parki fotografla .
+abi parkin fotografini cek .
+kayayı fotoğrafla hemen .
+kayanın fotoğrafını çek hemen .
+dron , kayaya iniş yap .
+dron , kayada iniş yap .
+hemen serayı fotoğrafla .
+hemen seranın fotoğrafını çek .
+şimdi tepeye iniş yap .
+şimdi tepede iniş yap .
+dron , otoparka iniş yap .
+dron , otoparkta iniş yap .
+lütfen sokağa iniş yap .
+lütfen sokakta iniş yap .
+şimdi terminali fotoğrafla .
+şimdi terminalin fotoğrafını çek .
+hemen şantiyeyi fotoğrafla .
+hemen şantiyenin fotoğrafını çek .
+abi limanı fotoğrafla .
+abi limanın fotoğrafını çek .
+kayaya otuz metre yaklaş hemen .
+kayadan otuz metre uzaklaş hemen .
+hemen hastaneye 2 0 metre yaklaş .
+hemen hastaneden 2 0 metre uzaklaş .
+kuleye yaklaş .
+kuleden uzaklaş .
+hemen seraya 1 0 metre yaklaş .
+hemen seradan 1 0 metre uzaklaş .
+dron , parkı fotoğrafla .
+dron , parktan fotoğrafla .
+dron , kümese yaklaş .
+dron , kümesten uzaklaş .
+dron , depoya 1 5 metre yaklaş .
+dron , depodan 1 5 metre uzaklaş .
+şimdi havuzun üstünde bekle .
+şimdi havuzun üstünden uzaklaş .
+ambara 2 0 metre yaklaş .
+ambardan 2 0 metre uzaklaş .
+şimdi pistin üstünde bekle .
+şimdi pistin üstünden uzaklaş .
+dron , piste git .
+dron , pistten uzaklaş .
+dron , pazarın yanında bekle .
+dron , pazarın yanından uzaklaş .
+hemen trafoya 1 5 metre yaklaş .
+hemen trafodan 1 5 metre uzaklaş .
+otoparkin yaninda bekle hemen .
+otoparkin yanindan uzaklas hemen .
+dron , şantiyeye yaklaş .
+dron , şantiyeden uzaklaş .
+lütfen durağı fotoğrafla .
+lütfen duraktan fotoğrafla .
+hemen bacayı fotoğrafla .
+hemen bacadan fotoğrafla .
+kulübenin önünde bekle .
+kulübenin önünden uzaklaş .
+durağın önünde bekle hemen .
+durağın önünden uzaklaş hemen .
+şimdi ırmağı fotoğrafla .
+şimdi ırmaktan fotoğrafla .
+deponun önünde bekle .
+deponun önünden uzaklaş .
+şimdi çatıya yaklaş .
+şimdi çatıdan uzaklaş .
+direğin önünde bekle hemen .
+direğin önünden uzaklaş hemen .
+abi tarlayi fotografla .
+abi tarladan fotografla .
+hemen pazarı fotoğrafla .
+hemen pazardan fotoğrafla .
+dron , sokağı fotoğrafla .
+dron , sokaktan fotoğrafla .
+abi seraya on metre yaklaş .
+abi seradan on metre uzaklaş .
+abi çiftliğin önünde bekle .
+abi çiftliğin önünden uzaklaş .
+şimdi anıta 2 0 metre yaklaş .
+şimdi anıttan 2 0 metre uzaklaş .
+hemen binanın yanında bekle .
+hemen binanın yanından uzaklaş .
+şimdi anıtın yanında bekle .
+şimdi anıtın yanından uzaklaş .
+tarlaya git .
+tarladan uzaklaş .
+lütfen fabrikayı fotoğrafla .
+lütfen fabrikadan fotoğrafla .
+ırmağı fotoğrafla hemen .
+ırmaktan fotoğrafla hemen .
+abi otoparkın yanında bekle .
+abi otoparkın yanından uzaklaş .
+abi silonun yanında bekle .
+abi silonun yanından uzaklaş .
+kümese yirmi metre yaklaş hemen .
+kümesten yirmi metre uzaklaş hemen .
+dron , sokağa yaklaş .
+dron , sokaktan uzaklaş .
+şimdi limanın yanında bekle .
+şimdi limanın yanından uzaklaş .
+abi havuza yaklaş .
+abi havuzdan uzaklaş .
+lütfen kulübeye 3 0 metre yaklaş .
+lütfen kulübeden 3 0 metre uzaklaş .
+lütfen kulenin yanında bekle .
+lütfen kulenin yanından uzaklaş .
+lütfen fabrikaya git .
+lütfen fabrikadan uzaklaş .
+abi ahırın üstünde bekle .
+abi ahırın üstünden uzaklaş .
+abi şantiyenin yanında bekle .
+abi şantiyenin yanından uzaklaş .
+dron , kayayı fotoğrafla .
+dron , kayadan fotoğrafla .
+dron , pistin üstünde bekle .
+dron , pistin üstünden uzaklaş .
+lütfen seraya 2 0 metre yaklaş .
+lütfen seradan 2 0 metre uzaklaş .
+trafoya 1 5 metre yaklaş .
+trafodan 1 5 metre uzaklaş .
+hemen konağın yanında bekle .
+hemen konağın yanından uzaklaş .
+ahırın üstünde bekle hemen .
+ahırın üstünden uzaklaş hemen .
+don , trafonun yanında bekle .
+don , trafonun yanından uzaklaş .
+abi hastanenin üstünde bekle .
+abi hastanenin üstünden uzaklaş .
+lütfen camiyi fotoğrafla .
+lütfen camiden fotoğrafla .
+hemen tepeye yaklaş .
+hemen tepeden uzaklaş .
+heemn anıtı fotoğrafla .
+heemn anıttan fotoğrafla .
+lütfen trafoyu fotoğrafla .
+lütfen trafodan fotoğrafla .
+lütfen pazarı fotoğrafla .
+lütfen pazardan fotoğrafla .
+dron , kulübeye 1 5 metre yaklaş .
+dron , kulübeden 1 5 metre uzaklaş .
+otoparkın önünde bekle hemen .
+otoparkın önünden uzaklaş hemen .
+lütfen parkı fotoğrafla .
+lütfen parktan fotoğrafla .
+abi ahiri fotografla .
+abi ahirdan fotografla .
+ambarı fotoğrafla hemen .
+ambardan fotoğrafla hemen .
+direği fotoğrafla hemen .
+direkten fotoğrafla hemen .
+lütfen ırmağın üstünde bekle .
+lütfen ırmağın üstünden uzaklaş .
+kümesi fotoğrafla hemen .
+kümesten fotoğrafla hemen .
+abi anteni fotoğrafla .
+abi antenden fotoğrafla .
+kayaya yirmi metre yaklaş hemen .
+kayadan yirmi metre uzaklaş hemen .
+dron , parkın yanında bekle .
+dron , parkın yanından uzaklaş .
+tabelaya 5 metre yaklaş hemen .
+tabeladan 5 metre uzaklaş hemen .
+sokağa 1 5 metre yaklaş hemen .
+sokaktan 1 5 metre uzaklaş hemen .
+hangara 3 0 metre yaklaş hemen .
+hangardan 3 0 metre uzaklaş hemen .
+abi otobüse git .
+abi otobüsten uzaklaş .
+dron , ırmağı fotoğrafla .
+dron , ırmaktan fotoğrafla .
+lütfen otobüsün üstünde bekle .
+lütfen otobüsün üstünden uzaklaş .
+binanın üstünde bekle hemen .
+binanın üstünden uzaklaş hemen .
+şimdi parkın üstünde bekle .
+şimdi parkın üstünden uzaklaş .
+ahırı fotoğrafla .
+ahırdan fotoğrafla .
+dron , fabrikanın üstünde bekle .
+dron , fabrikanın üstünden uzaklaş .
+binaya on beş metre yaklaş hemen .
+binadan on beş metre uzaklaş hemen .
+dron , pazarı fotoğrafla .
+dron , pazardan fotoğrafla .
+abi direği fotoğrafla .
+abi direkten fotoğrafla .
+dron , ambarın yanında bekle .
+dron , ambarın yanından uzaklaş .
+şimdi çiftliğin üstünde bekle .
+şimdi çiftliğin üstünden uzaklaş .
+dron , çeşmenin önünde bekle .
+dron , çeşmenin önünden uzaklaş .
+abi çeşmeye 1 5 metre yaklaş .
+abi çeşmeden 1 5 metre uzaklaş .
+pazarın önünde bekle hemen .
+pazarın önünden uzaklaş hemen .
+abi kavşağa on beş metre yaklaş .
+abi kavşaktan on beş metre uzaklaş .
+lütfen kayanın yanında bekle .
+lütfen kayanın yanından uzaklaş .
+lütfen sokağa yaklaş .
+lütfen sokaktan uzaklaş .
+dron , pisti fotografla .
+dron , pistten fotografla .
+şmidi durağı fotoğrafla .
+şmidi duraktan fotoğrafla .
+durağa otuz metre yaklaş .
+duraktan otuz metre uzaklaş .
+şimdi binaya on beş metre yaklaş .
+şimdi binadan on beş metre uzaklaş .
+tepeye 2 0 metre yaklaş hemen .
+tepeden 2 0 metre uzaklaş hemen .
+dron , camiye 1 0 metre yaklaş .
+dron , camiden 1 0 metre uzaklaş .
+abi ırmağın yanında bekle .
+abi ırmağın yanından uzaklaş .
+çeşmeye 2 0 metre yaklaş hemen .
+çeşmeden 2 0 metre uzaklaş hemen .
+dron , trafoyu fotoğrafla .
+dron , trafodan fotoğrafla .
+hemen antenin üstünde bekle .
+hemen antenin üstünden uzaklaş .
+hemen fabrikaya on beş metre yaklaş .
+hemen fabrikadan on beş metre uzaklaş .
+şimdi otoparka otuz metre yaklaş .
+şimdi otoparktan otuz metre uzaklaş .
+parkın yanında bekle hemen .
+parkın yanından uzaklaş hemen .
+otobüsün yanında bekle .
+otobüsün yanından uzaklaş .
+durağa git hemen .
+duraktan uzaklaş hemen .
+kayayı fotoğrafla .
+kayadan fotoğrafla .
+lütfen pazarın yanında bekle .
+lütfen pazarın yanından uzaklaş .
+şantiyeyi fotoğrafla .
+şantiyeden fotoğrafla .
+siloyu fotoğrafla hemen .
+silodan fotoğrafla hemen .
+abi camiye 2 0 metre yaklas .
+abi camiden 2 0 metre uzaklas .
+hemen ahıra on beş metre yaklaş .
+hemen ahırdan on beş metre uzaklaş .
+abi havuza yirmi metre yaklaş .
+abi havuzdan yirmi metre uzaklaş .
+şimdi tepeyi fotoğrafla .
+şimdi tepeden fotoğrafla .
+fabrikayı fotoğrafla .
+fabrikadan fotoğrafla .
+hemen fabrikaya 3 0 metre yaklaş .
+hemen fabrikadan 3 0 metre uzaklaş .
+şimdi otobüsü fotoğrafla .
+şimdi otobüsten fotoğrafla .
+hemen çiftliği fotoğrafla .
+hemen çiftlikten fotoğrafla .
+şimdi binaya git .
+şimdi binadan uzaklaş .
+tabelanın yanında bekle .
+tabelanın yanından uzaklaş .
+abi limana 3 0 metre yaklaş .
+abi limandan 3 0 metre uzaklaş .
+abi çatıya otuz metre yaklaş .
+abi çatıdan otuz metre uzaklaş .
+abi serayı fotoğrafla .
+abi seradan fotoğrafla .
+tepeye otuz metre yaklaş hemen .
+tepeden otuz metre uzaklaş hemen .
+hemen otoparka 2 0 metre yaklaş .
+hemen otoparktan 2 0 metre uzaklaş .
+şimdi tarlaya yaklaş .
+şimdi tarladan uzaklaş .
+antenin üstünde bekle .
+antenin üstünden uzaklaş .
+şimdi kavşağı fotoğrafla .
+şimdi kavşaktan fotoğrafla .
+pazari fotografla .
+pazardan fotografla .
+lütfen durağa 3 0 metre yaklaş .
+lütfen duraktan 3 0 metre uzaklaş .
+lütfen bacayı fotoğrafla .
+lütfen bacadan fotoğrafla .
+lütfen parkın yanında bekle .
+lütfen parkın yanından uzaklaş .
+lütfen hastaneye yaklaş .
+lütfen hastaneden uzaklaş .
+hemen terminalin yanında bekle .
+hemen terminalin yanından uzaklaş .
+abi bacayı fotoğrafla .
+abi bacadan fotoğrafla .
+lütfen kavşağın üstünde bekle .
+lütfen kavşağın üstünden uzaklaş .
+dron , hangarın yanında bekle .
+dron , hangarın yanından uzaklaş .
+seraya 3 0 metre yaklaş hemen .
+seradan 3 0 metre uzaklaş hemen .
+limanın yanında bekle hemen .
+limanın yanından uzaklaş hemen .
+çatıya yaklaş .
+çatıdan uzaklaş .
+abi kulenin önünde bekle .
+abi kulenin önünden uzaklaş .
+bacanın yanında bekle hemen .
+bacanın yanından uzaklaş hemen .
+şimdi kavşağın üstünde bekle .
+şimdi kavşağın üstünden uzaklaş .
+parka git .
+parktan uzaklas .
+heen havuzu fotoğrafla .
+heen havuzdan fotoğrafla .
+hemen otoparkın yanında bekle .
+hemen otoparkın yanından uzaklaş .
+hemen pisti fotoğrafla .
+hemen pistten fotoğrafla .
+şimdi kavşağa git .
+şimdi kavşaktan uzaklaş .
+dron , tarlanın yanında bekle .
+dron , tarlanın yanından uzaklaş .
+anıta yirmi metre yaklaş hemen .
+anıttan yirmi metre uzaklaş hemen .
+hemen duraga otuz metre yaklas .
+hemen duraktan otuz metre uzaklas .
+hemen limana git .
+hemen limandan uzaklaş .
+ırmağa on metre yaklaş .
+ırmaktan on metre uzaklaş .
+kumesi fotografla .
+kumesten fotografla .
+dron , çitin önünde bekle .
+dron , çitin önünden uzaklaş .
+dron , otoparkın önünde bekle .
+dron , otoparkın önünden uzaklaş .
+hastanenin yanında bekle hemen .
+hastanenin yanından uzaklaş hemen .
+silonun üstünde bekle hemen .
+silonun üstünden uzaklaş hemen .
+kuleyi fotografla .
+kuleden fotografla .
+abi pazarı fotoğrafla .
+abi pazardan fotoğrafla .
+dron , konağın önünde bekle .
+dron , konağın önünden uzaklaş .
+dron , binayi fotografla .
+dron , binadan fotografla .
+anıtın yanında bekle hmeen .
+anıtın yanından uzaklaş hmeen .
+hemen çiftliğin önünde bekle .
+hemen çiftliğin önünden uzaklaş .
+hemen direğin üstünde bekle .
+hemen direğin üstünden uzaklaş .
+hemen konağa 1 5 metre yaklaş .
+hemen konaktan 1 5 metre uzaklaş .
+abi anıtın önünde bekle .
+abi anıtın önünden uzaklaş .
+lutfen havuzu fotografla .
+lutfen havuzdan fotografla .
+hemen kavşağa 1 0 metre yaklaş .
+hemen kavşaktan 1 0 metre uzaklaş .
+otoparkı fotoğrafla .
+otoparktan fotoğrafla .
+direğe 5 metre yaklaş .
+direkten 5 metre uzaklaş .
+lütfen anıta 2 0 metre yaklaş .
+lütfen anıttan 2 0 metre uzaklaş .
+çiti fotoğrafla .
+çitten fotoğrafla .
+şimdi çite yaklaş .
+şimdi çitten uzaklaş .
+parkı fotoğrafla .
+parktan fotoğrafla .
+kayaya 3 0 metre yaklaş hemen .
+kayadan 3 0 metre uzaklaş hemen .
+tepenin yanında bekle .
+tepenin yanından uzaklaş .
+lütfen şantiyeyi fotoğrafla .
+lütfen şantiyeden fotoğrafla .
+kuleyi fotoğrafla hemen .
+kuleden fotoğrafla hemen .
+trafonun önünde bekle .
+trafonun önünden uzaklaş .
+dron , silonun yanında bekle .
+dron , silonun yanından uzaklaş .
+lütfen limana 3 0 metre yaklaş .
+lütfen limandan 3 0 metre uzaklaş .
+binanın önünde bekle .
+binanın önünden uzaklaş .
+lütfen havuza 2 0 metre yaklaş .
+lütfen havuzdan 2 0 metre uzaklaş .
+dron , hangarı fotoğrafla .
+dron , hangardan fotoğrafla .
+dron , durağın önünde bekle .
+dron , durağın önünden uzaklaş .
+abi kümesin üstünde bekle .
+abi kümesin üstünden uzaklaş .
+deponun üstünde bekle hemen .
+deponun üstünden uzaklaş hemen .
+hemen siloya otuz metre yaklaş .
+hemen silodan otuz metre uzaklaş .
+dron , çatıyı fotoğrafla .
+dron , çatıdan fotoğrafla .
+simdi serayi fotografla .
+simdi seradan fotografla .
+lüfen kümesi fotoğrafla .
+lüfen kümesten fotoğrafla .
+çeşmenin yanında bekle .
+çeşmenin yanından uzaklaş .
+dron , direği fotoğrafla .
+dron , direkten fotoğrafla .
+şimdi şantiyeye 2 0 metre yaklaş .
+şimdi şantiyeden 2 0 metre uzaklaş .
+sokağa otuz metre yaklaş hemen .
+sokaktan otuz metre uzaklaş hemen .
+hemen terminali fotoğrafla .
+hemen terminalden fotoğrafla .
+şimdi durağa yirmi metre yaklaş .
+şimdi duraktan yirmi metre uzaklaş .
+ambara 1 5 metre yaklaş hemen .
+ambardan 1 5 metre uzaklaş hemen .
+abi havuza otuz metre yaklaş .
+abi havuzdan otuz metre uzaklaş .
+pisti fotoğrafla hemen .
+pistten fotoğrafla hemen .
+hemen pazara git .
+hemen pazardan uzaklaş .
+tabelayı fotoğrafla .
+tabeladan fotoğrafla .
+ırmağa beş metre yaklaş hemen .
+ırmaktan beş metre uzaklaş hemen .
+dron , kayaya 2 0 metre yaklaş .
+dron , kayadan 2 0 metre uzaklaş .
+abi ahırın önünde bekle .
+abi ahırın önünden uzaklaş .
+hemen bacaya git .
+hemen bacadan uzaklaş .
+dron , şantiyeyi fotoğrafla .
+dron , şantiyeden fotoğrafla .
+trafoyu fotoğrafla .
+trafodan fotoğrafla .
+şimdi ambarın yanında bekle .
+şimdi ambarın yanından uzaklaş .
+lütfen hangarı fotoğrafla .
+lütfen hangardan fotoğrafla .
+şimdi hangara yaklaş .
+şimdi hangardan uzaklaş .
+dron , eve geri dönebilirsin .
+dron , eve geri dönmelisin .
+şimdi kalkabilirsin .
+şimdi kalkmalısın .
+şimdi 1 5 metre yükselebilirsin .
+şimdi 1 5 metre yükselmelisin .
+abi kayaya yaklaşabilirsin .
+abi kayaya yaklaşmalısın .
+dron , piste inis yapabilirsin .
+dron , piste inis yapmalisin .
+bu durumda kayaya inebilirsin .
+bu durumda kayaya inmelisin .
+evet , otoparka iniş yapabilirsin .
+evet , otoparka iniş yapmalısın .
+abi inebilirsin .
+abi inmelisin .
+evet , eve geri dönebilirsin .
+evet , eve geri dönmelisin .
+öyleyse inebilirsin .
+öyleyse inmelisin .
+kalkabilirsin .
+kalkmalısın .
+bu durumda fotoğraf çekebilirsin .
+bu durumda fotoğraf çekmelisin .
+evet , kalkabilirsin .
+evet , kalkmalısın .
+evet , iniş yapabilirsin .
+evet , iniş yapmalısın .
+yirmi metre çıkabilirsin .
+yirmi metre çıkmalısın .
+dron , on bes metre yukselebilirsin .
+dron , on bes metre yukselmelisin .
+öyleyse kalkabilirsin .
+öyleyse kalkmalısın .
+bu durumda kalkabilirsin .
+bu durumda kalkmalısın .
+evet , inebilirsin .
+evet , inmelisin .
+dron , iniş yapabilirsin .
+dron , iniş yapmalısın .
+öyleyse çiftliğe inebilirsin .
+öyleyse çiftliğe inmelisin .
+pazara iniş yapabilirsin .
+pazara iniş yapmalısın .
+bu durumda çeşmeye yaklaşabilirsin .
+bu durumda çeşmeye yaklaşmalısın .
+abi iniş yapabilirsin .
+abi iniş yapamazsın .
+şimdi çatıya inmelisin .
+şimdi çatıya inmemelisin .
+dorn , fotoğraf çekebilirsin .
+dorn , fotoğraf çekemezsin .
+anlaşıldı , araç tarlaya inmeli .
+anlaşıldı , araç tarlaya inmemeli .
+bu durumda araç kalksın .
+bu durumda araç kalkmasın .
+dron fotoğraf çeksin .
+dron fotoğraf çekmesin .
+bu arada hava aracı insin .
+bu arada hava aracı inmesin .
+dron , kalkabilirsin .
+dron , kalkamazsin .
+bu durumda hava aracı 2 0 metre çıkmalı .
+bu durumda hava aracı 2 0 metre çıkmamalı .
+bu durumda arac fotograf ceksin .
+bu durumda arac fotograf cekmesin .
+haydi , dron sokağa gitsin .
+haydi , dron sokağa gitmesin .
+dron , fotoğraf çekmelisin .
+dron , fotoğraf çekmemelisin .
+şimdi fotoğraf çekmelisin .
+şimdi fotoğraf çekmemelisin .
+abi on beş metre yükselmelisin .
+abi on beş metre yükselmemelisin .
+şimdi dron piste iniş yapsın .
+şimdi dron piste iniş yapmasın .
+şimdi 2 0 metre yükselmelisin .
+şimdi 2 0 metre yükselmemelisin .
+haydi , dron kalkmalı .
+haydi , dron kalkmamalı .
+şimdi araç çite yaklaşsın .
+şimdi araç çite yaklaşmasın .
+bu durumda dron eve geri dönmeli .
+bu durumda dron eve geri dönmemeli .
+anlaşıldı , dron iniş yapsın .
+anlaşıldı , dron iniş yapmasın .
+öyleyse kulübeye yaklaşmalısın .
+öyleyse kulübeye yaklaşmamalısın .
+anlaşıldı , dron 1 0 metre çıksın .
+anlaşıldı , dron 1 0 metre çıkmasın .
+dron , eve dönebilirsin .
+dron , eve dönemezsin .
+öyleyse fotoğraf çekebilirsin .
+öyleyse fotoğraf çekemezsin .
+haydi , araç iniş yapmalı .
+haydi , araç iniş yapmamalı .
+fotoğraf çekmelisin .
+fotoğraf çekmemelisin .
+şimdi eve geri dönmelisin .
+şimdi eve geri dönmemelisin .
+bu durumda hava aracı antene gitsin .
+bu durumda hava aracı antene gitmesin .
+anlaşıldı , hava aracı kalksın .
+anlaşıldı , hava aracı kalkmasın .
+dron , şantiyeye inebilirsin .
+dron , şantiyeye inemezsin .
+abi yirmi metre yükselmelisin .
+abi yirmi metre yükselmemelisin .
+bu arada araç otoparka yaklaşsın .
+bu arada araç otoparka yaklaşmasın .
+anlaşıldı , araç kavşağa yaklaşmalı .
+anlaşıldı , araç kavşağa yaklaşmamalı .
+bu arada araç durağa gitsin .
+bu arada araç durağa gitmesin .
+abi kalkabilirsin .
+abi kalkamazsın .
+öyleyse çatıya inebilirsin .
+öyleyse çatıya inemezsin .
+abi fotoğraf çekmelisin .
+abi fotoğraf çekmemelisin .
+dron , 1 0 metre yükselebilirsin .
+dron , 1 0 metre yükselemezsin .
+anlşıldı , araç tarlaya iniş yapmalı .
+anlşıldı , araç tarlaya iniş yapmamalı .
+bu durumda eve geri dönmelisin .
+bu durumda eve geri dönmemelisin .
+bu durumda çiftliğe inebilirsin .
+bu durumda çiftliğe inemezsin .
+bu arada hava aracı eve dönmeli .
+bu arada hava aracı eve dönmemeli .
+abi hastaneye yaklaşabilirsin .
+abi hastaneye yaklaşamazsın .
+öyleyse 2 0 metre yükselebilirsin .
+öyleyse 2 0 metre yükselemezsin .
+öyleyse piste inebilirsin .
+öyleyse piste inemezsin .
+oyleyse inis yapabilirsin .
+oyleyse inis yapamazsin .
+şimdi hava aracı iniş yapmalı .
+şimdi hava aracı iniş yapmamalı .
+anlaşıldı , dron siloya yaklaşmalı .
+anlaşıldı , dron siloya yaklaşmamalı .
+bu durumda eve geri dönebilirsin .
+bu durumda eve geri dönemezsin .
+bu arada dron çite yaklaşsın .
+bu arada dron çite yaklaşmasın .
+hadyi , dron fotoğraf çekmeli .
+hadyi , dron fotoğraf çekmemeli .
+bu durumda iniş yapmalısın .
+bu durumda iniş yapmamalısın .
+evet , eve dönmelisin .
+evet , eve dönmemelisin .
+dron eve dönsün .
+dron eve dönmesin .
+şimdi hava aracı eve geri dönsün .
+şimdi hava aracı eve geri dönmesin .
+bu arada dron eve donmeli .
+bu arada dron eve donmemeli .
+bu arada dron inmeli .
+bu arada dron inmemeli .
+araç tarlaya iniş yapmalı .
+araç tarlaya iniş yapmamalı .
+bu durumda dron tarlaya iniş yapmalı .
+bu durumda dron tarlaya iniş yapmamalı .
+bu durumda yirmi metre çıkmalısın .
+bu durumda yirmi metre çıkmamalısın .
+şimdi hava aracı eve dönmeli .
+şimdi hava aracı eve dönmemeli .
+bu arada dron limana iniş yapsın .
+bu arada dron limana iniş yapmasın .
+3 metre yükselebilirsin .
+3 metre yükselemezsin .
+anlaşıldı , hava aracı 1 0 metre çıkmalı .
+anlaşıldı , hava aracı 1 0 metre çıkmamalı .
+eve dönebilirsin .
+eve dönemezsin .
+evet , kumese yaklasabilirsin .
+evet , kumese yaklasamazsin .
+haydi , dron otoparka inmeli .
+haydi , dron otoparka inmemeli .
+haydi , dron inmeli .
+haydi , dron inmemeli .
+haydi , araç parka iniş yapsın .
+haydi , araç parka iniş yapmasın .
+şimdi iniş yapabilirsin .
+şimdi iniş yapamazsın .
+bu durumda arac insin .
+bu durumda arac inmesin .
+bu durumda hava aracı tepeye iniş yapmalı .
+bu durumda hava aracı tepeye iniş yapmamalı .
+öyleyse kayaya inmelisin .
+öyleyse kayaya inmemelisin .
+haydi , hava aracı iki metre yükselmeli .
+haydi , hava aracı iki metre yükselmemeli .
+anlaşıldı , dron 5 metre çıkmalı .
+anlaşıldı , dron 5 metre çıkmamalı .
+şimdi araç insin .
+şimdi araç inmesin .
+iniş yapabilirsin .
+iniş yapamazsın .
+limana iniş yapabilirsin .
+limana iniş yapamazsın .
+bu durumda araç eve dönmeli .
+bu durumda araç eve dönmemeli .
+şimdi eve dönmelisin .
+şimdi eve dönmemelisin .
+haydi , hava aracı fabrikaya yaklaşsın .
+haydi , hava aracı fabrikaya yaklaşmasın .
+bu arada dron iniş yapsın .
+bu arada dron iniş yapmasın .
+bu durumda on metre yükselmelisin .
+bu durumda on metre yükselmemelisin .
+bu durumda hava aracı ahıra yaklaşmalı .
+bu durumda hava aracı ahıra yaklaşmamalı .
+şimdi eve geri dönebilirsin .
+şimdi eve geri dönemezsin .
+öyleyse pazara inebilirsin .
+öyleyse pazara inemezsin .
+anlaşıldı , dron eve geri dönmeli .
+anlaşıldı , dron eve geri dönmemeli .
+abi şantiyeye inebilirsin .
+abi şantiyeye inemezsin .
+abi camiye yaklaşabilirsin .
+abi camiye yaklaşamazsın .
+anlaşıldı , hava aracı antene gitsin .
+anlaşıldı , hava aracı antene gitmesin .
+şimdi iniş yapmalısın .
+şimdi iniş yapmamalısın .
+bu durumda araç depoya yaklaşmalı .
+bu durumda araç depoya yaklaşmamalı .
+ambara yaklaşabilirsin .
+ambara yaklaşamazsın .
+abi fotoğraf çekebilirsin .
+abi fotoğraf çekemezsin .
+haydi , hava aracı fotoğraf çeksin .
+haydi , hava aracı fotoğraf çekmesin .
+şimdi otoparka yaklaşmalısın .
+şimdi otoparka yaklaşmamalısın .
+dron , eve dönmelisin .
+dron , eve dönmemelisin .
+bu arada hava aracı yirmi metre yükselmeli .
+bu arada hava aracı yirmi metre yükselmemeli .
+haydi , araç eve geri dönsün .
+haydi , araç eve geri dönmesin .
+üç metre yükselebilirsin .
+üç metre yükselemezsin .
+bu duruda hava aracı fotoğraf çeksin .
+bu duruda hava aracı fotoğraf çekmesin .
+şimdi araç eve geri dönmeli .
+şimdi araç eve geri dönmemeli .
+şimdi hava aracı on beş metre yükselsin .
+şimdi hava aracı on beş metre yükselmesin .
+haydi , dron 1 0 metre yükselmeli .
+haydi , dron 1 0 metre yükselmemeli .
+abi kalkmalısın .
+abi kalkmamalısın .
+araç kalksın .
+araç kalkmasın .
+şimdi dron şantiyeye iniş yapsın .
+şimdi dron şantiyeye iniş yapmasın .
+dron , yirmi metre çıkabilirsin .
+dron , yirmi metre çıkamazsın .
+bu arada araç kalkmalı .
+bu arada araç kalkmamalı .
+eet , yirmi metre çıkabilirsin .
+eet , yirmi metre çıkamazsın .
+evet , ambara gitmelisin .
+evet , ambara gitmemelisin .
+abi 3 metre yükselebilirsin .
+abi 3 metre yükselemezsin .
+bu arada dron otoparka inmeli .
+bu arada dron otoparka inmemeli .
+şimdi havuza yaklaşabilirsin .
+şimdi havuza yaklaşamazsın .
+bu durumda pazara inmelisin .
+bu durumda pazara inmemelisin .
+bu arada araç çatıya gitmeli .
+bu arada araç çatıya gitmemeli .
+abi çiftliğe inmelisin .
+abi çiftliğe inmemelisin .
+şimdi inmelisin .
+şimdi inmemelisin .
+bu arada dron camiye gitmeli .
+bu arada dron camiye gitmemeli .
+bu arada araç fotoğraf çeksin .
+bu arada araç fotoğraf çekmesin .
+2 metre yükselebilirsin .
+2 metre yükselemezsin .
+haydi , dron camiye yaklaşmalı .
+haydi , dron camiye yaklaşmamalı .
+anlaşıldı , dron parka insin .
+anlaşıldı , dron parka inmesin .
+dron iniş yapmalı .
+dron iniş yapmamalı .
+abi kayaya iniş yapabilirsin .
+abi kayaya iniş yapamazsın .
+şimdi hava aracı kalksın .
+şimdi hava aracı kalkmasın .
+şimdi piste iniş yapabilirsin .
+şimdi piste iniş yapamazsın .
+evet , tarlaya iniş yapabilirsin .
+evet , tarlaya iniş yapamazsın .
+bu durumda araç şantiyeye iniş yapsın .
+bu durumda araç şantiyeye iniş yapmasın .
+öylesye parka gitmelisin .
+öylesye parka gitmemelisin .
+şimdi hava aracı kayaya insin .
+şimdi hava aracı kayaya inmesin .
+anlaşıldı , araç üç metre çıkmalı .
+anlaşıldı , araç üç metre çıkmamalı .
+bu arada dron sokağa iniş yapmalı .
+bu arada dron sokağa iniş yapmamalı .
+abi eve geri dönebilirsin .
+abi eve geri dönemezsin .
+şimdi hava aracı fotoğraf çekmeli .
+şimdi hava aracı fotoğraf çekmemeli .
+anlaşıldı , hava aracı iniş yapsın .
+anlaşıldı , hava aracı iniş yapmasın .
+anlaşıldı , dron sokağa iniş yapsın .
+anlaşıldı , dron sokağa iniş yapmasın .
+bu arada hava aracı kalkmalı .
+bu arada hava aracı kalkmamalı .
+haydi , araç çiftliğe iniş yapmalı .
+haydi , araç çiftliğe iniş yapmamalı .
+evet , seraya yaklaşmalısın .
+evet , seraya yaklaşmamalısın .
+anlasildi , hava araci limana yaklasmali .
+anlasildi , hava araci limana yaklasmamali .
+şimdi dron iniş yapmalı .
+şimdi dron iniş yapmamalı .
+bu arada dron çite gitmeli .
+bu arada dron çite gitmemeli .
+anlaşıldı , hava aracı eve geri dönmeli .
+anlaşıldı , hava aracı eve geri dönmemeli .
+anlaşıldı , hava aracı hastaneye yaklaşsın .
+anlaşıldı , hava aracı hastaneye yaklaşmasın .
+dron , 2 metre yükselebilirsin .
+dron , 2 metre yükselemezsin .
+araç tepeye yaklaşmalı .
+araç tepeye yaklaşmamalı .
+oyleyse eve donmelisin .
+oyleyse eve donmemelisin .
+abi piste inebilirsin .
+abi piste inemezsin .
+bu durumda hava aracı limana inmeli .
+bu durumda hava aracı limana inmemeli .
+şimdi on metre yükselebilirsin .
+şimdi on metre yükselemezsin .
+şimdi 2 0 metre çıkmalısın .
+şimdi 2 0 metre çıkmamalısın .
+haydi , hava aracı kuleye yaklaşsın .
+haydi , hava aracı kuleye yaklaşmasın .
+hava aracı pazara iniş yapsın .
+hava aracı pazara iniş yapmasın .
+evet , parka inebilirsin .
+evet , parka inemezsin .
+bu durumda araç çatıya iniş yapmalı .
+bu durumda araç çatıya iniş yapmamalı .
+on beş metre yükselebilirsin .
+on beş metre yükselemezsin .
+şimdi araç fotoğraf çekmeli .
+şimdi araç fotoğraf çekmemeli .
+bu arada hava aracı otoparka inmeli .
+bu arada hava aracı otoparka inmemeli .
+bu durumda on beş metre çıkmalısın .
+bu durumda on beş metre çıkmamalısın .
+anlaşıldı , dron eve geri dönsün .
+anlaşıldı , dron eve geri dönmesin .
+evet , fotoğraf çekebilirsin .
+evet , fotoğraf çekemezsin .
+anlaşıldı , dron 3 metre çıkmalı .
+anlaşıldı , dron 3 metre çıkmamalı .
+şimdi hava aracı beş metre yükselmeli .
+şimdi hava aracı beş metre yükselmemeli .
+şimdi araç pazara iniş yapsın .
+şimdi araç pazara iniş yapmasın .
+bu arada araç sokağa gitsin .
+bu arada araç sokağa gitmesin .
+bu arada araç çiftliğe inmeli .
+bu arada araç çiftliğe inmemeli .
+dron , otoparka inmelisin .
+dron , otoparka inmemelisin .
+dron , üç metre yükselmelisin .
+dron , üç metre yükselmemelisin .
+anlasildi , arac kalkmali .
+anlasildi , arac kalkmamali .
+haydi , araç iki metre yükselsin .
+haydi , araç iki metre yükselmesin .
+bu durumda dron konağa yaklaşmalı .
+bu durumda dron konağa yaklaşmamalı .
+bu durumda hava aracı eve dönmeli .
+bu durumda hava aracı eve dönmemeli .
+dron , çatıya inmelisin .
+dron , çatıya inmemelisin .
+dron , pazara yaklaşabilirsin .
+dron , pazara yaklaşamazsın .
+haydi , dron santiyeye inis yapsin .
+haydi , dron santiyeye inis yapmasin .
+öyleyse on metre çıkabilirsin .
+öyleyse on metre çıkamazsın .
+bu durumda limana inebilirsin .
+bu durumda limana inemezsin .
+bu arada hava aracı fotoğraf çekmeli .
+bu arada hava aracı fotoğraf çekmemeli .
+haydi , araç eve dönmeli .
+haydi , araç eve dönmemeli .
+evet , 2 0 metre yükselebilirsin .
+evet , 2 0 metre yükselemezsin .
+hava aracı eve geri dönsün .
+hava aracı eve geri dönmesin .
+evet , tepeye inebilirsin .
+evet , tepeye inemezsin .
+şimdi inebilirsin .
+şimdi inemezsin .
+bu arada hava aracı tarlaya insin .
+bu arada hava aracı tarlaya inmesin .
+anlaşıldı , araç on beş metre çıksın .
+anlaşıldı , araç on beş metre çıkmasın .
+alaşıldı , dron hangara gitsin .
+alaşıldı , dron hangara gitmesin .
+dron iki metre çıksın .
+dron iki metre çıkmasın .
+anlaşıldı , hava aracı fotoğraf çekmeli .
+anlaşıldı , hava aracı fotoğraf çekmemeli .
+şimdi dron iniş yapsın .
+şimdi dron iniş yapmasın .
+bu arada dron kalkmalı .
+bu arada dron kalkmamalı .
+abi iniş yapmalısın .
+abi iniş yapmamalısın .
+haydi , araç on metre yükselsin .
+haydi , araç on metre yükselmesin .
+bu arada araç seraya gitsin .
+bu arada araç seraya gitmesin .
+bu duruda hava aracı parka iniş yapmalı .
+bu duruda hava aracı parka iniş yapmamalı .
+bu arada hava aracı tepeye iniş yapsın .
+bu arada hava aracı tepeye iniş yapmasın .
+dron bacaya yaklaşsın .
+dron bacaya yaklaşmasın .
+öyleyse eve dönebilirsin .
+öyleyse eve dönemezsin .
+şimdi kayaya iniş yapmalısın .
+şimdi kayaya iniş yapmamalısın .
+şimdi araç 2 0 metre yükselsin .
+şimdi araç 2 0 metre yükselmesin .
+bu durumda 2 0 metre yükselmelisin .
+bu durumda 2 0 metre yükselmemelisin .
+evet , on metre cikabilirsin .
+evet , on metre cikamazsin .
+abi siloya yaklaşmalısın .
+abi siloya yaklaşmamalısın .
+şimdi dron şantiyeye yaklaşsın .
+şimdi dron şantiyeye yaklaşmasın .
+şimdi dron on beş metre çıksın .
+şimdi dron on beş metre çıkmasın .
+bu arada hava aracı kalksın .
+bu arada hava aracı kalkmasın .
+inebilirsin .
+inemezsin .
+şmidi hava aracı 1 5 metre yükselsin .
+şmidi hava aracı 1 5 metre yükselmesin .
+anlaşıldı , dron eve dönsün .
+anlaşıldı , dron eve dönmesin .
+dron kalksın .
+dron kalkmasın .
+iniş yapınca kaydı başlat .
+iniş yaptıktan sonra kaydı başlat .
+unutma , kalkınca fotoğraf çek .
+unutma , kalktıktan sonra fotoğraf çek .
+bu sefer kalkınca fotoğraf çek .
+bu sefer kalktıktan sonra fotoğraf çek .
+kalkınca fotoğraf çek .
+kalktıktan sonra fotoğraf çek .
+bu sefer kalkınca video kaydını başlat .
+bu sefer kalktıktan sonra video kaydını başlat .
+dron , kalkınca kaydı başlat .
+dron , kalktıktan sonra kaydı başlat .
+dron , inince fotoğraf çek .
+dron , indikten sonra fotoğraf çek .
+dron , kalkınca fotoğraf çek .
+dron , kalktıktan sonra fotoğraf çek .
+ınince fotograf cek .
+ındikten sonra fotograf cek .
+lütfen kalkınca fotoğraf çek .
+lütfen kalktıktan sonra fotoğraf çek .
+abi kalkınca fotoğraf çek .
+abi kalktıktan sonra fotoğraf çek .
+dron , kalkınca video kaydını başlat .
+dron , kalktıktan sonra video kaydını başlat .
+unutma , kalkınca kaydı başlat .
+unutma , kalktıktan sonra kaydı başlat .
+bu sefer iniş yapınca fotoğraf çek .
+bu sefer iniş yaptıktan sonra fotoğraf çek .
+unutma , inince kaydı başlat .
+unutma , indikten sonra kaydı başlat .
+lütfen iniş yapınca video kaydını başlat .
+lütfen iniş yaptıktan sonra video kaydını başlat .
+lütfen kalkınca video kaydını başlat .
+lütfen kalktıktan sonra video kaydını başlat .
+abi iniş yapınca kaydı başlat .
+abi iniş yaptıktan sonra kaydı başlat .
+dron , iniş yapınca video kaydını başlat .
+dron , iniş yaptıktan sonra video kaydını başlat .
+dron , iniş yapınca fotoğraf çek .
+dron , iniş yaptıktan sonra fotoğraf çek .
+iniş yapınca video kaydını başlat .
+iniş yaptıktan sonra video kaydını başlat .
+abi iniş yapınca fotoğraf çek .
+abi iniş yaptıktan sonra fotoğraf çek .
+kalkınca kaydı başlat .
+kalktıktan sonra kaydı başlat .
+abi insen iyi olur .
+abi inmesen iyi olur .
+abi fotoğraf çeksen iyi olur .
+abi fotoğraf çekmesen iyi olur .
+lütfen kalkınca kaydı başlat .
+lütfen kalkmadan kaydı başlat .
+dikkat , yağmur başladı , in .
+dikkat , yağmur başlarsa in .
+bence eve geri dönsen iyi olur .
+bence eve geri dönmesen iyi olur .
+lutfen siloya varinca fotograf cek .
+lutfen siloya varmadan fotograf cek .
+yağmur başladı , eve dön .
+yağmur başlarsa eve dön .
+abi rüzgâr arttı , bekle .
+abi rüzgâr artarsa bekle .
+bu sefer inince kaydı başlat .
+bu sefer inmeden kaydı başlat .
+bu sefer trafoya varınca fotoğraf çek .
+bu sefer trafoya varmadan fotoğraf çek .
+dron , görüş azaldı , in .
+dron , görüş azalırsa in .
+abi çatıya yaklaşsan iyi olur .
+abi çatıya yaklaşmasan iyi olur .
+lütfen inince fotoğraf çek .
+lütfen inmeden fotoğraf çek .
+unutma , pazara varınca bekle .
+unutma , pazara varmadan bekle .
+ciftlige yaklassan fena olmaz .
+ciftlige yaklasmasan fena olmaz .
+abi eve dönsen iyi olur .
+abi eve dönmesen iyi olur .
+dikkat , görüş azaldı , in .
+dikkat , görüş azalırsa in .
+havuza varınca bekle .
+havuza varmadan bekle .
+abi batarya azaldı , bekle .
+abi batarya azalırsa bekle .
+abi kayaya varınca in .
+abi kayaya varmadan in .
+bu sefer otoparka varınca in .
+bu sefer otoparka varmadan in .
+kalksan daha iyi olur .
+kalkmasan daha iyi olur .
+bence kayaya iniş yapsan iyi olur .
+bence kayaya iniş yapmasan iyi olur .
+lütfen tabelaya varınca fotoğraf çek .
+lütfen tabelaya varmadan fotoğraf çek .
+dron , hava karardı , bekle .
+dron , hava kararırsa bekle .
+dron , bacaya varınca fotoğraf çek .
+dron , bacaya varmadan fotoğraf çek .
+abi inince fotoğraf çek .
+abi inmeden fotoğraf çek .
+tepeye insen iyi olur .
+tepeye inmesen iyi olur .
+inince kaydı başlat .
+inmeden kaydı başlat .
+eve geri dönsen daha iyi olur .
+eve geri dönmesen daha iyi olur .
+bu sefer iniş yapınca kaydı başlat .
+bu sefer iniş yapmadan kaydı başlat .
+binaya gitsen fena olmaz .
+binaya gitmesen fena olmaz .
+ambara varinca fotograf cek .
+ambara varmadan fotograf cek .
+kalksan iyi olur .
+kalkmasan iyi olur .
+dron , sinyal zayıfladı , eve geri dön .
+dron , sinyal zayıflarsa eve geri dön .
+dikkat , hava karardı , eve geri dön .
+dikkat , hava kararırsa eve geri dön .
+kulubeye varinca fotograf cek .
+kulubeye varmadan fotograf cek .
+lütfen iniş yapınca fotoğraf çek .
+lütfen iniş yapmadan fotoğraf çek .
+dron , görüş azaldı , bekle .
+dron , görüş azalırsa bekle .
+bu sefer kavşağa varınca fotoğraf çek .
+bu sefer kavşağa varmadan fotoğraf çek .
+bu sefer kayaya varınca in .
+bu sefer kayaya varmadan in .
+lütfen antene varınca in .
+lütfen antene varmadan in .
+hava karardı , eve geri dön .
+hava kararırsa eve geri dön .
+fotoğraf çeksen iyi olur .
+fotoğraf çekmesen iyi olur .
+unutma , inince fotoğraf çek .
+unutma , inmeden fotoğraf çek .
+dron , piste varınca fotoğraf çek .
+dron , piste varmadan fotoğraf çek .
+rüzgâr arttı , in .
+rüzgâr artarsa in .
+unutma , tarlaya varınca in .
+unutma , tarlaya varmadan in .
+unutma , iniş yapınca kaydı başlat .
+unutma , iniş yapmadan kaydı başlat .
+bu sefer inince fotoğraf çek .
+bu sefer inmeden fotoğraf çek .
+dron , hava karardı , eve geri dön .
+dron , hava kararırsa eve geri dön .
+tepeye iniş yapsan iyi olur .
+tepeye iniş yapmasan iyi olur .
+bence şantiyeye iniş yapsan iyi olur .
+bence şantiyeye iniş yapmasan iyi olur .
+iniş yapınca fotoğraf çek .
+iniş yapmadan fotoğraf çek .
+lütfen kavşağa varınca fotoğraf çek .
+lütfen kavşağa varmadan fotoğraf çek .
+abi çite varınca fotoğraf çek .
+abi çite varmadan fotoğraf çek .
+abi rüzgâr arttı , in .
+abi rüzgâr artarsa in .
+pazara insen iyi olur .
+pazara inmesen iyi olur .
+iniş yapsan fena olmaz .
+iniş yapmasan fena olmaz .
+unutma , camiye varınca in .
+unutma , camiye varmadan in .
+eve dönsen iyi olur .
+eve dönmesen iyi olur .
+unutma , fabrikaya varınca in .
+unutma , fabrikaya varmadan in .
+unutma , anita varinca fotograf cek .
+unutma , anita varmadan fotograf cek .
+abi kalksan iyi olur .
+abi kalkmasan iyi olur .
+dron , yağmur başladı , in .
+dron , yağmur başlarsa in .
+fotoğraf çeksen fena olmaz .
+fotoğraf çekmesen fena olmaz .
+eve dönsen daha iyi olur .
+eve dönmesen daha iyi olur .
+abi trafoya gitsen iyi olur .
+abi trafoya gitmesen iyi olur .
+dron , yağmur başladı , eve dön .
+dron , yağmur başlarsa eve dön .
+unutma , terminale varınca fotoğraf çek .
+unutma , terminale varmadan fotoğraf çek .
+abi kalkınca video kaydını başlat .
+abi kalkmadan video kaydını başlat .
+dikkat , batarya azaldı , eve geri dön .
+dikkat , batarya azalırsa eve geri dön .
+tarlaya varınca in .
+tarlaya varmadan in .
+abi camiye varınca fotoğraf çek .
+abi camiye varmadan fotoğraf çek .
+bence fotoğraf çeksen iyi olur .
+bence fotoğraf çekmesen iyi olur .
+don , kulübeye varınca in .
+don , kulübeye varmadan in .
+abi görüş azaldı , in .
+abi görüş azalırsa in .
+dikkat , görüş azaldı , bekle .
+dikkat , görüş azalırsa bekle .
+dron , parka varınca bekle .
+dron , parka varmadan bekle .
+unumta , kalkınca video kaydını başlat .
+unumta , kalkmadan video kaydını başlat .
+insen daha iyi olur .
+inmesen daha iyi olur .
+lütfen direğe varınca fotoğraf çek .
+lütfen direğe varmadan fotoğraf çek .
+dikkat , ruzgar artti , inis yap .
+dikkat , ruzgar artarsa inis yap .
+lütfen depoya varınca in .
+lütfen depoya varmadan in .
+iniş yapsan daha iyi olur .
+iniş yapmasan daha iyi olur .
+dron , kuleye varınca fotoğraf çek .
+dron , kuleye varmadan fotoğraf çek .
+abi yağmur başladı , iniş yap .
+abi yağmur başlarsa iniş yap .
+görüş azaldı , bekle .
+görüş azalırsa bekle .
+dron , görüş azaldı , iniş yap .
+dron , görüş azalırsa iniş yap .
+abi yağmur başladı , bekle .
+abi yağmur başlarsa bekle .
+dron , kümese varınca in .
+dron , kümese varmadan in .
+çeşmeye varınca bekle .
+çeşmeye varmadan bekle .
+abi havuza varınca fotoğraf çek .
+abi havuza varmadan fotoğraf çek .
+abi limana varınca bekle .
+abi limana varmadan bekle .
+eve geri dönsen fena olmaz .
+eve geri dönmesen fena olmaz .
+unutma , iniş yapınca fotoğraf çek .
+unutma , iniş yapmadan fotoğraf çek .
+abi ahıra varınca bekle .
+abi ahıra varmadan bekle .
+insen iyi olur .
+inmesen iyi olur .
+durağa varınca bekle .
+durağa varmadan bekle .
+limana insen daha iyi olur .
+limana inmesen daha iyi olur .
+tarlaya varınca fotoğraf çek .
+tarlaya varmadan fotoğraf çek .
+lütfen seraya varınca bekle .
+lütfen seraya varmadan bekle .
+siloya varınca fotoğraf çek .
+siloya varmadan fotoğraf çek .
+kümese yaklaşsan fena olmaz .
+kümese yaklaşmasan fena olmaz .
+dron , çeşmeye varınca in .
+dron , çeşmeye varmadan in .
+dron , pazara varınca bekle .
+dron , pazara varmadan bekle .
+insen fena olmaz .
+inmesen fena olmaz .
+abi hava karardı , iniş yap .
+abi hava kararırsa iniş yap .
+batarya azaldı , iniş yap .
+batarya azalırsa iniş yap .
+bence kalksan iyi olur .
+bence kalkmasan iyi olur .
+abi kümese varınca fotoğraf çek .
+abi kümese varmadan fotoğraf çek .
+bu sefer ahıra varınca bekle .
+bu sefer ahıra varmadan bekle .
+abi piste gitsen iyi olur .
+abi piste gitmesen iyi olur .
+unutma , anıta varınca bekle .
+unutma , anıta varmadan bekle .
+rüzgâr arttı , iniş yap .
+rüzgâr artarsa iniş yap .
+sokağa iniş yapsan fena olmaz .
+sokağa iniş yapmasan fena olmaz .
+dikkat , hava karardı , iniş yap .
+dikkat , hava kararırsa iniş yap .
+lütfen otoparka varınca in .
+lütfen otoparka varmadan in .
+lütfen terminale varınca fotoğraf çek .
+lütfen terminale varmadan fotoğraf çek .
+kalksan fnea olmaz .
+kalkmasan fnea olmaz .
+bence eve dönsen iyi olur .
+bence eve dönmesen iyi olur .
+dron , antene varınca in .
+dron , antene varmadan in .
+camiye varınca in .
+camiye varmadan in .
+hava karardı , iniş yap .
+hava kararırsa iniş yap .
+abi görüş azaldı , bekle .
+abi görüş azalırsa bekle .
+abi konaga yaklassan iyi olur .
+abi konaga yaklasmasan iyi olur .
+otobuse gitsen fena olmaz .
+otobuse gitmesen fena olmaz .
+lütfen pazara varınca bekle .
+lütfen pazara varmadan bekle .
+sinyal zayıfladı , eve dön .
+sinyal zayıflarsa eve dön .
+anıta varınca fotoğraf çek .
+anıta varmadan fotoğraf çek .
+dron , hava karardı , in .
+dron , hava kararırsa in .
+bu sefer çite varınca fotoğraf çek .
+bu sefer çite varmadan fotoğraf çek .
+terminale gitsen fena olmaz .
+terminale gitmesen fena olmaz .
+dikkat , yağmur başladı , bekle .
+dikkat , yağmur başlarsa bekle .
+dron , rüzgâr arttı , bekle .
+dron , rüzgâr artarsa bekle .
+bu sefer siloya varınca bekle .
+bu sefer siloya varmadan bekle .
+unutma , siloya varınca fotoğraf çek .
+unutma , siloya varmadan fotoğraf çek .
+dron , yağmur başladı , bekle .
+dron , yağmur başlarsa bekle .
+fotoğraf çeksen daha iyi olur .
+fotoğraf çekmesen daha iyi olur .
+dron , sinyal zayıfladı , in .
+dron , sinyal zayıflarsa in .
+lütfen ambara varınca bekle .
+lütfen ambara varmadan bekle .
+yağmur başladı , in .
+yağmur başlarsa in .
+lütfen hangara varınca in .
+lütfen hangara varmadan in .
+bu sefer sokağa varınca bekle .
+bu sefer sokağa varmadan bekle .
+dron , trafoya varınca fotoğraf çek .
+dron , trafoya varmadan fotoğraf çek .
+sokağa iniş yapsan iyi olur .
+sokağa iniş yapmasan iyi olur .
+batarya azaldı , in .
+batarya azalırsa in .
+batarya azaldı , bekle .
+batarya azalırsa bekle .
+unutma , terminale varınca bekle .
+unutma , terminale varmadan bekle .
+abi kayaya yaklaşsan iyi olur .
+abi kayaya yaklaşmasan iyi olur .
+eve geri dönsen iyi olur .
+eve geri dönmesen iyi olur .
+bu sefer pazara varınca fotoğraf çek .
+bu sefer pazara varmadan fotoğraf çek .
+dron , durağa varınca fotoğraf çek .
+dron , durağa varmadan fotoğraf çek .
+dikkat , sinyal zayıfladı , eve dön .
+dikkat , sinyal zayıflarsa eve dön .
+dron , sinyal zayıfladı , bekle .
+dron , sinyal zayıflarsa bekle .
+dikkat , yağmur başladı , eve dön .
+dikkat , yağmur başlarsa eve dön .
+abi terminale varınca fotoğraf çek .
+abi terminale varmadan fotoğraf çek .
+lütfen ırmağa varınca in .
+lütfen ırmağa varmadan in .
+pazara varınca fotoğraf çek .
+pazara varmadan fotoğraf çek .
+lütfen tarlaya varınca fotoğraf çek .
+lütfen tarlaya varmadan fotoğraf çek .
+abi tabelaya varinca in .
+abi tabelaya varmadan in .
+unutma , inis yapinca video kaydini baslat .
+unutma , inis yapmadan video kaydini baslat .
+abi kavşağa varınca fotoğraf çek .
+abi kavşağa varmadan fotoğraf çek .
+limana yaklaşsan iyi our .
+limana yaklaşmasan iyi our .
+lütfen inince kaydı başlat .
+lütfen inmeden kaydı başlat .
+dikkat , sinyal zayıfladı , eve geri dön .
+dikkat , sinyal zayıflarsa eve geri dön .
+kayaya iniş yapsan daha iyi olur .
+kayaya iniş yapmasan daha iyi olur .
+unutma , depoya varınca in .
+unutma , depoya varmadan in .
+çiftliğe varınca in .
+çiftliğe varmadan in .
+çatıya iniş yapsan daha iyi olur .
+çatıya iniş yapmasan daha iyi olur .
+yağmur başladı , bekle .
+yağmur başlarsa bekle .
+fabrikaya yaklaşsan daha iyi olur .
+fabrikaya yaklaşmasan daha iyi olur .
+bu sefer havuza varınca bekle .
+bu sefer havuza varmadan bekle .
+abi terminale yaklaşsan iyi olur .
+abi terminale yaklaşmasan iyi olur .
+tabelaya varınca fotoğraf çek .
+tabelaya varmadan fotoğraf çek .
+eve dönsen fena olmaz .
+eve dönmesen fena olmaz .
+abi rüzgâr arttı , eve geri dön .
+abi rüzgâr artarsa eve geri dön .
+dron , direğe varınca in .
+dron , direğe varmadan in .
+unutma , kümese varınca in .
+unutma , kümese varmadan in .
+abi sinyal zayıfladı , eve dön .
+abi sinyal zayıflarsa eve dön .
+unutma , ahıra varınca fotoğraf çek .
+unutma , ahıra varmadan fotoğraf çek .
+abi limana yaklaşsan iyi olur .
+abi limana yaklaşmasan iyi olur .
+dikkat , hava karardı , bekle .
+dikkat , hava kararırsa bekle .
+hava karardı , eve dön .
+hava kararırsa eve dön .
+unutma , limana varinca fotograf cek .
+unutma , limana varmadan fotograf cek .
+dikkat , batarya azaldı , eve dön .
+dikkat , batarya azalırsa eve dön .
+abi kayaya iniş yapsan iyi olur .
+abi kayaya iniş yapmasan iyi olur .
+lütfen hastaneye varınca in .
+lütfen hastaneye varmadan in .
+cite gitsen daha iyi olur .
+cite gitmesen daha iyi olur .
+abi yağmur başladı , in .
+abi yağmur başlarsa in .
+dron , hava karardı , iniş yap .
+dron , hava kararırsa iniş yap .
+abi eve geri dönsen iyi olur .
+abi eve geri dönmesen iyi olur .
+dikkat , rüzgâr arttı , eve dön .
+dikkat , rüzgâr artarsa eve dön .
+abi depoya varınca bekle .
+abi depoya varmadan bekle .
+lütfen kuleye varınca fotoğraf çek .
+lütfen kuleye varmadan fotoğraf çek .
+dron , batarya azaldı , in .
+dron , batarya azalırsa in .
+pazara varınca in .
+pazara varmadan in .
+bu sefer bacaya varınca fotoğraf çek .
+bu sefer bacaya varmadan fotoğraf çek .
+rüzgâr arttı , bekle .
+rüzgâr artarsa bekle .
+bu sefer antene varınca fotoğraf çek .
+bu sefer antene varmadan fotoğraf çek .
+lütfen kayaya varınca bekle .
+lütfen kayaya varmadan bekle .
+tarlaya iniş yapsan daha iyi olur .
+tarlaya iniş yapmasan daha iyi olur .
+dron , batarya azaldı , eve dön .
+dron , batarya azalırsa eve dön .
+abi tarlaya varınca bekle .
+abi tarlaya varmadan bekle .
+lütfen camiye varınca fotoğraf çek .
+lütfen camiye varmadan fotoğraf çek .
+bu sefer kalkınca kaydı başlat .
+bu sefer kalkmadan kaydı başlat .
+görüş azaldı , in .
+görüş azalırsa in .
+unutma , piste varınca bekle .
+unutma , piste varmadan bekle .
+abi hastaneye varınca bekle .
+abi hastaneye varmadan bekle .
+abi sinyal zayıfladı , in .
+abi sinyal zayıflarsa in .
+şimdi fotoğraf çeker misin ?
+şimdi fotoğraf çekmez misin ?
+abi iniş yapar mısın ?
+abi iniş yapmaz mısın ?
+peki eve geri doner misin ?
+peki eve geri donmez misin ?
+şimdi otoparka yaklaşır mısın ?
+şimdi otoparka yaklaşmaz mısın ?
+şimdi pazara iner misin ?
+şimdi pazara inmez misin ?
+abi çiftliğe yaklaşır mısın ?
+abi çiftliğe yaklaşmaz mısın ?
+abi kayaya gider misin ?
+abi kayaya gitmez misin ?
+çatıya yaklaşır mısın ?
+çatıya yaklaşmaz mısın ?
+peki çiftliğe iniş yapar mısın ?
+peki çiftliğe iniş yapmaz mısın ?
+peki 2 0 metre çıkar mısın ?
+peki 2 0 metre çıkmaz mısın ?
+dron , 2 metre çıkar mısın ?
+dron , 2 metre çıkmaz mısın ?
+peki eve döner misin ?
+peki eve dönmez misin ?
+abi kalkar misin ?
+abi kalkmaz misin ?
+dron , eve döner misin ?
+dron , eve dönmez misin ?
+şimdi iner misin ?
+şimdi inmez misin ?
+şantiyeye iniş yapar mısın ?
+şantiyeye iniş yapmaz mısın ?
+şimdi parka iniş yapar mısın ?
+şimdi parka iniş yapmaz mısın ?
+dron , 1 0 metre yükselir misin ?
+dron , 1 0 metre yükselmez misin ?
+dron , beş metre çıkar mısın ?
+dron , beş metre çıkmaz mısın ?
+dron , 3 metre yükselir misin ?
+dron , 3 metre yükselmez misin ?
+peki iner misin ?
+peki inmez misin ?
+şimdi sokağa iner misin ?
+şimdi sokağa inmez misin ?
+abi depoya yaklasir misin ?
+abi depoya yaklasmaz misin ?
+peki tarlaya iniş yapar mısın ?
+peki tarlaya iniş yaptın mı ?
+abi iniş yapalım .
+abi iniş yapalım mı ?
+dron , fotoğraf çekelim .
+dron , fotoğraf çekelim mi ?
+şimdi eve geri dönelim .
+şimdi eve geri dönelim mi ?
+dron , fotoğraf çeker misin ?
+dron , fotoğraf çekiyor musun ?
+şimdi ahıra gidelim .
+şimdi ahıra gidelim mi ?
+3 metre yükselir misin ?
+3 metre yükseliyor musun ?
+simdi arac tepeye insin .
+simdi arac tepeye insin mi ?
+hava aracı limana iniş yapsın .
+hava aracı limana iniş yapsın mı ?
+şimdi kayaya gider misin ?
+şimdi kayaya gidiyor musun ?
+havuza gider misin ?
+havuza gittin mi ?
+dron , kalkar mısın ?
+dron , kalktın mı ?
+şimdi pazara iniş yapar mısın ?
+şimdi pazara iniş yaptın mı ?
+dron , hava aracı tepeye iniş yapsın .
+dron , hava aracı tepeye iniş yapsın mı ?
+simdi arac tarlaya yaklassin .
+simdi arac tarlaya yaklassin mi ?
+şimdi 1 0 metre yükselir misin ?
+şimdi 1 0 metre yükseliyor musun ?
+şimdi piste iniş yapar mısın ?
+şimdi piste iniş yapıyor musun ?
+dron , inelim .
+dron , inelim mi ?
+abi dron pazara insin .
+abi dron pazara insin mi ?
+peki araç 2 metre çıksın .
+peki araç 2 metre çıksın mı ?
+şimdi eve döner misin ?
+şimdi eve dönüyor musun ?
+peki iniş yapar mısın ?
+peki iniş yaptın mı ?
+şimdi fotoğraf çekelim .
+şimdi fotoğraf çekelim mi ?
+dron , kalkalım .
+dron , kalkalım mı ?
+peki 2 0 metre yükselir misin ?
+peki 2 0 metre yükseldin mi ?
+dron , dron çiftliğe insin .
+dron , dron çiftliğe insin mi ?
+peki kalkar mısın ?
+peki kalkıyor musun ?
+abi iner misin ?
+abi iniyor musun ?
+dron , dron fotoğraf çeksin .
+dron , dron fotoğraf çeksin mi ?
+dron , dron insin .
+dron , dron insin mi ?
+şimdi iniş yapar mısın ?
+şimdi iniş yaptın mı ?
+şimdi eve geri döner misin ?
+şimdi eve geri döndün mü ?
+yirmi metre yükselelim .
+yirmi metre yükselelim mi ?
+abi hava aracı eve dönsün .
+abi hava aracı eve dönsün mü ?
+simdi hava araci tarlaya insin .
+simdi hava araci tarlaya insin mi ?
+eve döner misin ?
+eve döndün mü ?
+dron , 2 metre yükselir misin ?
+dron , 2 metre yükseldin mi ?
+peki şantiyeye iniş yapalım .
+peki şantiyeye iniş yapalım mı ?
+abi araç insin .
+abi araç insin mi ?
+şimdi 1 5 metre çıkalım .
+şimdi 1 5 metre çıkalım mı ?
+otoparka iner misin ?
+otoparka iniyor musun ?
+abi kalkalım .
+abi kalkalım mı ?
+dron , hava aracı eve dönsün .
+dron , hava aracı eve dönsün mü ?
+şimdi hava aracı fotoğraf çeksin .
+şimdi hava aracı fotoğraf çeksin mi ?
+pki araç kalksın .
+pki araç kalksın mı ?
+kalkar mısın ?
+kalkıyor musun ?
+dron , hava aracı otoparka insin .
+dron , hava aracı otoparka insin mi ?
+şimdi kalkalım .
+şimdi kalkalım mı ?
+on metre yükselir misin ?
+on metre yükseliyor musun ?
+pkei fotoğraf çekelim .
+pkei fotoğraf çekelim mi ?
+şimdi kuleye yaklaşalım .
+şimdi kuleye yaklaşalım mı ?
+şimdi eve dönelim .
+şimdi eve dönelim mi ?
+tepeye gider misin ?
+tepeye gittin mi ?
+abi fotoğraf çeker misin ?
+abi fotoğraf çektin mi ?
+şimdi dron fotoğraf çeksin .
+şimdi dron fotoğraf çeksin mi ?
+şimdi havuza yaklaşır mısın ?
+şimdi havuza yaklaştın mı ?
+şidmi iniş yapalım .
+şidmi iniş yapalım mı ?
+peki hava aracı iniş yapsın .
+peki hava aracı iniş yapsın mı ?
+peki şantiyeye inelim .
+peki şantiyeye inelim mi ?
+şimdi hava aracı otobüse yaklaşsın .
+şimdi hava aracı otobüse yaklaşsın mı ?
+dron , eve geri döner misin ?
+dron , eve geri dönüyor musun ?
+tarlaya iniş yapar mısın ?
+tarlaya iniş yapıyor musun ?
+dron , 1 5 metre çıkalım .
+dron , 1 5 metre çıkalım mı ?
+peki hava aracı eve dönsün .
+peki hava aracı eve dönsün mü ?
+iniş yapar mısın ?
+iniş yaptın mı ?
+abi eve döner misin ?
+abi eve dönüyor musun ?
+şimdi tarlaya iniş yapar mısın ?
+şimdi tarlaya iniş yapıyor musun ?
+peki dron eve geri dönsün .
+peki dron eve geri dönsün mü ?
+şimdi kalkar mısın ?
+şimdi kalkıyor musun ?
+şimdi kümese gidelim .
+şimdi kümese gidelim mi ?
+peki üç metre yükselir misin ?
+peki üç metre yükseldin mi ?
+peki hava aracı fotoğraf çeksin .
+peki hava aracı fotoğraf çeksin mi ?
+dron , hava aracı tabelaya yaklaşsın .
+dron , hava aracı tabelaya yaklaşsın mı ?
+peki fotoğraf çeker misin ?
+peki fotoğraf çektin mi ?
+iner misin ?
+iniyor musun ?
+kümese yaklaşalım .
+kümese yaklaşalım mı ?
+peki kuleye gider misin ?
+peki kuleye gidiyor musun ?
+abi antene gider misin ?
+abi antene gidiyor musun ?
+peki tepeye inelim .
+peki tepeye inelim mi ?
+şimdi 1 0 metre çıkar mısın ?
+şimdi 1 0 metre çıktın mı ?
+peki dron parka yaklaşsın .
+peki dron parka yaklaşsın mı ?
+dron , limana iner misin ?
+dron , limana indin mi ?
+abi tarlaya iniş yapar mısın ?
+abi tarlaya iniş yapıyor musun ?
+şimdi tarlaya gidelim .
+şimdi tarlaya gidelim mi ?
+şidmi sokağa iniş yapar mısın ?
+şidmi sokağa iniş yapıyor musun ?
+abi araç on metre yükselsin .
+abi araç on metre yükselsin mi ?
+üç metre çıkar mısın ?
+üç metre çıkıyor musun ?
+pki durağa yaklaşır mısın ?
+pki durağa yaklaşıyor musun ?
+peki parka inelim .
+peki parka inelim mi ?
+dron , dron tepeye gitsin .
+dron , dron tepeye gitsin mi ?
+fotoğraf çekelim .
+fotoğraf çekelim mi ?
+eve geri döner misin ?
+eve geri dönüyor musun ?
+peki 2 metre çıkar mısın ?
+peki 2 metre çıktın mı ?
+şimdi araç fotoğraf çeksin .
+şimdi araç fotoğraf çeksin mi ?
+dron , hava aracı fotoğraf çeksin .
+dron , hava aracı fotoğraf çeksin mi ?
+peki piste iniş yapar mısın ?
+peki piste iniş yaptın mı ?
+dron , dron iniş yapsın .
+dron , dron iniş yapsın mı ?
+peki eve dönelim .
+peki eve dönelim mi ?
+dron , çatıya iner misin ?
+dron , çatıya indin mi ?
+abi şantiyeye inelim .
+abi şantiyeye inelim mi ?
+peki 2 0 metre yükselelim .
+peki 2 0 metre yükselelim mi ?
+peki çiftliğe iner misin ?
+peki çiftliğe iniyor musun ?
+hava aracı insin .
+hava aracı insin mi ?
+çiftliğe inelim .
+çiftliğe inelim mi ?
+peki otoparka iniş yapar mısın ?
+peki otoparka iniş yapıyor musun ?
+dron , çiftliğe iner misin ?
+dron , çiftliğe indin mi ?
+abi piste inelim .
+abi piste inelim mi ?
+şidi çatıya iniş yapar mısın ?
+şidi çatıya iniş yapıyor musun ?
+şimdi beş metre yükselir misin ?
+şimdi beş metre yükseldin mi ?
+hava aracı 3 metre yükselsin .
+hava aracı 3 metre yükselsin mi ?
+abi fotoğraf çekelim .
+abi fotoğraf çekelim mi ?
+abi araç eve geri dönsün .
+abi araç eve geri dönsün mü ?
+peki kalkalım .
+peki kalkalım mı ?
+abi hava aracı çatıya insin .
+abi hava aracı çatıya insin mi ?
+peki inelim .
+peki inelim mi ?
+peki iki metre yükselelim .
+peki iki metre yükselelim mi ?
+peki kümese gidelim .
+peki kümese gidelim mi ?
+dron , parka iniş yapar mısın ?
+dron , parka iniş yaptın mı ?
+şimdi şantiyeye iner misin ?
+şimdi şantiyeye iniyor musun ?
+iniş yapalım .
+iniş yapalım mı ?
+abi kayaya iner misin ?
+abi kayaya indin mi ?
+şimdi çiftliğe yaklaşır mısın ?
+şimdi çiftliğe yaklaştın mı ?
+tepeye iner misin ?
+tepeye indin mi ?
+dron on beş metre çıksın .
+dron on beş metre çıksın mı ?
+şimdi 5 metre yükselir misin ?
+şimdi 5 metre yükseliyor musun ?
+tepeye iniş yapalım .
+tepeye iniş yapalım mı ?
+peki camiye yaklaşır mısın ?
+peki camiye yaklaşıyor musun ?
+abi eve geri doner misin ?
+abi eve geri dondun mu ?
+şimdi hava aracı depoya yaklaşsın .
+şimdi hava aracı depoya yaklaşsın mı ?
+pkei limana iniş yapar mısın ?
+pkei limana iniş yaptın mı ?
+dron , pazara yaklaşır mısın ?
+dron , pazara yaklaştın mı ?
+üç metre yükselir misin ?
+üç metre yükseldin mi ?
+abi tepeye iniş yapar mısın ?
+abi tepeye iniş yapıyor musun ?
+peki iniş yapalım .
+peki iniş yapalım mı ?
+dron , araç kalksın .
+dron , araç kalksın mı ?
+dron , hava aracı camiye yaklaşsın .
+dron , hava aracı camiye yaklaşsın mı ?
+kalkalım .
+kalkalım mı ?
+peki depoya yaklaşalım .
+peki depoya yaklaşalım mı ?
+dron , iniş yapalım .
+dron , iniş yapalım mı ?
+abi çatıya iner misin ?
+abi çatıya indin mi ?
+abi tabelaya yaklaşır mısın ?
+abi tabelaya yaklaşıyor musun ?
+dron , araç piste iniş yapsın .
+dron , araç piste iniş yapsın mı ?
+abi 2 metre çıkalım .
+abi 2 metre çıkalım mı ?
+dron , hava aracı kalksın .
+dron , hava aracı kalksın mı ?
+çiftliğe iniş yapar mısın ?
+çiftliğe iniş yaptın mı ?
+abi dron fotoğraf çeksin .
+abi dron fotoğraf çeksin mi ?
+pazara iner misin ?
+pazara iniyor musun ?
+1 5 metre çıkalım .
+1 5 metre çıkalım mı ?
+abi trafoya gidelim .
+abi trafoya gidelim mi ?
+eve geri donelim .
+eve geri donelim mi ?
+peki şantiyeye gidelim .
+peki şantiyeye gidelim mi ?
+peki tepeye iner misin ?
+peki tepeye iniyor musun ?
+dron iniş yapsın .
+dron iniş yapsın mı ?
+şimdi araç eve dönsün .
+şimdi araç eve dönsün mü ?
+dron , dron kavşağa yaklaşsın .
+dron , dron kavşağa yaklaşsın mı ?
+inelim .
+inelim mi ?
+şimdi kavşağa yaklaşır mısın ?
+şimdi kavşağa yaklaşıyor musun ?
+dron , iniş yapar mısın ?
+dron , iniş yapıyor musun ?
+dron , dron kalksın .
+dron , dron kalksın mı ?
+peki sokağa yaklaşır mısın ?
+peki sokağa yaklaşıyor musun ?
+dron , hava aracı kulübeye yaklaşsın .
+dron , hava aracı kulübeye yaklaşsın mı ?
+hava aracı ahıra yaklaşsın .
+hava aracı ahıra yaklaşsın mı ?
+hava aracı üç metre yükselsin .
+hava aracı üç metre yükselsin mi ?
+dron limana insin .
+dron limana insin mi ?
+limana iniş yapar mısın ?
+limana iniş yapıyor musun ?
+tarlaya gider misin ?
+tarlaya gidiyor musun ?
+dron , hava aracı iniş yapsın .
+dron , hava aracı iniş yapsın mı ?
+araç 2 0 metre çıksın .
+araç 2 0 metre çıksın mı ?
+abi kulübeye gidelim .
+abi kulübeye gidelim mi ?
+peki kümese yaklaşır mısın ?
+peki kümese yaklaştın mı ?
+dron , eve geri dönelim .
+dron , eve geri dönelim mi ?
+abi dron iki metre yükselsin .
+abi dron iki metre yükselsin mi ?
+pki ahıra yaklaşır mısın ?
+pki ahıra yaklaşıyor musun ?
+peki araç iniş yapsın .
+peki araç iniş yapsın mı ?
+kümese gider misin ?
+kümese gittin mi ?
+peki hava aracı eve geri dönsün .
+peki hava aracı eve geri dönsün mü ?
+simdi 3 metre yukselir misin ?
+simdi 3 metre yukseldin mi ?
+abi 1 0 metre yükselelim .
+abi 1 0 metre yükselelim mi ?
+şimdi konağa gider misin ?
+şimdi konağa gidiyor musun ?
+kayaya yaklaşır mısın ?
+kayaya yaklaştın mı ?
+peki 1 0 metre çıkar mısın ?
+peki 1 0 metre çıkıyor musun ?
+hava aracı beş metre çıksın .
+hava aracı beş metre çıksın mı ?
+sokağa inelim .
+sokağa inelim mi ?
+peki seraya yaklaşalım .
+peki seraya yaklaşalım mı ?
+peki araç fotoğraf çeksin .
+peki araç fotoğraf çeksin mi ?
+peki araç ambara yaklaşsın .
+peki araç ambara yaklaşsın mı ?
+fotoğraf çeker misin ?
+fotoğraf çektin mi ?
+araç eve dönsün .
+araç eve dönsün mü ?
+sokağa iniş yapar mısın ?
+sokağa iniş yapıyor musun ?
+dron , cite yaklasalim .
+dron , cite yaklasalim mi ?
+abi kulübeye gider misin ?
+abi kulübeye gidiyor musun ?
+dron , dron şantiyeye insin .
+dron , dron şantiyeye insin mi ?
+peki hava aracı 3 metre yükselsin .
+peki hava aracı 3 metre yükselsin mi ?
+hava aracı beş metre yükselsin .
+hava aracı beş metre yükselsin mi ?
+peki üç metre yükselelim .
+peki üç metre yükselelim mi ?
+binaya gider misin ?
+binaya gidiyor musun ?
+dron , araç kayaya gitsin .
+dron , araç kayaya gitsin mi ?
+abi dron on beş metre çıksın .
+abi dron on beş metre çıksın mı ?
+şimdi limana iniş yapalım .
+şimdi limana iniş yapalım mı ?
+araç fotoğraf çeksin .
+araç fotoğraf çeksin mi ?
+pazara gider misin ?
+pazara gidiyor musun ?
+araç şantiyeye insin .
+araç şantiyeye insin mi ?
+peki araç eve geri dönsün .
+peki araç eve geri dönsün mü ?
+şimdi araç otobüse gitsin .
+şimdi araç otobüse gitsin mi ?
+dron , araç fotoğraf çeksin .
+dron , araç fotoğraf çeksin mi ?
+peki sokağa iniş yapar mısın ?
+peki sokağa iniş yapıyor musun ?
+abi hava aracı insin .
+abi hava aracı insin mi ?
+abi eve dönelim .
+abi eve dönelim mi ?
+pkei hava aracı insin .
+pkei hava aracı insin mi ?
+şimdi 3 metre çıkalım .
+şimdi 3 metre çıkalım mı ?
+yirmi beş metre geri git hemen .
+2 5 metre geri git hemen .
+şimdi dört metre sağa git .
+şimdi 4 metre sağa git .
+lütfen iki buçuk metre ileri git .
+lütfen 2 , 5 metre ileri git .
+abi iki metre ileri git .
+abi 2 metre ileri git .
+abi yarım metre geri git .
+abi 0 , 5 metre geri git .
+abi on beş metre geri git .
+abi 1 5 metre geri git .
+hemen beş metre sağa git .
+hemen 5 metre sağa git .
+bes metre geri git hemen .
+5 metre geri git hemen .
+şimdi iki metre çık .
+şimdi 2 metre çık .
+bes metre sola git hemen .
+5 metre sola git hemen .
+beş metre sola git .
+5 metre sola git .
+şimdi hızını saniyede yirmi beş metreye ayarla .
+şimdi hızını saniyede 2 5 metreye ayarla .
+hızını saniyede yedi metreye ayarla .
+hızını saniyede 7 metreye ayarla .
+şimdi bir buçuk metre sola git .
+şimdi 1 , 5 metre sola git .
+şimdi beş metre ileri git .
+şimdi 5 metre ileri git .
+iki metre geri git hemen .
+2 metre geri git hemen .
+dron , yedi metre sağa git .
+dron , 7 metre sağa git .
+lütfen on beş metre sola git .
+lütfen 1 5 metre sola git .
+yirmi beş metre ileri git hemen .
+2 5 metre ileri git hemen .
+dron , on iki metre sağa git .
+dron , 1 2 metre sağa git .
+hızını saniyede on iki metreye ayarla .
+hızını saniyede 1 2 metreye ayarla .
+abi on iki metre geri git .
+abi 1 2 metre geri git .
+şimdi yirmi beş metre sola git .
+şimdi 2 5 metre sola git .
+4 0 santim yüksel .
+4 0 metre yüksel .
+dron , 9 0 santim geri git .
+dron , 9 0 metre geri git .
+şimdi 5 metre alçal .
+şimdi 5 metreye alçal .
+şimdi on metre alçal .
+şimdi on metreye alçal .
+2 metre alçal hemen .
+2 metreye alçal hemen .
+simdi 8 metre yuksel .
+simdi 8 metreye yuksel .
+dron , 4 metre alçal .
+dron , 4 metreye alçal .
+abi doksan santim ileri git .
+abi doksan metre ileri git .
+lütfen on metre alçal .
+lütfen on metreye alçal .
+abi beş metre alçal .
+abi beş metreye alçal .
+1 5 metre yüksel .
+1 5 metreye yüksel .
+şimdi yirmi santim sağa git .
+şimdi yirmi metre sağa git .
+2 5 metre yüksel .
+2 5 metreye yüksel .
+1 8 0 derece don .
+1 8 0 dereceye don .
+hmen beş metre çık .
+hmen beş metreye çık .
+3 0 derece dön .
+3 0 dereceye dön .
+lütfen altı metre alçal .
+lütfen altı metreye alçal .
+abi 1 5 metre yüksel .
+abi 1 5 metreye yüksel .
+lütfen on santim sağa git .
+lütfen on metre sağa git .
+dron , on santim saga git .
+dron , on metre saga git .
+şimdi 8 0 santim yüksel .
+şimdi 8 0 metre yüksel .
+şimdi otuz santim sağa git .
+şimdi otuz metre sağa git .
+hemen 3 1 5 derece dön .
+hemen 3 1 5 dereceye dön .
+yüz otuz beş derece dön hemen .
+yüz otuz beş dereceye dön hemen .
+hemen 1 5 metre çık .
+hemen 1 5 metreye çık .
+hemen 8 metre alçal .
+hemen 8 metreye alçal .
+lütfen 2 1 0 derece dön .
+lütfen 2 1 0 dereceye dön .
+dron , 6 0 santim ileri git .
+dron , 6 0 metre ileri git .
+2 5 metre çık hemen .
+2 5 metreye çık hemen .
+lütfen otuz santim geri git .
+lütfen otuz metre geri git .
+hemen otuz derece dön .
+hemen otuz dereceye dön .
+dron , sekiz metre yüksel .
+dron , sekiz metreye yüksel .
+şmidi 5 0 santim sağa git .
+şmidi 5 0 metre sağa git .
+9 0 derece dön .
+9 0 dereceye dön .
+abi 2 7 0 derece don .
+abi 2 7 0 dereceye don .
+şimdi 2 metre alçal .
+şimdi 2 metreye alçal .
+abi 9 0 derece dön .
+abi 9 0 dereceye dön .
+heemn iki yüz yetmiş derece dön .
+heemn iki yüz yetmiş dereceye dön .
+lutfen 4 metre alcal .
+lutfen 4 metreye alcal .
+dron , 3 0 0 derece dön .
+dron , 3 0 0 dereceye dön .
+dron , iki metre yuksel .
+dron , iki metreye yuksel .
+hemen 3 metre yüksel .
+hemen 3 metreye yüksel .
+dron , 4 5 derece dön .
+dron , 4 5 dereceye dön .
+simdi seksen santim alcal .
+simdi seksen metre alcal .
+1 2 metre çık .
+1 2 metreye çık .
+hemen 7 0 santim çık .
+hemen 7 0 metre çık .
+don , 8 metre alçal .
+don , 8 metreye alçal .
+yuz yirmi derece don .
+yuz yirmi dereceye don .
+dron , yüz yirmi derece dön .
+dron , yüz yirmi dereceye dön .
+8 0 santim ileri git hemen .
+8 0 metre ileri git hemen .
+1 3 5 derece dön hmeen .
+1 3 5 dereceye dön hmeen .
+dron , on iki metre yüksel .
+dron , on iki metreye yüksel .
+abi iki yüz yetmiş derece dön .
+abi iki yüz yetmiş dereceye dön .
+abi kırk beş derece dön .
+abi kırk beş dereceye dön .
+yirmi santim çık .
+yirmi metre çık .
+şimdi yüz seksen derece dön .
+şimdi yüz seksen dereceye dön .
+simdi doksan derece don .
+simdi doksan dereceye don .
+dron , 1 0 santim yüksel .
+dron , 1 0 metre yüksel .
+şimdi yetmiş santim geri git .
+şimdi yetmiş metre geri git .
+lütfen 1 5 metre çık .
+lütfen 1 5 metreye çık .
+7 0 santim ileri git hemen .
+7 0 metre ileri git hemen .
+dron , yüz otuz beş derece dön .
+dron , yüz otuz beş dereceye dön .
+hemen on metre alçal .
+hemen on metreye alçal .
+hemen 1 3 5 derece dön .
+hemen 1 3 5 dereceye dön .
+lütfen 6 0 santim yüksel .
+lütfen 6 0 metre yüksel .
+lütfen iki yüz yetmiş derece dön .
+lütfen iki yüz yetmiş dereceye dön .
+hemen 2 5 metre çık .
+hemen 2 5 metreye çık .
+3 0 derece dön hemen .
+3 0 dereceye dön hemen .
+1 5 0 derece dön .
+1 5 0 dereceye dön .
+lütfen üç metre alçal .
+lütfen üç metreye alçal .
+8 0 santim çık hemen .
+8 0 metre çık hemen .
+on beş metre alçal hemen .
+on beş metreye alçal hemen .
+1 2 metre alçal hemen .
+1 2 metreye alçal hemen .
+hemen 9 0 derece dön .
+hemen 9 0 dereceye dön .
+beş metre alçal hemen .
+beş metreye alçal hemen .
+abi yirmi beş metre çık .
+abi yirmi beş metreye çık .
+lütfen 1 2 metre çık .
+lütfen 1 2 metreye çık .
+abi 1 0 santim sağa git .
+abi 1 0 metre sağa git .
+hemen 1 0 santim sola git .
+hemen 1 0 metre sola git .
+abi 9 0 santim alçal .
+abi 9 0 metre alçal .
+yüz otuz beş derece dön .
+yüz otuz beş dereceye dön .
+abi yüz seksen derece dön .
+abi yüz seksen dereceye dön .
+lütfen altmış santim çık .
+lütfen altmış metre çık .
+lütfen 7 0 santim sola git .
+lütfen 7 0 metre sola git .
+dron , 1 0 santim ileri git .
+dron , 1 0 metre ileri git .
+dron , yirmi santim sola git .
+dron , yirmi metre sola git .
+lütfen altı metre yüksel .
+lütfen altı metreye yüksel .
+on iki metre yüksel hemen .
+on iki metreye yüksel hemen .
+abi 1 3 5 derece don .
+abi 1 3 5 dereceye don .
+lütfen 9 0 derece dön .
+lütfen 9 0 dereceye dön .
+dron , 3 metre çık .
+dron , 3 metreye çık .
+lütfen yüz seksen derece dön .
+lütfen yüz seksen dereceye dön .
+lütfen seksen santim yüksel .
+lütfen seksen metre yüksel .
+şimdi on beş metre yüksel .
+şimdi on beş metreye yüksel .
+altmış derece dön .
+altmış dereceye dön .
+hemen 4 0 santim ileri git .
+hemen 4 0 metre ileri git .
+şimdi kırk santim sağa git .
+şimdi kırk metre sağa git .
+dron , yüz seksen derece dön .
+dron , yüz seksen dereceye dön .
+dron , üç yüz on beş derece dön .
+dron , üç yüz on beş dereceye dön .
+lütfen yirmi metre yüksel .
+lütfen yirmi metreye yüksel .
+şimdi 8 metre alçal .
+şimdi 8 metreye alçal .
+8 0 santim geri git hemen .
+8 0 metre geri git hemen .
+şimdi 1 8 0 derece dön .
+şimdi 1 8 0 dereceye dön .
+abi on iki metre alçal .
+abi on iki metreye alçal .
+hemen 7 0 santim geri git .
+hemen 7 0 metre geri git .
+dron , 6 0 derece dön .
+dron , 6 0 dereceye dön .
+lütfen beş metre alçal .
+lütfen beş metreye alçal .
+abi 1 5 metre alçal .
+abi 1 5 metreye alçal .
+hemen otuz santim sağa git .
+hemen otuz metre sağa git .
+kırk santim alçal .
+kırk metre alçal .
+dron , doksan santim alçal .
+dron , doksan metre alçal .
+1 2 metre yüksel .
+1 2 metreye yüksel .
+yüz yirmi derece dön hemen .
+yüz yirmi dereceye dön hemen .
+şimdi iki yüz yirmi beş derece dön .
+şimdi iki yüz yirmi beş dereceye dön .
+dron , otuz santim ileri git .
+dron , otuz metre ileri git .
+yirmi metre yüksel hemen .
+yirmi metreye yüksel hemen .
+dron , dört metre alçal .
+dron , dört metreye alçal .
+şimdi kırk santim alçal .
+şimdi kırk metre alçal .
+şimdi on iki metre çık .
+şimdi on iki metreye çık .
+hemen 6 0 santim alcal .
+hemen 6 0 metre alcal .
+dron , 4 metre çık .
+dron , 4 metreye çık .
+lütfen sekiz metre yüksel .
+lütfen sekiz metreye yüksel .
+dron , 1 0 metre alcal .
+dron , 1 0 metreye alcal .
+dron , on santim geri git .
+dron , on metre geri git .
+lutfen 9 0 santim alcal .
+lutfen 9 0 metre alcal .
+dron , otuz derece dön .
+dron , otuz dereceye dön .
+lütfen doksan santim geri git .
+lütfen doksan metre geri git .
+abi elli santim çık .
+abi elli metre çık .
+hemen altı metre çık .
+hemen altı metreye çık .
+hemen 7 0 santim yüksel .
+hemen 7 0 metre yüksel .
+hemen 1 5 metre yüksel .
+hemen 1 5 metreye yüksel .
+dron , 8 0 santim alçal .
+dron , 8 0 metre alçal .
+hemen yüz otuz beş derece dön .
+hemen yüz otuz beş dereceye dön .
+beş metre yüksel hemen .
+beş metreye yüksel hemen .
+şimdi 1 3 5 derece dön .
+şimdi 1 3 5 dereceye dön .
+hemen altmış derece dön .
+hemen altmış dereceye dön .
+şimdi iki yüz yetmiş derece dön .
+şimdi iki yüz yetmiş dereceye dön .
+dron , 2 0 santim geri git .
+dron , 2 0 metre geri git .
+şimdi dört metre alçal .
+şimdi dört metreye alçal .
+2 0 metre yüksel hemen .
+2 0 metreye yüksel hemen .
+iki yüz yirmi beş derece dön .
+iki yüz yirmi beş dereceye dön .
+şimdi iki yüz on derece dön .
+şimdi iki yüz on dereceye dön .
+lütfen on iki metre alçal .
+lütfen on iki metreye alçal .
+on iki metre yüksel .
+on iki metreye yüksel .
+dron , iki yüz yetmiş derece dön .
+dron , iki yüz yetmiş dereceye dön .
+hemen doksan derece dön .
+hemen doksan dereceye dön .
+şimdi elli santim ileri git .
+şimdi elli metre ileri git .
+1 5 metre çık .
+1 5 metreye çık .
+abi 1 0 metre alçal .
+abi 1 0 metreye alçal .
+şimdi 2 5 metre yüksel .
+şimdi 2 5 metreye yüksel .
+doksan santim alçal .
+doksan metre alçal .
+hemen yetmiş santim sola git .
+hemen yetmiş metre sola git .
+9 0 santim sola git .
+9 0 metre sola git .
+on metre alçal hemen .
+on metreye alçal hemen .
+9 0 santim yüksel .
+9 0 metre yüksel .
+abi 4 0 santim sağa git .
+abi 4 0 metre sağa git .
+abi 3 1 5 derece dön .
+abi 3 1 5 dereceye dön .
+iki metre alçal hemen .
+iki metreye alçal hemen .
+3 0 0 derece dön hemen .
+3 0 0 dereceye dön hemen .
+yirmi santim alçal .
+yirmi metre alçal .
+şimdi iki metre alçal .
+şimdi iki metreye alçal .
+lütfen 2 metre alçal .
+lütfen 2 metreye alçal .
+seksen santim geri git .
+seksen metre geri git .
+otuz derece dön .
+otuz dereceye dön .
+lütfen yetmiş santim geri git .
+lütfen yetmiş metre geri git .
+1 0 santim geri git hemen .
+1 0 metre geri git hemen .
+doksan derece dön .
+doksan dereceye dön .
+lütefn 1 2 0 derece dön .
+lütefn 1 2 0 dereceye dön .
+hemen 3 metre alçal .
+hemen 3 metreye alçal .
+lütfen yüz yirmi derece dön .
+lütfen yüz yirmi dereceye dön .
+şimdi 2 1 0 derece dön .
+şimdi 2 1 0 dereceye dön .
+abi yirmi santim geri git .
+abi yirmi metre geri git .
+hemen iki yüz on derece dön .
+hemen iki yüz on dereceye dön .
+lütfen 1 0 santim geri git .
+lütfen 1 0 metre geri git .
+7 0 santim alçal hemen .
+7 0 metre alçal hemen .
+lutfen 1 0 metre yuksel .
+lutfen 1 0 metreye yuksel .
+hemen kırk beş derece dön .
+hemen kırk beş dereceye dön .
+abi 6 0 derece dön .
+abi 6 0 dereceye dön .
+şimdi 2 0 metre çık .
+şimdi 2 0 metreye çık .
+lütfen doksan santim sola git .
+lütfen doksan metre sola git .
+yirmi metre çık hemen .
+yirmi metreye çık hemen .
+hemen 5 0 santim ileri git .
+hemen 5 0 metre ileri git .
+abi 1 5 metre çık .
+abi 1 5 metreye çık .
+2 0 santim sola git hemen .
+2 0 metre sola git hemen .
+lütfen dört metre yüksel .
+lütfen dört metreye yüksel .
+hemen 9 0 santim sola git .
+hemen 9 0 metre sola git .
+hemen altmış santim sola git .
+hemen altmış metre sola git .
+don , 3 metre yüksel .
+don , 3 metreye yüksel .
+lütfen 3 0 derece dön .
+lütfen 3 0 dereceye dön .
+hemen seksen santim alçal .
+hemen seksen metre alçal .
+abi yüz yirmi derece dön .
+abi yüz yirmi dereceye dön .
+yüz seksen derece dön .
+yüz seksen dereceye dön .
+hemen 9 0 santim yüksel .
+hemen 9 0 metre yüksel .
+abi 8 metre yüksel .
+abi 8 metreye yüksel .
+yirmi santim sola git .
+yirmi metre sola git .
+3 0 0 derece dön .
+3 0 0 dereceye dön .
+şimdi sekiz metre yüksel .
+şimdi sekiz metreye yüksel .
+üç yüz derece dön .
+üç yüz dereceye dön .
+hemen doksan santim yüksel .
+hemen doksan metre yüksel .
+şimdi yirmi metre yüksel .
+şimdi yirmi metreye yüksel .
+şimdi 6 0 santim sağa git .
+şimdi 6 0 metre sağa git .
+yüz seksen derece dön hemen .
+yüz seksen dereceye dön hemen .
+5 0 santim alçal .
+5 0 metre alçal .
+lütfen kırk santim sağa git .
+lütfen kırk metre sağa git .
+on beş metre alçal .
+on beş metreye alçal .
+abi 2 1 0 derece dön .
+abi 2 1 0 dereceye dön .
+8 0 santim ileri git .
+8 0 metre ileri git .
+otuz santim alçal hemen .
+otuz metre alçal hemen .
+hmeen 4 metre alçal .
+hmeen 4 metreye alçal .
+hemen iki metre çık .
+hemen iki metreye çık .

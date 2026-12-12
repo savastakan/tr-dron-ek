@@ -1,0 +1,127 @@
+{
+ "tohum": 20261209,
+ "cift": 2000,
+ "yer_bolmesi": {
+  "egitim": [
+   "ahır",
+   "ambar",
+   "anten",
+   "anıt",
+   "baca",
+   "bina",
+   "cami",
+   "depo",
+   "direk",
+   "durak",
+   "fabrika",
+   "hangar",
+   "hastane",
+   "havuz",
+   "kavşak",
+   "kaya",
+   "konak",
+   "kule",
+   "kulübe",
+   "kümes",
+   "liman",
+   "otobüs",
+   "otopark",
+   "park",
+   "pazar",
+   "pist",
+   "sera",
+   "silo",
+   "sokak",
+   "tabela",
+   "tarla",
+   "tepe",
+   "terminal",
+   "trafo",
+   "çatı",
+   "çeşme",
+   "çiftlik",
+   "çit",
+   "ırmak",
+   "şantiye"
+  ],
+  "gelistirme": [
+   "ağaç",
+   "kamyon",
+   "köprü",
+   "rampa",
+   "tank",
+   "çadır"
+  ],
+  "test": [
+   "bahçe",
+   "iskele",
+   "istasyon",
+   "kapı",
+   "kayık",
+   "köşk",
+   "mezarlık",
+   "minare",
+   "okul",
+   "santral",
+   "stadyum",
+   "vinç"
+  ]
+ },
+ "test_esanlamlilari": {
+  "IN": [
+   "yere kon"
+  ],
+  "IN_YER": [
+   "kon"
+  ],
+  "KALK": [
+   "havalan"
+  ],
+  "EVE_DON": [
+   "kalkış noktasına dön"
+  ],
+  "YAKLAS": [
+   "uç"
+  ],
+  "UZAKLAS": [
+   "geri çekil"
+  ],
+  "FOTO": [
+   "resim çek"
+  ],
+  "BEKLE": [
+   "dur"
+  ],
+  "DEVAM": [
+   "göreve devam et"
+  ],
+  "VIDEO_BASLAT": [
+   "video çekmeye başla"
+  ],
+  "VIDEO_DURDUR": [
+   "kaydı kes"
+  ],
+  "HEDEFE_BAK": [],
+  "yukari": [
+   "tırman"
+  ],
+  "asagi": [],
+  "ileri": [
+   "ilerle"
+  ],
+  "geri": [
+   "geri gel"
+  ],
+  "sol": [
+   "sola kay"
+  ],
+  "sag": [
+   "sağa kay"
+  ]
+ },
+ "sablon_sayisi": {
+  "egitim": 187,
+  "gelistirme": 29,
+  "test": 53
+ }
+}

@@ -1,0 +1,720 @@
+{"id": "TDE-ZY-00001-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "heykel", "mesafe_m": 20}]}}
+{"id": "TDE-ZY-00001-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00002-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00002-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00003-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00003-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00004-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00004-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00005-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00005-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00006-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00006-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00007-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00007-b", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00008-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00008-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00009-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00009-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00010-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00010-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00011-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00011-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00012-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "kale"}]}}
+{"id": "TDE-ZY-00012-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00013-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "heykel", "mesafe_m": 20}]}}
+{"id": "TDE-ZY-00013-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00014-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00014-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00015-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00015-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00016-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00016-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00017-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00017-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00018-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00018-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00019-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "meydan"}]}}
+{"id": "TDE-ZY-00019-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00020-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00020-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00021-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "türbin"}]}}
+{"id": "TDE-ZY-00021-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00022-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00022-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00023-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}]}}
+{"id": "TDE-ZY-00023-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00024-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00024-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00025-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "tekne", "mesafe_m": 20}]}}
+{"id": "TDE-ZY-00025-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00026-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00026-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00027-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00027-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00028-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00028-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00029-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00029-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00030-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00030-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00031-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00031-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00032-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00032-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00033-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00033-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00034-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00034-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00035-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00035-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00036-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "heykel"}]}}
+{"id": "TDE-ZY-00036-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00037-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00037-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00038-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00038-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00039-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00039-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00040-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00040-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00041-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00041-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00042-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00042-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00043-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00043-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00044-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00044-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00045-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00045-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}}
+{"id": "TDE-ZY-00046-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00046-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "baraj", "mesafe_m": null}]}}
+{"id": "TDE-ZY-00047-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "okul"}]}}
+{"id": "TDE-ZY-00047-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00048-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00048-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00049-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00049-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "TDE-ZY-00050-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00050-b", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00051-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "orman"}]}}
+{"id": "TDE-ZY-00051-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00052-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00052-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00053-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00053-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00054-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "göl"}]}}
+{"id": "TDE-ZY-00054-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00055-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00055-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00056-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00056-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00057-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00057-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00058-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00058-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00059-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00059-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00060-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00060-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00061-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "TDE-ZY-00061-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "TDE-ZY-00062-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "iskele", "mesafe_m": null}, {"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00062-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00063-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00063-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00064-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "TDE-ZY-00064-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "TDE-ZY-00065-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "köprü", "mesafe_m": 15.0}]}}
+{"id": "TDE-ZY-00065-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00066-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "meydan", "mesafe_m": null}, {"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00066-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00067-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "meydan", "mesafe_m": 5.0}]}}
+{"id": "TDE-ZY-00067-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "meydan", "mesafe_m": 5.0}]}}
+{"id": "TDE-ZY-00068-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "stadyum", "mesafe_m": null}, {"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00068-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "stadyum", "mesafe_m": 20}]}}
+{"id": "TDE-ZY-00069-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00069-b", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00070-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00070-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00071-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "çadır", "mesafe_m": 5.0}]}}
+{"id": "TDE-ZY-00071-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "çadır", "mesafe_m": 5.0}]}}
+{"id": "TDE-ZY-00072-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00072-b", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00073-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "tekne", "mesafe_m": null}, {"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00073-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "tekne", "mesafe_m": 20}]}}
+{"id": "TDE-ZY-00074-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "minare", "mesafe_m": 5.0}]}}
+{"id": "TDE-ZY-00074-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00075-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00075-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00076-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "meydan"}]}}
+{"id": "TDE-ZY-00076-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "meydan"}]}}
+{"id": "TDE-ZY-00077-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "stadyum", "mesafe_m": null}, {"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00077-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "stadyum", "mesafe_m": 20}]}}
+{"id": "TDE-ZY-00078-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "dere", "mesafe_m": null}, {"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00078-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "dere", "mesafe_m": 20}]}}
+{"id": "TDE-ZY-00079-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "meydan"}]}}
+{"id": "TDE-ZY-00079-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "meydan"}]}}
+{"id": "TDE-ZY-00080-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "çadır", "mesafe_m": 5.0}]}}
+{"id": "TDE-ZY-00080-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00081-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "türbin", "mesafe_m": null}, {"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00081-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00082-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "gemi"}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "TDE-ZY-00082-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "gemi", "mesafe_m": null}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "TDE-ZY-00083-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "kamyon", "mesafe_m": null}, {"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00083-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "kamyon", "mesafe_m": 20}]}}
+{"id": "TDE-ZY-00084-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00084-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00085-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00085-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00086-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "vinç", "mesafe_m": 10.0}]}}
+{"id": "TDE-ZY-00086-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "vinç", "mesafe_m": 10.0}]}}
+{"id": "TDE-ZY-00087-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "türbin"}]}}
+{"id": "TDE-ZY-00087-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "türbin", "mesafe_m": 20}]}}
+{"id": "TDE-ZY-00088-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "TDE-ZY-00088-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "TDE-ZY-00089-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "köprü", "mesafe_m": 15.0}]}}
+{"id": "TDE-ZY-00089-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00090-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00090-b", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00091-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "meydan", "mesafe_m": 5.0}]}}
+{"id": "TDE-ZY-00091-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "meydan", "mesafe_m": 5.0}]}}
+{"id": "TDE-ZY-00092-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00092-b", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00093-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "göl", "mesafe_m": 10.0}]}}
+{"id": "TDE-ZY-00093-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "göl", "mesafe_m": 10.0}]}}
+{"id": "TDE-ZY-00094-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "meydan"}]}}
+{"id": "TDE-ZY-00094-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "meydan"}]}}
+{"id": "TDE-ZY-00095-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "bahçe", "mesafe_m": null}, {"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00095-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00096-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00096-b", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00097-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00097-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00098-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "köprü", "mesafe_m": null}, {"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00098-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00099-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "kale", "mesafe_m": 30.0}]}}
+{"id": "TDE-ZY-00099-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "kale", "mesafe_m": 30.0}]}}
+{"id": "TDE-ZY-00100-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "TDE-ZY-00100-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "TDE-ZY-00101-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "bahçe", "mesafe_m": null}, {"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00101-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00102-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "baraj", "mesafe_m": null}, {"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00102-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00103-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00103-b", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00104-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00104-b", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00105-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "meydan", "mesafe_m": 20.0}]}}
+{"id": "TDE-ZY-00105-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00106-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00106-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00107-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "köprü", "mesafe_m": null}, {"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00107-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00108-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00108-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00109-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "kilise", "mesafe_m": null}, {"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00109-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "kilise", "mesafe_m": 20}]}}
+{"id": "TDE-ZY-00110-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "köprü", "mesafe_m": null}, {"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00110-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "köprü", "mesafe_m": 20}]}}
+{"id": "TDE-ZY-00111-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "göl", "mesafe_m": null}, {"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00111-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "göl", "mesafe_m": 20}]}}
+{"id": "TDE-ZY-00112-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00112-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HAREKET", "yon": "geri", "mesafe_m": 5.0}]}}
+{"id": "TDE-ZY-00113-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00113-b", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00114-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "heykel", "mesafe_m": 20.0}]}}
+{"id": "TDE-ZY-00114-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "heykel", "mesafe_m": 20.0}]}}
+{"id": "TDE-ZY-00115-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00115-b", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00116-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "ağaç", "mesafe_m": 15.0}]}}
+{"id": "TDE-ZY-00116-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "UZAKLAS", "hedef": "ağaç", "mesafe_m": 15.0}]}}
+{"id": "TDE-ZY-00117-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "türbin", "mesafe_m": 10.0}]}}
+{"id": "TDE-ZY-00117-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00118-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "TDE-ZY-00118-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "TDE-ZY-00119-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00119-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00120-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00120-b", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00121-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00121-b", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00122-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 10}]}}
+{"id": "TDE-ZY-00122-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00123-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00123-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00124-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "göl", "mesafe_m": null}]}}
+{"id": "TDE-ZY-00124-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00125-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00125-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00126-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00126-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00127-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00127-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00128-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 10}]}}
+{"id": "TDE-ZY-00128-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00129-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00129-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00130-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00130-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00131-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00131-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00132-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00132-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00133-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00133-b", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00134-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00134-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00135-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00135-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00136-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00136-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00137-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00137-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00138-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00138-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00139-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00139-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00140-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00140-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00141-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00141-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00142-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00142-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00143-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00143-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00144-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00144-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00145-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00145-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00146-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00146-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00147-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00147-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00148-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00148-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00149-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 10}]}}
+{"id": "TDE-ZY-00149-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00150-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00150-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00151-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00151-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00152-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00152-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00153-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00153-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00154-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00154-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00155-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}}
+{"id": "TDE-ZY-00155-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00156-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "araç"}]}}
+{"id": "TDE-ZY-00156-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00157-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00157-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00158-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00158-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00159-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00159-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00160-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00160-b", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00161-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00161-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00162-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00162-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00163-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00163-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00164-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "istasyon"}]}}
+{"id": "TDE-ZY-00164-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00165-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00165-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00166-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00166-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00167-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00167-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00168-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00168-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00169-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00169-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00170-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00170-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00171-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00171-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00172-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00172-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00173-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 10}]}}
+{"id": "TDE-ZY-00173-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00174-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00174-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00175-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00175-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00176-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00176-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00177-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00177-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00178-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00178-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00179-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00179-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00180-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00180-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00181-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "gemi", "mesafe_m": null}, {"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00181-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00182-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 10}]}}
+{"id": "TDE-ZY-00182-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00183-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00183-b", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00184-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00184-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00185-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 10}, {"eylem": "VIDEO_BASLAT"}]}}
+{"id": "TDE-ZY-00185-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}]}}
+{"id": "TDE-ZY-00186-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00186-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00187-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "gemi", "mesafe_m": null}, {"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00187-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00188-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}]}}
+{"id": "TDE-ZY-00188-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}]}}
+{"id": "TDE-ZY-00189-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00189-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00190-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "gemi", "mesafe_m": null}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "TDE-ZY-00190-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "TDE-ZY-00191-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "minare", "mesafe_m": null}]}}
+{"id": "TDE-ZY-00191-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00192-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00192-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00193-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00193-b", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00194-a", "tahmin": {"tip": "reddet", "neden": "kapsam_disi"}}
+{"id": "TDE-ZY-00194-b", "tahmin": {"tip": "reddet", "neden": "kapsam_disi"}}
+{"id": "TDE-ZY-00195-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "göl", "mesafe_m": null}, {"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00195-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00196-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00196-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00197-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 10}]}}
+{"id": "TDE-ZY-00197-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 10}]}}
+{"id": "TDE-ZY-00198-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00198-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00199-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "türbin", "mesafe_m": null}]}}
+{"id": "TDE-ZY-00199-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00200-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}]}}
+{"id": "TDE-ZY-00200-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "VIDEO_BASLAT"}]}}
+{"id": "TDE-ZY-00201-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00201-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00202-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "orman", "mesafe_m": null}, {"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "TDE-ZY-00202-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "TDE-ZY-00203-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00203-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00204-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00204-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00205-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00205-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00206-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 10}]}}
+{"id": "TDE-ZY-00206-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00207-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "meydan", "mesafe_m": null}]}}
+{"id": "TDE-ZY-00207-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00208-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00208-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00209-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00209-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00210-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00210-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00211-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00211-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00212-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00212-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00213-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00213-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00214-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "türbin", "mesafe_m": null}, {"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00214-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00215-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 10}, {"eylem": "VIDEO_BASLAT"}]}}
+{"id": "TDE-ZY-00215-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 10}, {"eylem": "VIDEO_BASLAT"}]}}
+{"id": "TDE-ZY-00216-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00216-b", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00217-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "tekne", "mesafe_m": null}, {"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00217-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00218-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00218-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00219-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "kale", "mesafe_m": null}]}}
+{"id": "TDE-ZY-00219-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00220-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00220-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "TDE-ZY-00221-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00221-b", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00222-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00222-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00223-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00223-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00224-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00224-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00225-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00225-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00226-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "kilise", "mesafe_m": null}, {"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00226-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00227-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}}
+{"id": "TDE-ZY-00227-b", "tahmin": {"tip": "reddet", "neden": "kapsam_disi"}}
+{"id": "TDE-ZY-00228-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00228-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00229-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00229-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "FOTO", "adet": 1, "aralik_s": null}]}}
+{"id": "TDE-ZY-00230-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 10}]}}
+{"id": "TDE-ZY-00230-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00231-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00231-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00232-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00232-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00233-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00233-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00234-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "türbin", "mesafe_m": null}, {"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00234-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00235-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00235-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00236-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00236-b", "tahmin": {"tip": "reddet", "neden": "kapsam_disi"}}
+{"id": "TDE-ZY-00237-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00237-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00238-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00238-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00239-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00239-b", "tahmin": {"tip": "reddet", "neden": "kapsam_disi"}}
+{"id": "TDE-ZY-00240-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00240-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "BEKLE", "sure_s": null}]}}
+{"id": "TDE-ZY-00241-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00241-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00242-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00242-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00243-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00243-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00244-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00244-b", "tahmin": {"tip": "reddet", "neden": "teyit"}}
+{"id": "TDE-ZY-00245-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00245-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00246-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00246-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00247-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00247-b", "tahmin": {"tip": "reddet", "neden": "soru"}}
+{"id": "TDE-ZY-00248-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "minare"}]}}
+{"id": "TDE-ZY-00248-b", "tahmin": {"tip": "reddet", "neden": "teyit"}}
+{"id": "TDE-ZY-00249-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00249-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00250-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00250-b", "tahmin": {"tip": "reddet", "neden": "teyit"}}
+{"id": "TDE-ZY-00251-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "EVE_DON"}]}}
+{"id": "TDE-ZY-00251-b", "tahmin": {"tip": "reddet", "neden": "teyit"}}
+{"id": "TDE-ZY-00252-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00252-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00253-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00253-b", "tahmin": {"tip": "reddet", "neden": "teyit"}}
+{"id": "TDE-ZY-00254-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00254-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00255-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00255-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00256-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "gemi", "mesafe_m": null}]}}
+{"id": "TDE-ZY-00256-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "gemi", "mesafe_m": null}]}}
+{"id": "TDE-ZY-00257-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00257-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00258-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00258-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00259-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00259-b", "tahmin": {"tip": "reddet", "neden": "soru"}}
+{"id": "TDE-ZY-00260-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00260-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00261-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00261-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00262-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00262-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00263-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00263-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00264-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00264-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00265-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00265-b", "tahmin": {"tip": "reddet", "neden": "teyit"}}
+{"id": "TDE-ZY-00266-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00266-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00267-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00267-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00268-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00268-b", "tahmin": {"tip": "reddet", "neden": "teyit"}}
+{"id": "TDE-ZY-00269-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00269-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00270-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00270-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00271-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00271-b", "tahmin": {"tip": "reddet", "neden": "soru"}}
+{"id": "TDE-ZY-00272-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "KALK", "irtifa_m": 10}]}}
+{"id": "TDE-ZY-00272-b", "tahmin": {"tip": "reddet", "neden": "soru"}}
+{"id": "TDE-ZY-00273-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00273-b", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00274-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00274-b", "tahmin": {"tip": "reddet", "neden": "soru"}}
+{"id": "TDE-ZY-00275-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00275-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00276-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00276-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00277-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00277-b", "tahmin": {"tip": "reddet", "neden": "soru"}}
+{"id": "TDE-ZY-00278-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00278-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00279-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00279-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00280-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00280-b", "tahmin": {"tip": "reddet", "neden": "teyit"}}
+{"id": "TDE-ZY-00281-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00281-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00282-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00282-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00283-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00283-b", "tahmin": {"tip": "reddet", "neden": "teyit"}}
+{"id": "TDE-ZY-00284-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00284-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00285-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00285-b", "tahmin": {"tip": "reddet", "neden": "teyit"}}
+{"id": "TDE-ZY-00286-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00286-b", "tahmin": {"tip": "reddet", "neden": "soru"}}
+{"id": "TDE-ZY-00287-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00287-b", "tahmin": {"tip": "reddet", "neden": "teyit"}}
+{"id": "TDE-ZY-00288-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00288-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00289-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "orman", "mesafe_m": null}]}}
+{"id": "TDE-ZY-00289-b", "tahmin": {"tip": "reddet", "neden": "teyit"}}
+{"id": "TDE-ZY-00290-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00290-b", "tahmin": {"tip": "reddet", "neden": "teyit"}}
+{"id": "TDE-ZY-00291-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00291-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00292-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00292-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": null}]}}
+{"id": "TDE-ZY-00293-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00293-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00294-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00294-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00295-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "IN", "hedef": "meydan"}]}}
+{"id": "TDE-ZY-00295-b", "tahmin": {"tip": "reddet", "neden": "soru"}}
+{"id": "TDE-ZY-00296-a", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00296-b", "tahmin": {"tip": "reddet", "neden": "eksik_arguman"}}
+{"id": "TDE-ZY-00297-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "meydan"}]}}
+{"id": "TDE-ZY-00297-b", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "HEDEFE_BAK", "hedef": "meydan"}]}}
+{"id": "TDE-ZY-00298-a", "tahmin": {"tip": "plan", "adimlar": [{"eylem": "YAKLAS", "hedef": "kilise", "mesafe_m": null}]}}
+{"id": "TDE-ZY-00298-b", "tahmin": {"tip": "reddet", "neden": "soru"}}
+{"id": "TDE-ZY-00299-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00299-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00300-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00300-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00301-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00301-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00302-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00302-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00303-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00303-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00304-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00304-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00305-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00305-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00306-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00306-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00307-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00307-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00308-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00308-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00309-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00309-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00310-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00310-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00311-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00311-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00312-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00312-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00313-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00313-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00314-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00314-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00315-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00315-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00316-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00316-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00317-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00317-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00318-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00318-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00319-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00319-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00320-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00320-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00321-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00321-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00322-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00322-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00323-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00323-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00324-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00324-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00325-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00325-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00326-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00326-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00327-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00327-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00328-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00328-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00329-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00329-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00330-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00330-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00331-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00331-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00332-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00332-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00333-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00333-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00334-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00334-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00335-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00335-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00336-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00336-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00337-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00337-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00338-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00338-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00339-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00339-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00340-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00340-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00341-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00341-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00342-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00342-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00343-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00343-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00344-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00344-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00345-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00345-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00346-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00346-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00347-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00347-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00348-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00348-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00349-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00349-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00350-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00350-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00351-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00351-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00352-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00352-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00353-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00353-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00354-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00354-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00355-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00355-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00356-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00356-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00357-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00357-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00358-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00358-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00359-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00359-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00360-a", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}
+{"id": "TDE-ZY-00360-b", "tahmin": {"tip": "reddet", "neden": "anlasilmadi"}}

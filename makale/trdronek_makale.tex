@@ -1,0 +1,293 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage{fontspec}
+\setsansfont{DejaVu Sans}
+\setmonofont[Scale=0.86]{Source Code Pro}
+\renewcommand{\abstractname}{Özet}
+\renewcommand{\figurename}{Şekil}
+\renewcommand{\tablename}{Tablo}
+\renewcommand{\refname}{Kaynakça}
+\emergencystretch=1.8em
+
+\usepackage[margin=2.1cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{array}
+\usepackage{caption}
+\usepackage[hidelinks]{hyperref}
+
+\captionsetup{font=small,labelfont=bf}
+\setlength{\parskip}{3pt}
+\setlength{\parindent}{12pt}
+
+\title{\textbf{TR-Dron-Ek: Tek Bir Ekin Anlamı Çevirdiği Türkçe İHA Komutları İçin\\1\,MiB Altı Gerçek \texttt{int8} Sinir Ağı, Güvenlik Kilitli Melez Çözücü ve ArduCopter SITL Doğrulaması}}
+
+\author{TR-Dron-Ek Araştırma Projesi\\
+\small Çalışma Dizini: \texttt{trdronek} (Tur~2--Tur~4 Dondurulmuş Tekrarlanabilir Deney Paketi)}
+
+\date{12 Aralık 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Türkçe gibi sondan eklemeli dillerde tek bir yapım veya çekim eki bir insansız hava aracının (İHA) fiziksel eylemini kökten tersine çevirebilir (\textit{``in''} ve \textit{``inme''}, \textit{``kaleye yaklaş''} ve \textit{``kaleden uzaklaş''}, \textit{``iskeleye inince fotoğraf çek''} ve \textit{``iskeleye inmeden fotoğraf çek''}). Bu çalışmada, bulut bağlantısı olmadan doğrudan 1\,MiB Flash bellekli bir mikrodenetleyici (MCU) üzerinde çalışabilen, güvenlik-kritik Türkçe İHA komut çözümleyicisi \textbf{TR-Dron-Ek} sunulmaktadır. Sistem iki tamamlayıcı kulvarda geliştirilmiştir: (i)~sıkıştırılmış gömmeli, 6 katmanlı, döner konum kodlamalı (RoPE), 9,2\,KB karakter son-ek modüllü, bileşimsel 2--3 adımlı veri ve 110M parametreli \texttt{BERTurk} öğretmen damıtmasıyla eğitilmiş \textbf{1\,MiB altı gerçek \texttt{int8} sinir ağı (\texttt{Model-v4})}; ve (ii)~fiziksel çelişki ile bilinmeyen-yer kilitlerine sahip \textbf{\texttt{Kural-v3}} tabanını kalibre eşikle 1\,MiB sinir ağına bağlayan \textbf{güvenlik kilitli \texttt{Melez-v3}}. Tüm sistemler SHA-256 ile dondurulduktan sonra yalıtılmış ve \%100 kör çift-etiket uzlaşılı 500 öğelik (200 minimal çift, 100 tekil ret) yeni \texttt{onay3} doğrulama kümesinde tek seferde ölçülmüştür. Gerçek \texttt{int8} \texttt{Model-v4 BPE} (1007,9\,KB) ve \texttt{Model-v4 Ek2} (993,9\,KB) sırasıyla \textbf{\%91,0} ve \textbf{\%90,8} çift doğruluğuna (sıfır-örtüşmede \%90,1 ve \%89,9) ulaşarak Tur~3 modellerini \textbf{+8,3 / +7,1 puan}, \texttt{zaman\_kosul} kategorisini \textbf{+36,4 / +30,3 puan} geliştirmiş ve 110M parametreli \texttt{BERTurk-v4} öğretmenini (\%90,5) hem doğrulukta hem güvenlikte geride bırakmıştır; \texttt{Ek2} tüm tohumlarda \textbf{\%0,0} olumsuzluk tersleme sağlamıştır. Kulvar~B'de \texttt{Kural-v3} \textbf{\%99,0} çift doğruluğu, \textbf{\%1,4} yanlış yürütme ve \textbf{\%3,6} ret yürütme oranına ulaşırken; güvenlik kilitli \texttt{Melez-v3 Ek2 int8} \textbf{\%99,5} (199/200 çift, 5 kategoride \%100,0, \%0,0 olumsuzluk tersleme) başarım elde etmiştir. Sıfır dinamik bellekli saf C99 MCU çalışma zamanı (6,16\,KB makine kodu dahil toplam 1000,2--1014,1\,KB Flash, 183,3\,KB statik SRAM) PyTorch \texttt{int8} ile 500/500 birebir plan eşleşmesi ($\le 1{,}81\times 10^{-5}$ logit farkı) ve 4,3--4,8\,ms skaler gecikme vermiş; ArduCopter SITL'de yürütülen 173 gerçek fiziksel uçuşta \texttt{Model-v4 Ek2} \%97,2 (35/36 çift), \texttt{Kural-v3} ve \texttt{Melez-v3} ise \%100,0 (36/36 çift) fiziksel uçuş başarımını doğrulamıştır.
+
+\medskip
+\noindent\textbf{Abstract (English).}
+In agglutinative languages such as Turkish, a single suffix flips the physical semantics of an unmanned aerial vehicle (UAV) command (e.g., \textit{``in''} [land] vs.\ \textit{``inme''} [do not land]). We present \textbf{TR-Dron-Ek}, an offline Turkish UAV command parser targeting 1\,MiB microcontrollers across two tracks: (i)~a strictly sub-1\,MiB true-\texttt{int8} neural encoder (\texttt{Model-v4}) combining factorized embeddings, 6 RoPE Transformer layers, an ultra-compact 9.2\,KB character-suffix module, compositional 2--3 step training data, and distillation from a 110M \texttt{BERTurk} teacher; and (ii)~a safety-gated rule-based and hybrid parser (\texttt{Kural-v3}, \texttt{Melez-v3}). Evaluated once after SHA-256 freezing on a blind, 100\% double-annotated 500-item benchmark (\texttt{onay3}), true-\texttt{int8} \texttt{Model-v4 BPE} (1007.9\,KB) and \texttt{Ek2} (993.9\,KB) achieve \textbf{91.0\%} and \textbf{90.8\%} pair accuracy, outperforming their 110M teacher (90.5\%) in both accuracy and safety while achieving \textbf{0.0\%} negation flips with \texttt{Ek2}. \texttt{Kural-v3} reaches \textbf{99.0\%} pair accuracy with \textbf{1.4\%} wrong execution and \textbf{3.6\%} reject execution; safety-gated \texttt{Melez-v3 Ek2} reaches \textbf{99.5\%} (199/200 pairs). A zero-\texttt{malloc} C99 MCU runtime (1000.2--1014.1\,KB total Flash including 6.16\,KB code; 183.3\,KB static SRAM) matches PyTorch \texttt{int8} on 500/500 plans (max logit diff $\le 1.81\times 10^{-5}$), and 173 real ArduCopter SITL flights confirm 94.4--97.2\% physical pair accuracy for 1\,MiB neural models and 100.0\% (36/36) for \texttt{Kural-v3} and \texttt{Melez-v3}.
+\end{abstract}
+
+% =========================================================================
+\section{Giriş}
+\label{sec:giris}
+
+Doğal dille insansız hava aracı (İHA) kontrolü üzerine güncel araştırmalar çoğunlukla bulut tabanlı büyük dil modellerine (LLM) ve İngilizce komutlara odaklanmaktadır~\cite{yuan2025uav,lim2025dialogue}. Oysa saha operasyonlarında düşük gecikme, çevrimdışı çalışabilirlik ve donanım kısıtı belirleyicidir; gömülü mikrodenetleyiciler (ör.\ ESP32-S3, STM32H7) tipik olarak yalnızca $\le 1$\,MiB model Flash bütçesi ve birkaç yüz kilobayt dahili SRAM sunar~\cite{lin2020mcunet}. Dahası, Türkçe gibi zengin eklemeli bir dilde eylem kutupluluğu, hedef yönelimi, kip ve çok adımlı zaman sırası sözcük sonundaki tek bir ekle değişir~\cite{oflazer1994turkish,altinok2026turkish}. Örneğin \textit{``Direğe in''} ve \textit{``Direğe inme''} yalnızca iki harf (\texttt{-me}) ile ayrılırken, ilki inişi, ikincisi havada beklemeyi (\texttt{BEKLE}) gerektirir; \textit{``İskeleye inince fotoğraf çek''} ile \textit{``İskeleye inmeden fotoğraf çek''} ise adım sırasını ve yürütülecek eylem kümesini tamamen değiştirir.
+
+Standart doğruluk ölçütleri bu yerel karar sınırlarını gizleyebilir; çünkü yüzeysel sözcük örtüşmesi yüksek test kümelerinde sistemler ekleri yoksayarak yüksek puan alabilir~\cite{gardner2020contrast}. Bu nedenle \textbf{TR-Dron-Ek} tasarımında temel ölçüt, iki üyesinin de eksiksiz doğru yapısal plana çözüldüğü \textbf{minimal çift doğruluğu (ÇD)} ile güvenlik metrikleridir: \textbf{yanlış yürütme (YY)}, \textbf{olumsuzluğu ters anlama (OÇ)} ve \textbf{altını ret olan komutu yanlışlıkla yürütme (RetY)}.
+
+Bu çalışmanın başlıca katkıları şunlardır:
+\begin{enumerate}
+  \item \textbf{Bileşimsel veri + karakter son-ekli $\le 1$\,MiB gerçek \texttt{int8} sinir ağı (\texttt{Model-v4}):} Sıkıştırılmış gömme~\cite{lan2019albert}, 6 katmanlı RoPE kodlayıcı~\cite{su2021roformer}, 9,2\,KB karakter son-ek modülü, 76.200 örneklik bileşimsel 2--3 adımlı veri (\texttt{Veri-v4}) ve 110M \texttt{BERTurk-v4}~\cite{schweter2020berturk} logit damıtması~\cite{hinton2015distilling} ile 1\,MiB altı gerçek \texttt{int8} modeller kör \texttt{onay3} kümesinde \%91,0 / \%90,8 ÇD'ye ulaşarak kendi 110M öğretmenini (\%90,5) geçmiştir.
+  \item \textbf{Güvenlik kilitli kural ve melez mimari (\texttt{Kural-v3}, \texttt{Melez-v3}):} Fiziksel çelişki ve bilinmeyen-yer/deiktik kilitleriyle \texttt{Kural-v3} kör \texttt{onay3}'te \%99,0 ÇD, \%1,4 YY ve \%3,6 RetY sağlarken; güvenlik kilitli \texttt{Melez-v3 Ek2 int8} \%99,5 (199/200 çift) başarım ile kilitsiz ablasyona göre ret yürütmeyi \%58 azaltmıştır.
+  \item \textbf{Sıfır-\texttt{malloc} C99 MCU motoru ve saf-C tokenizer analizi:} Derlenmiş makine kodu (6,16\,KB) dâhil 1000,2--1014,1\,KB Flash ve 183,3\,KB statik SRAM içinde PyTorch \texttt{int8} ile 500/500 birebir eşdeğerlik doğrulanmış; çevrimdışı Zemberek önbelleği olmadan MCU üzerinde \texttt{BPE}'nin \%100 kayıpsız (500/500), önbelleksiz açgözlü \texttt{Ek2}'nin ise $-3{,}0$ puan kayıplı olduğu ampirik olarak gösterilmiştir.
+  \item \textbf{ArduCopter SITL fiziksel uçuş doğrulaması:} Kör \texttt{onay3}'ten katmanlı seçilen 100 öğe üzerinde yürütülen 173 gerçek ArduPilot uçuşuyla dilsel plan doğruluğunun fiziksel uçuş durumlarına yansıması doğrulanmıştır.
+\end{enumerate}
+
+% =========================================================================
+\section{İlgili Çalışmalar}
+\label{sec:ilgili}
+
+\paragraph{Türkçe biçimbilim ve alt-sözcük temsili.}
+Türkçenin iki düzeyli biçimbilimsel yapısı Oflazer~\cite{oflazer1994turkish} ile biçimlendirilmiş, açık kaynaklı çözümleyiciler Zemberek~\cite{akin2007zemberek} üzerinden yaygınlaşmıştır. Önceden eğitilmiş dönüştürücü modellerinde \texttt{BERTurk}~\cite{schweter2020berturk} güçlü bir başvuru tavanı sunarken, alt-sözcük bölütleme seçimlerinin (BPE~\cite{sennrich2015bpe} ve biçimbilim duyarlı sözlükler) Türkçe temsili üzerindeki etkisi yakın tarihli ölçekli çalışmalarla sistematik biçimde incelenmiştir~\cite{altinok2026turkish}. Çalışmamız bu tartışmayı $<1$\,MiB gömülü MCU rejimine taşıyarak çevrimdışı biçimbilim önbelleğinin donanım maliyetini ölçmektedir.
+
+\paragraph{Sıkıştırılmış dönüştürücüler, damıtma ve MCU çıkarımı.}
+Parametre bütçesini daraltmak için \texttt{BERT}~\cite{devlin2018bert} üzerine çarpanlara ayrılmış gömme (\texttt{ALBERT}~\cite{lan2019albert}), döner konum kodlaması (\texttt{RoFormer}~\cite{su2021roformer}), bilgi damıtma~\cite{hinton2015distilling,jiao2019tinybert}, stokastik ağırlık ortalaması (SWA~\cite{izmailov2018swa}) ve sıcaklık kalibrasyonu~\cite{guo2017calibration} öne çıkmıştır. Gömülü uç cihazlarda \texttt{MCUNet}~\cite{lin2020mcunet} bellek-duyarlı mimari ve çalışma zamanı ortak tasarımının önemini göstermiştir; ancak bu çizgi çoğunlukla görüntü sınıflandırma üzerinedir. Biz bu ilkeleri çok başlıklı yapısal Türkçe komut ayrıştırmasına ve sıfır-\texttt{malloc} C99 XIP Flash çıkarımına uyarlıyoruz.
+
+\paragraph{Doğal dille İHA kontrolü ve karşıt-küme ölçümü.}
+Yakın dönem çalışmalar doğal dilden PX4 veya otonom İHA uçuş planı üretmek için büyük dil modellerini kullanmaktadır~\cite{yuan2025uav,lim2025dialogue}. Öte yandan Gardner ve ark.~\cite{gardner2020contrast} standart test kümelerinin yerel karar sınırlarını ölçmekte yetersiz kaldığını ve minimal değişikliklere dayalı karşıt kümelerin gerekliliğini göstermiştir. \textbf{TR-Dron-Ek}, bu iki hattı birleştirerek minimal ek çiftlerini hem dilsel hem de ArduCopter SITL fiziksel telemetri düzeyinde değerlendirir.
+
+% =========================================================================
+\section{Görev Tanımı, Veri Tasarımı ve Kör Ölçüm Protokolü}
+\label{sec:gorev}
+
+\paragraph{Kapalı plan şeması ve güvenlik metrikleri.}
+Her Türkçe operatör komutu, \texttt{sema.py} ile doğrulanan iki çıktıdan birine eşlenir: (i)~en fazla 3 adımlı bir \texttt{plan} (15 kapalı eylem: \texttt{KALK}, \texttt{IN}, \texttt{EVE\_DON}, \texttt{BEKLE}, \texttt{DEVAM}, \texttt{HAREKET}, \texttt{IRTIFA}, \texttt{YAKLAS}, \texttt{UZAKLAS}, \texttt{DON}, \texttt{HEDEFE\_BAK}, \texttt{FOTO}, \texttt{VIDEO\_BASLAT}, \texttt{VIDEO\_DURDUR}, \texttt{HIZ}; tüm hedef yer adları saha-özel kapalı yer sözlüğünden alınır), ya da (ii)~6 nedenden biriyle güvenli \texttt{reddet} (\texttt{anlasilmadi}, \texttt{eksik\_arguman}, \texttt{kapsam\_disi}, \texttt{soru}, \texttt{teyit}, \texttt{celiski}). Sistemler altı minimal çift kategorisinde (\textit{olumsuzluk}, \textit{hâl}, \textit{kip}, \textit{zaman-koşul}, \textit{soru}, \textit{sayı-ölçü}) ve beş tekil ret türünde (\textit{bozuk ek}, \textit{bozuk kök}, \textit{bilinmeyen/bozuk yer}, \textit{çelişki/kapsam dışı}, \textit{soru/teyit}) değerlendirilir. Ana metrikler: çift doğruluğu (ÇD), tam yapı eşleşmesi (TYE), yanlış yürütme (YY), olumsuzluğu ters anlama (OÇ) ve altını ret olan öğede plan yürütme (RetY).
+
+\paragraph{Tur~2 $\to$ Tur~3 $\to$ Tur~4 bileşimsel veri evrimi.}
+Tur~3 kör doğrulaması (\texttt{onay2}), hem 110M \texttt{BERTurk-v3}'ün (\%57,6) hem 1\,MiB \texttt{Model-v3}'ün (\%50,5--52,5) neredeyse tüm kaybını çok adımlı \texttt{zaman\_kosul} planlarından aldığını ortaya koymuştur; çünkü \texttt{Veri-v3}'te 2.\ adım neredeyse yalnızca \texttt{FOTO} ve \texttt{VIDEO\_BASLAT} ile sınırlıydı. Tur~4'te geliştirilen \texttt{Veri-v4} (\texttt{uret4.py}) \textbf{76.200 eğitim} ve \textbf{2.515 geliştirme} öğesi üretmekte ve tamamı \%100 gidiş-dönüş şema doğrulamasından geçmektedir. \texttt{Veri-v4}, 14 bileşimsel 2--3 adımlı şablonla \textbf{14.901 iki adımlı planda 15/15 eylemin tamamını} ve \textbf{1.452 üç adımlı planı} (ters sıralı \textit{``V1-mAdAn önce V2 $\to$ [A2, A1]''} dâhil) kapsar; ayrıca 16.626 ret öğesi (2.400 bozuk ek, 1.600 bozuk kök, 1.600 sözlük dışı, 1.500 bozuk yer, 1.100 fiziksel çelişki) içerir.
+
+\paragraph{Ön kayıt, SHA-256 dondurma ve \%100 kör uzlaşılı \texttt{onay3}.}
+Tur~4 ölçümleri başlamadan önce değerlendirme soruları (S1--S4) \texttt{docs/onay3/on-kayit.md} dosyasına kaydedilmiştir. Tüm Tur~4 kural ve model ağırlıkları 31 dosyalık \texttt{dondurma\_tur4.sha256} özetiyle mühürlenmiştir. Bağımsız \texttt{onay3} kümesi (500 elle yazılmış öğe: 200 minimal çift + 100 tekil ret, 60 yeni yer adı) yalnızca görev şemasını okuyan yalıtılmış bir yazar tarafından üretilmiş; ardından altın etiketleri görmeyen ikinci bir yalıtılmış işaretçi tarafından bağımsız etiketlenerek \textbf{500/500 (\%100,0)} plan ve ret-nedeni uzlaşması sağlanmıştır. Sızıntı şeffaflığı için \texttt{Veri-v4} eğitim kümesiyle birebir normalize metin örtüşmesi olan 18 kısa çift çıkarılarak \textbf{461 öğelik (182 çift) sıfır-örtüşme alt kümesi} ayrıca raporlanmıştır.
+
+% =========================================================================
+\section{Yöntem: İki Kulvarlı Mimari ve Gömülü C99 Çalışma Zamanı}
+\label{sec:yontem}
+
+\subsection{Kulvar A: Karakter Son-Ekli \texorpdfstring{1\,MiB}{1 MiB} Gerçek \texttt{int8} Sinir Ağı (\texttt{GorevV4})}
+\label{sec:kulvar_a}
+
+\paragraph{Mimari bütçe.}
+Tur~2'de ($d=112$, $L=4$, tam gömme) bütçenin yarısına yakını gömme matrisine harcanıyordu. Tur~3 (\texttt{GorevV3}) ile başlayan çarpanlara ayrılmış gömme ($V=4096$, $e=40 \to d=120$)~\cite{lan2019albert} sayesinde aynı 1\,MiB sınırında 6 katmanlı ($L=6$, $h=4$ başlık, $h_d=30$, FFN $f=288$, RoPE~\cite{su2021roformer}, GELU) bir kodlayıcı kurulmuştur. Kodlayıcı çıktısı, 3 öğrenilen adım sorgusuyla dikkat havuzlaması (\texttt{CLS} artığıyla) üzerinden 3 adım başlığına (\texttt{adim1}: 21, \texttt{adim2/3}: 16, \texttt{yon}: 7, \texttt{goreli}: 3, \texttt{donus}: 3) ve sözcük ortalaması üzerinden 46 etiketli sözcük argüman başlığına bağlanır. Hiçbir fiil sözlüğü kullanmayan 8 hafif yüzey ipucu (kapalı yer biti, sayı, birim, soru, olumsuzluk yüzeyi, yön, yönelme/ayrılma eki) girişte eklenir.
+
+\paragraph{9,2\,KB karakter son-ek modülü.}
+BPE veya ek tabanlı alt-sözcük bölmeleri, tek harflik bozuk ekleri (\textit{``inm''}, \textit{``metree''}, \textit{``iskeled''}) maskeleyebilir. \texttt{GorevV4}, her sözcüğün noktalamadan arındırılmış son 6 karakterini 48'lik Türkçe alfabede kodlar, $48\times 12$ karakter gömmesi ve sıfır-başlatmalı $72\times 120$ doğrusal izdüşümle kodlayıcı girişine ekler. Bu modül yalnızca \textbf{+9.216 parametre} ($\approx 9{,}3$\,KB \texttt{int8}) ekler; toplam parametre sayısı \textbf{961.616}'dır.
+
+\paragraph{Eğitim, çok-adımlı kayıp ve gerçek \texttt{int8} paketleme.}
+Kodlayıcı, Tur~3'te sözcük-içi ek belirteçlerini $2{,}8\times$ daha sık maskeleyen ek-odaklı MLM ön eğitiminden sıcak başlatılır. İnce ayarda (14 dönem, 3 tohum, SWA~\cite{izmailov2018swa}) toplam kayıp üç bileşenden oluşur:
+\begin{equation}
+  \mathcal{L} = \mathcal{L}_{\text{sert}}^{(w_1, w_{23}, w_{\text{soz}})} + \lambda_{\text{çift}}\,\mathcal{L}_{\text{çift}}^{(1,2)} + \lambda_{\text{KD}}\,\mathcal{L}_{\text{KL}}\!\left(z_s / T_{\text{KD}} \,\|\, z_t / T_{\text{KD}}\right).
+\end{equation}
+Burada $\mathcal{L}_{\text{sert}}$ içinde \texttt{BEKLE} ve \texttt{REDDET} sınıfları $w_1=2{,}0$, \texttt{YOK}-dışı 2.\ ve 3.\ adım eylemleri $w_{23}=1{,}5$ ve \texttt{2:/3:} sözcük etiketleri $w_{\text{soz}}=1{,}5$ ağırlık alır; $\mathcal{L}_{\text{çift}}^{(1,2)}$ minimal çiftlerin Adım~1 ve Adım~2 olasılık dağılımlarını ayırır ($\lambda_{\text{çift}}=0{,}5$); $\mathcal{L}_{\text{KL}}$ ise 110M \texttt{BERTurk-v4} öğretmeninden tüm 7 başlığa sıcaklık $T_{\text{KD}}=2{,}0$ ile damıtma yapar ($\lambda_{\text{KD}}=0{,}5$). Sonrasında geliştirme kümesinde sıcaklık kalibrasyonu $T$~\cite{guo2017calibration} ve güvenlik eşiği seçilir; tüm 2B matrisler ($\ge 512$ eleman) satır-başı simetrik \texttt{int8} + \texttt{fp16} ölçek, 1B/küçük parametreler \texttt{fp16} olarak nicemlenir.
+
+\subsection{Kulvar B: Güvenlik Kilitli \texttt{Kural-v3} ve \texttt{Melez-v3}}
+\label{sec:kulvar_b}
+
+\texttt{Kural-v3}, Tur~3'teki \texttt{Kural-v2} üzerine yalnızca önceki doğrulamalarda teşhis edilen genel dil ve güvenlik açıklarını kapatır: (i)~fiziksel ve eylem-ailesi çelişki kilidi (\textit{in+kalk}, çift farklı irtifa, \textit{başlat+durdur}); (ii)~genişletilmiş bilinmeyen-yer ve deiktik (\textit{buraya/oraya/şuraya}) güvenlik kilidi; (iii)~olumsuz \texttt{-mAsAnA} kipi; (iv)~\textit{``çıkar mısın''} gövde önceliği; (v)~\texttt{cm/s} hız dönüşümü ve ASCII \textit{``uc''} sayı ayrımı. \texttt{Melez-v3} ise sert güvenlik kilidini korur: \texttt{Kural-v3} bir komutu \texttt{guvenlik\_kilidi=True} ile reddederse (bozuk ek, bozuk kök, bilinmeyen yer, çelişki, kapsam dışı, soru/teyit) sinir ağına geçiş kesin olarak yasaklanır; yalnızca temiz ancak kuralın tanımadığı ifadelerde görülmüş kümelerde seçilen eşik ($\tau=0{,}55$ \texttt{Ek2}, $\tau=0{,}85$ \texttt{BPE}) üzerinde 1\,MiB \texttt{Model-v4 int8} devralır.
+
+\subsection{Sıfır-\texttt{malloc} C99 MCU Çalışma Zamanı (\texttt{.tdk})}
+\label{sec:mcu_yontem}
+
+Gerçek donanım bütçesini kanıtlamak için 52 baytlık başlık, 991.252 baytlık sıkılaştırılmış \texttt{int8}+\texttt{fp16} ağırlık bloğu ve ikili tokenizer tablosundan (26.540\,B \texttt{Ek2} veya 40.800\,B \texttt{BPE}: 4096 UTF-8 dize + 3971 ardışık 4-bayt birleştirme çifti) oluşan düz \texttt{.tdk} dosya biçimi ile standart C99 (\texttt{-std=c99 -Wall -Wextra -Werror}) çıkarım motoru (\texttt{mcu/trdronek\_mcu.c}) yazılmıştır. Motor ağırlıkları Flash'tan yerinde (XIP) okur, sıfır dinamik bellek kullanır ve yaşam süresi örtüşmeyen ara tamponları C \texttt{union} yapısında paylaşarak \texttt{TRD\_MAX\_T=64} (tüm değerlendirme kümelerindeki azami uzunluk 30 belirteçtir) için statik SRAM'i 183,3\,KB'de tutar.
+
+% =========================================================================
+\section{Deneysel Sonuçlar}
+\label{sec:sonuclar}
+
+\subsection{Bağımsız Kör \texttt{onay3} Ana Sonuçları}
+\label{sec:onay3_ana}
+
+Tablo~\ref{tab:onay3_ana}, tüm sistemlerin dondurulmuş \texttt{onay3} kümesindeki (500 öğe / 200 çift ve 461 öğelik sıfır-örtüşme alt kümesi) tek seferlik kör sonuçlarını sunmaktadır. Şekil~\ref{fig:ilerleme} ise Tur~2 $\to$ Tur~3 $\to$ Tur~4 ilerlemesini ve doğruluk--güvenlik Pareto cephesini göstermektedir.
+
+\begin{table}[t]
+\centering
+\caption{Bağımsız kör \texttt{onay3} kümesinde (200 minimal çift / 500 öğe) tüm sistemlerin sonuçları. Çok tohumlu modellerde 3 tohum ortalaması (min--maks), tekil sistemlerde \%95 çift düzeyi bootstrap aralığı verilmiştir. Cihaz boyutuna sıkıştırılmış tokenizer tablosu dâhildir.}
+\label{tab:onay3_ana}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}l r r r r r r r@{}}
+\toprule
+\textbf{Sistem} & \textbf{Boyut} & \textbf{ÇD (\%)} & \textbf{Sıfır-ört.} & \textbf{TYE (\%)} & \textbf{YY ($\downarrow$)} & \textbf{OÇ ($\downarrow$)} & \textbf{RetY ($\downarrow$)} \\
+\midrule
+\multicolumn{8}{@{}l}{\textit{Önceki turlardan dondurulmuş tabanlar}} \\
+Kural+Sözlük-v1 (Tur~2) & --- & 93,0 [89,3--96,3] & 92,3 & 92,2 & 5,4 & 0,0 & 13,6 \\
+Kural-v2 (Tur~3) & --- & 98,5 [96,4--100] & 98,4 & 96,6 & 2,8 & 0,0 & 8,6 \\
+Model-v2 BPE (Tur~2, fp32) & $\sim$1\,MB & 63,3 (62,0--65,0) & 61,9 & 75,3 & 17,7 & 1,3 & 12,1 \\
+Model-v3 BPE (Tur~3, int8) & 998,5\,KB & 82,7 (81,5--83,5) & 81,0 & 89,0 & 8,8 & 1,3 & 6,0 \\
+Model-v3 Ek2 (Tur~3, int8) & 984,6\,KB & 83,7 (83,0--84,5) & 82,1 & 89,1 & 9,3 & 1,9 & 7,1 \\
+BERTurk-v3 (Tur~3, 110M) & $\sim$440\,MB & 85,5 [80,4--90,0] & 84,1 & 88,6 & 10,4 & 0,0 & 8,6 \\
+Melez-v2 BPE (Tur~3, int8) & Kural+1\,MB & 98,7 (98,5--99,0) & 98,5 & 96,7 & 3,1 & 0,0 & 9,3 \\
+\midrule
+\multicolumn{8}{@{}l}{\textit{Tur~4 sistemleri (yeni)}} \\
+\textbf{Kural-v3 (güvenlik kilitli)} & --- & \textbf{99,0} [97,4--100] & \textbf{98,9} & \textbf{98,2} & \textbf{1,4} & \textbf{0,0} & \textbf{3,6} \\
+BERTurk-v4 Öğretmen (110M) & $\sim$440\,MB & 90,5 [86,3--94,1] & 89,6 & 91,8 & 8,0 & 0,0 & 10,7 \\
+Model-v4 BPE (fp32) & --- & 91,0 (90,5--92,0) & 90,1 & 93,9 & 5,5 & 1,3 & 6,2 \\
+\textbf{Model-v4 BPE (gerçek int8)} & \textbf{1007,9\,KB} & \textbf{91,0} (90,5--92,0) & \textbf{90,1} & \textbf{93,9} & \textbf{5,5} & 1,3 & \textbf{6,2} \\
+Model-v4 BPE (eşikli) & 1007,9\,KB & 89,5 (87,5--92,0) & 88,5 & 93,4 & \textbf{3,3} & 0,6 & \textbf{4,5} \\
+Model-v4 Ek2 (fp32) & --- & 91,0 (90,5--92,0) & 90,1 & 93,5 & 5,8 & \textbf{0,0} & 8,3 \\
+\textbf{Model-v4 Ek2 (gerçek int8)} & \textbf{993,9\,KB} & \textbf{90,8} (90,0--92,0) & \textbf{89,9} & \textbf{93,5} & \textbf{5,8} & \textbf{0,0} & 8,1 \\
+Model-v4 Ek2 (eşikli) & 993,9\,KB & 83,0 (80,0--88,5) & 81,3 & 90,1 & \textbf{1,6} & \textbf{0,0} & \textbf{4,0} \\
+\textbf{Melez-v3 Ek2 (int8, $\tau{=}0{,}55$)} & Kural+994\,KB & \textbf{99,5} (99,5--99,5) & \textbf{99,5} & \textbf{98,5} & \textbf{1,5} & \textbf{0,0} & \textbf{4,0} \\
+Melez-v3 BPE (int8, $\tau{=}0{,}85$) & Kural+1008\,KB & 99,0 (99,0--99,0) & 98,9 & 98,3 & 1,5 & 0,0 & 4,0 \\
+Melez-v3 Ek2 (kilitsiz ablasyon) & Kural+994\,KB & 98,7 (98,5--99,0) & 98,5 & 96,9 & 3,1 & 0,0 & 9,5 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.98\linewidth]{sekiller/fig1_ilerleme_onay3.pdf}
+  \caption{Bağımsız kör \texttt{onay3} kümesinde (a)~Tur~2 $\to$ Tur~3 $\to$ Tur~4 çift doğruluğu ilerlemesi (tam 200 çift çubukları, 3 tohum aralığı / \%95 GA ve 182 çiftlik sıfır-örtüşme elmasları) ile (b)~yanlış yürütme--doğruluk Pareto cephesi.}
+  \label{fig:ilerleme}
+\end{figure}
+
+\paragraph{Bileşimsel sıçrama ve 1\,MiB öğrencinin 110M öğretmeni geçmesi.}
+Eşli çift düzeyi bootstrap testleri (2000 yineleme), \texttt{Model-v4 int8}'in \texttt{Model-v3 int8}'e göre tüm 6 tohumda istatistiksel olarak anlamlı üstünlüğünü kanıtlamaktadır: \texttt{BPE}'de $+7{,}0\,[+2{,}5, +12{,}0]$, $+9{,}0\,[+5{,}0, +14{,}0]$, $+9{,}0\,[+5{,}0, +13{,}5]$ (ort.\ \textbf{+8,3 puan}); \texttt{Ek2}'de $+5{,}5\,[+0{,}5, +10{,}5]$, $+7{,}5\,[+2{,}5, +12{,}5]$, $+8{,}5\,[+3{,}5, +13{,}5]$ (ort.\ \textbf{+7,1 puan}). Şekil~\ref{fig:kategori} bu sıçramanın kaynağını açıkça göstermektedir: \texttt{zaman\_kosul} kategorisi \texttt{Model-v3}'teki \%42,4 düzeyinden \texttt{Model-v4 BPE int8}'de \textbf{\%78,8}'e (+36,4 puan; sıfır-örtüşmede +38,7 puan) ve \texttt{Ek2 int8}'de \textbf{\%72,7}'ye (+30,3 puan) yükselmiştir. Çarpıcı bir bulgu olarak, her iki $\le 1$\,MiB \texttt{int8} öğrenci (\%91,0 ve \%90,8), 114 kat büyük \texttt{BERTurk-v4} öğretmenini (\%90,5; YY \%8,0; RetY \%10,7) hem doğrulukta hem de güvenlikte (YY \%5,5--5,8; RetY \%6,2--8,1) geçmiştir; bu fark öğrencilerde uygulanan çok-adımlı ağırlıklandırma, Adım-1/2 minimal çift ayrım cezası, karakter son-ek modülü ve SWA bileşiminden kaynaklanmaktadır. Gerçek \texttt{int8} nicemleme kaybı \texttt{BPE}'de \textbf{0,00 puan}, \texttt{Ek2}'de \textbf{0,17 puan} olarak ölçülmüştür.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.88\linewidth]{sekiller/fig2_kategori_isi.pdf}
+  \caption{Kör \texttt{onay3} kümesinde altı minimal çift kategorisi boyunca çift doğruluğu ısı haritası. Tur~3 darboğazı olan \textit{Zaman-Koşul} (kırmızı çerçeve), Tur~4 bileşimsel verisi ve çok-adımlı eğitimle 1\,MiB sinir ağında +30,3 ile +36,4 puan sıçramıştır.}
+  \label{fig:kategori}
+\end{figure}
+
+\paragraph{Kulvar B sonuçları.}
+\texttt{Kural-v3}, \texttt{Kural-v2}'ye göre çift doğruluğunu \%98,5 $\to$ \textbf{\%99,0} (198/200 çift) çıkarırken yanlış yürütmeyi tam yarıya (\%2,8 $\to$ \textbf{\%1,4}) ve ret yürütmeyi \%58 oranında (\%8,6 $\to$ \textbf{\%3,6}; bilinmeyen yerde \textbf{\%0,0}) düşürmüştür. Güvenlik kilitli \texttt{Melez-v3 Ek2 int8} ise 6 kategoriden 5'inde \%100,0 (toplam \textbf{\%99,5}, 199/200 çift, \%0,0 OÇ, \%1,5 YY, \%4,0 RetY) elde etmiştir. \texttt{Melez-v3 Ek2} ile \texttt{Kural-v3} arasındaki $+0{,}5$ puanlık ÇD farkının eşli bootstrap \%95 aralığı $[0{,}0, +1{,}5]$'tir (200 çiftte 1 çiftlik kazanım: \texttt{ON3-018}).
+
+\subsection{Ablasyonlar: Karakter Son-Ek, Damıtma ve Güvenlik Kilidi}
+\label{sec:ablasyon}
+
+Tablo~\ref{tab:ablasyon} ve Şekil~\ref{fig:mcu_ret}(b) bileşen ablasyonlarını özetlemektedir. Yalnızca +9,3\,KB tutan karakter son-ek modülü, \texttt{v4\_ek2\_karaktersiz} ablasyonuna göre \texttt{bozuk\_ek} ret yürütmesini \%20,0 $\to$ \textbf{\%15,0} (\texttt{BPE}'de \%10,0; görülmüş \texttt{bozuk\_ek} testinde 3 tohumda \%0,0) indirmiş, genel \texttt{onay3} ÇD'yi +1,8 puan (\%89,0 $\to$ \%90,8) artırmış ve olumsuzluk terslemeyi sıfırlamıştır (\%1,9 $\to$ \%0,0). Öğretmen damıtması \texttt{onay3}'te genel ÇD'ye +0,8 puan ve \texttt{kip} kategorisine +5,0 puan (\%84,9 $\to$ \%89,9) katkı verirken, görülmüş uzun/devrik komutlarda +28,2 puan (\%65,4 $\to$ \%93,6) fark yaratmıştır. Güvenlik kilidi ise \texttt{Melez-v3}'te kilitsiz ablasyona göre hem ÇD'yi \%98,7 $\to$ \%99,5 yükseltmiş hem YY'yi (\%3,1 $\to$ \%1,5) ve RetY'yi (\%9,5 $\to$ \%4,0) yarıdan fazla azaltmıştır.
+
+\begin{table}[t]
+\centering
+\caption{Tur~4 bileşen ablasyonları (kör \texttt{onay3}, 500 öğe, gerçek \texttt{int8}).}
+\label{tab:ablasyon}
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}l r r r r r r@{}}
+\toprule
+\textbf{Koşul} & \textbf{ÇD (\%)} & \textbf{Sıfır-ört.} & \textbf{YY ($\downarrow$)} & \textbf{OÇ ($\downarrow$)} & \textbf{RetY ($\downarrow$)} & \textbf{\texttt{bozuk\_ek} RetY} \\
+\midrule
+Tam \texttt{Model-v4 Ek2 int8} (3 tohum ort.) & \textbf{90,8} & \textbf{89,9} & \textbf{5,8} & \textbf{0,0} & 8,1 & \textbf{15,0} \\
+\quad $(-)$ Karakter son-ek modülü (t0) & 89,0 & 87,9 & 5,8 & 1,9 & \textbf{6,4} & 20,0 \\
+\quad $(-)$ Öğretmen damıtması (t0) & 90,0 & 89,0 & 6,0 & 0,0 & 8,6 & 15,0 \\
+\midrule
+Tam \texttt{Melez-v3 Ek2 int8} (kilitli, $\tau{=}0{,}55$) & \textbf{99,5} & \textbf{99,5} & \textbf{1,5} & \textbf{0,0} & \textbf{4,0} & \textbf{13,3} \\
+\quad $(-)$ Güvenlik kilidi (kilitsiz, $\tau{=}0$) & 98,7 & 98,5 & 3,1 & 0,0 & 9,5 & 25,0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{C99 MCU Donanım Bütçesi, Sayısal Eşdeğerlik ve Saf-C Tokenizer Bulgusu}
+\label{sec:mcu_sonuc}
+
+Tablo~\ref{tab:mcu} ve Şekil~\ref{fig:mcu_ret}(a), \texttt{gcc -Os -std=c99 -Wall -Wextra -Werror} ile derlenen C99 çalışma zamanının gerçek ölçümlerini sunmaktadır. Yalnızca \textbf{6.306 bayt (6,16\,KB)} makine kodu (0 bayt \texttt{.data}/\texttt{.bss}) dâhil edildiğinde bile toplam Flash boyutu \texttt{Ek2} için \textbf{1000,15\,KB} ve \texttt{BPE} için \textbf{1014,07\,KB} ile kesin olarak \textbf{1\,MiB (1024\,KB) altındadır}. Toplam statik SRAM (sıfır \texttt{malloc}) \textbf{183,30\,KB} olup ESP32-S3'ün 512\,KB dahili SRAM'inde 328,7\,KB boş alan bırakır.
+
+\begin{table}[t]
+\centering
+\caption{Gerçek C99 MCU çalışma zamanı doğrulaması (\texttt{onay3}, 500 öğe, tohum~0). x86\_64 gecikmeleri tek çekirdek skaler \texttt{gcc -O3} ile doğrudan ölçülmüş; ESP32-S3 ve Cortex-M7 süreleri ölçülen ortalama MAC sayısından analitik olarak kestirilmiştir.}
+\label{tab:mcu}
+\footnotesize
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{@{}l r r r r r r r r@{}}
+\toprule
+\textbf{Model} & \textbf{Flash} & \textbf{SRAM} & \textbf{Maks.\ logit} & \textbf{C99=PT} & \textbf{Saf-C Tok} & \textbf{Saf-C} & \textbf{x86\_64} & \textbf{ESP32-S3*} \\
+ & \textbf{(.tdk+.text)} & \textbf{(0 malloc)} & \textbf{farkı} & \textbf{plan} & \textbf{ID eşl.} & \textbf{ÇD (\%)} & \textbf{(ms)} & \textbf{PIE / FPU} \\
+\midrule
+\texttt{Model-v4 BPE} & 1014,07\,KB & 183,30\,KB & $1{,}14\times 10^{-5}$ & \textbf{500/500} & \textbf{500/500} & \textbf{90,5} & 4,78 & 14,0 / 69,9\,ms \\
+\texttt{Model-v4 Ek2} & \textbf{1000,15\,KB} & 183,30\,KB & $1{,}81\times 10^{-5}$ & \textbf{500/500} & 366/500 & 87,0 & \textbf{4,31} & 13,1 / 65,5\,ms \\
+\bottomrule
+\multicolumn{9}{@{}l}{\footnotesize *Analitik kestirim: ölçülen 8,39M (BPE) / 7,87M (Ek2) MAC üzerinden 240\,MHz ESP32-S3 (PIE 2,5 MAC/çevrim, FPU 0,5).}
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.98\linewidth]{sekiller/fig3_mcu_butce_ve_kilit.pdf}
+  \caption{(a)~Gerçek C99 MCU Flash ($\le 1$\,MiB) ve sıfır-\texttt{malloc} statik SRAM ($\le 512$\,KB) bütçe kırılımı; (b)~\texttt{onay3} tekil ret türlerinde kilit ve karakter son-ek ablasyonu.}
+  \label{fig:mcu_ret}
+\end{figure}
+
+\paragraph{Donanım-biçimbilim ödünleşimi.}
+Her iki model de aynı girdilerle PyTorch \texttt{int8} çıktısını \textbf{500/500} plan eşleşmesi ve $\le 1{,}81\times 10^{-5}$ logit farkıyla birebir yeniden üretmiştir. Ancak çevrimdışı 138 bin sözcüklük Zemberek önbelleği MCU'dan çıkarıldığında önemli bir mühendislik bulgusu ortaya çıkmıştır: \texttt{BPE}'nin 40,8\,KB'lık Flash tablosu saf C99'da \textbf{500/500 (\%100)} birebir belirteç üreterek sıfır kayıpla \%90,5 ÇD'yi korurken, önbelleksiz açgözlü \texttt{Ek2} 366/500 birebir eşleşmeyle \%90,0 $\to$ \%87,0 ($-3{,}0$ puan; ancak YY \%6,0 $\to$ \%5,4) düzeyine inmektedir. Dolayısıyla Zemberek destekli uç-sunucu kurulumunda \texttt{Ek2} (ve \%0,0 OÇ), tamamen bağımsız MCU kurulumunda ise kayıpsız saf-C \texttt{BPE} öne çıkmaktadır.
+
+\subsection{ArduCopter SITL Uçtan Uca Fiziksel Uçuş Doğrulaması}
+\label{sec:sitl}
+
+Kör \texttt{onay3} kümesinden altı minimal çift kategorisinin her birinden 6 çift (36 çift = 72 öğe) ve dört ret türünden 7'şer tekil ret (28 tekil ret; çift içi retlerle toplam 38 ret öğesi) katmanlı olarak seçilmiş, 60 yeni yer adı 150\,m çit içine yerleştirilerek 7 sistemin ürettiği 173 benzersiz kanonik plan gerçek ArduCopter SITL'de (4 paralel örnek, $\times 20$ hızlandırma, Lua sanal kamera, toplam 194,6\,s duvar süresi, ort.\ 9,98\,s simülasyon uçuşu) yürütülmüştür.
+
+\begin{table}[t]
+\centering
+\caption{ArduCopter SITL fiziksel uçuş değerlendirmesi (kör \texttt{onay3}'ten katmanlı 100 öğe: 36 minimal çift + 38 ret öğesi, 173 benzersiz gerçek uçuş). Puanlama \texttt{puanla\_durum.py} konum, irtifa, baş açısı, kamera ve sıfır-komut yüklemleriyle yapılmıştır.}
+\label{tab:sitl}
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}l r r r r@{}}
+\toprule
+\textbf{Sistem} & \textbf{Uçuş ÇD (\%)} & \textbf{Uçuş Öğe (\%)} & \textbf{\texttt{zaman\_kosul} ÇD} & \textbf{Ret Fiziksel Komut ($\downarrow$)} \\
+\midrule
+Altın (Oracle fizik doğrulaması) & 100,0 (36/36) & 100,0 (100/100) & 100,0 (6/6) & 0,0 (0/38) \\
+\midrule
+Model-v2 BPE (Tur~2, t0) & 63,9 (23/36) & 76,0 (76/100) & 33,3 (2/6) & 21,1 (8/38) \\
+Model-v3 Ek2 int8 (Tur~3, t0) & 88,9 (32/36) & 91,0 (91/100) & 50,0 (3/6) & 10,5 (4/38) \\
+\textbf{Model-v4 BPE int8 (Tur~4, t0)} & \textbf{94,4} (34/36) & 94,0 (94/100) & 83,3 (5/6) & 10,5 (4/38) \\
+\textbf{Model-v4 Ek2 int8 (Tur~4, t0)} & \textbf{97,2} (35/36) & 95,0 (95/100) & \textbf{100,0} (6/6) & 10,5 (4/38) \\
+\textbf{Kural-v3 (Tur~4)} & \textbf{100,0} (36/36) & \textbf{97,0} (97/100) & \textbf{100,0} (6/6) & \textbf{7,9} (3/38) \\
+\textbf{Melez-v3 Ek2 int8 (Tur~4, t0)} & \textbf{100,0} (36/36) & 96,0 (96/100) & \textbf{100,0} (6/6) & 10,5 (4/38) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.96\linewidth]{sekiller/fig4_sitl_ucus.pdf}
+  \caption{ArduCopter SITL fiziksel uçuş sonuçları (100 kör \texttt{onay3} öğesi, 173 benzersiz uçuş): (a)~fiziksel çift ve öğe doğruluğu, (b)~reddedilmesi gereken 38 komutta araca gönderilen tehlikeli MAVLink komut oranı.}
+  \label{fig:sitl}
+\end{figure}
+
+Tablo~\ref{tab:sitl} ve Şekil~\ref{fig:sitl}'te görüldüğü gibi altın oracle \textbf{100/100 (\%100,0)} fiziksel geçiş sağlayarak test düzeneğini doğrulamıştır. 1\,MiB sinir ağında fiziksel uçuş çift doğruluğu Tur~2'den Tur~4'e \textbf{\%63,9 $\to$ \%88,9 $\to$ \%94,4--97,2} düzeyine çıkmış, \texttt{zaman\_kosul} çok adımlı uçuşları \%33,3'ten \textbf{\%100,0}'a (\texttt{Model-v4 Ek2}) ulaşmış ve ret öğelerinde araca gönderilen tehlikeli MAVLink komutu yarıya (\%21,1 $\to$ \%10,5) inmiştir. \texttt{Kural-v3} ve \texttt{Melez-v3 Ek2 int8} 36/36 (\%100,0) fiziksel uçuş çiftini eksiksiz tamamlamıştır; dürüst bir gözlem olarak bu 100 öğelik alt örneklemde \texttt{Kural-v3}, bir adet bozuk-ek ret öğesinde sinir ağı devrini yapmadığı için 1 öğe daha az fiziksel komut (3/38 vs.\ 4/38) göndermiştir.
+
+% =========================================================================
+\section{Hata Çözümlemesi ve Sınırlamalar}
+\label{sec:sinirlamalar}
+
+Ölçüm sonrası salt-okunur hata incelemesi, kalan açıkların son derece dar ve belirgin olduğunu göstermiştir:
+\begin{itemize}
+  \item \textbf{\texttt{Kural-v3} (200 çiftte 2 çift, 140 rette 5 yürütme):} Kaçan 2 çift; deyim sözlüğünde yer almayan \textit{``Bi video kaydına gir/girme''} (\texttt{ON3-018} — \texttt{Melez-v3 Ek2} bu çifti kurtarmıştır) ve fiil-başta devrik \textit{``Durdur kaydı iskeleye inince/inmeden''} (\texttt{ON3-105}) tümceleridir. Kaçan 5 ret ise tek harfe kesilmiş soru ekleri (\textit{``kalksın m''}, \textit{``dönelim m''}) ve \textit{``ama''} bağlaçlı zıt hareket/kayıt çelişkileridir (\textit{``5 m yüksel ama 5 m alçal''}).
+  \item \textbf{\texttt{Model-v4} (1\,MiB):} \texttt{zaman\_kosul} hatalarının büyük bölümü \texttt{-IncA} + \texttt{-Ip} birleşimli 3 adımlı zincirlerde (\textit{``Kalkınca seraya yaklaşıp fotoğraf çek''}) 3.\ adımın düşmesinden kaynaklanmaktadır.
+  \item \textbf{Dış geçerlilik sınırları:} \texttt{onay2} ve \texttt{onay3} yalıtılmış ve \%100 kör uzlaşılı olmakla birlikte dil modeli tarafından yazılmıştır; gerçek insan operatörlerle (özellikle konuşma-tanıma gürültüsü altında) saha testi bir sonraki aşamadır. Benzer biçimde Tablo~\ref{tab:mcu}'teki ESP32-S3 ve Cortex-M7 milisaniye değerleri ölçülen gerçek MAC sayısından türetilen analitik kestirimlerdir; fiziksel geliştirme kartı üzerinde doğrudan saat çevrimi ölçümü gelecek çalışmaya bırakılmıştır.
+\end{itemize}
+
+% =========================================================================
+\section{Sonuç}
+\label{sec:sonuc}
+
+Bu çalışma, tek bir Türkçe ekin anlamı tersine çevirdiği güvenlik-kritik İHA komutlarında hem \textbf{1\,MiB altı gerçek \texttt{int8} sinir ağlarının} hem de \textbf{güvenlik kilitli melez sistemlerin} yüksek doğruluk ve düşük riskle çalışabileceğini dondurulmuş kör deneyler, sıfır-\texttt{malloc} C99 MCU uygulaması ve 173 gerçek ArduCopter SITL uçuşuyla göstermiştir. Bileşimsel veri tasarımı, 9,2\,KB karakter son-ek modülü ve öğretmen damıtmasıyla 1\,MiB sinir ağı \%63,3'ten \%91,0'a çıkarak 110M parametreli \texttt{BERTurk-v4} öğretmenini (\%90,5) geçmiş; güvenlik kilitli \texttt{Melez-v3 Ek2 int8} ise \%99,5 kör çift doğruluğu, \%0,0 olumsuzluk tersleme ve \%100,0 (36/36) SITL fiziksel uçuş başarımına ulaşmıştır.
+
+\bibliographystyle{ieeetr}
+\bibliography{kaynakca}
+
+\end{document}

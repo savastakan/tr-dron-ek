@@ -1,0 +1,9 @@
+commit d9c5097c3d8333435712ffed86bca8ce00c4bb46
+Author: Randy Mackay <rmackay9@yahoo.com>
+Date:   Sat Nov 14 09:27:46 2026 +0900
+
+    Plane: version to 4.7.3
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+APMVERSION: ArduCopter V4.7.3

@@ -1,0 +1,137 @@
+{
+ "bpe_sure_s": 134.1,
+ "tur_sayim_s": 30.6,
+ "toplam_tur": 1951454,
+ "zemberek": {
+  "cozumlenen_tur": 200211,
+  "bolutlenen": 137872,
+  "cozulemeyen": 62339,
+  "sure_s": 103.6
+ },
+ "onbellek_derlem_kapsami": 0.8909,
+ "ek_vocab": 4096,
+ "ek_karakter": 117,
+ "olcum": {
+  "bpe": {
+   "pilot_egitim": {
+    "oge": 2800,
+    "token_komut": 8.98,
+    "token_sozcuk": 2.193,
+    "unk_orani": 0.0
+   },
+   "pilot_gelistirme": {
+    "oge": 396,
+    "token_komut": 9.23,
+    "token_sozcuk": 2.067,
+    "unk_orani": 0.0
+   },
+   "pilot_test": {
+    "oge": 804,
+    "token_komut": 9.43,
+    "token_sozcuk": 2.218,
+    "unk_orani": 0.0
+   },
+   "kalip_ayrik": {
+    "oge": 720,
+    "token_komut": 9.46,
+    "token_sozcuk": 2.197,
+    "unk_orani": 0.0
+   },
+   "gurultu": {
+    "oge": 1104,
+    "token_komut": 9.29,
+    "token_sozcuk": 2.191,
+    "unk_orani": 0.0
+   },
+   "bozuk_ek": {
+    "oge": 229,
+    "token_komut": 9.17,
+    "token_sozcuk": 2.209,
+    "unk_orani": 0.0
+   },
+   "uzun": {
+    "oge": 480,
+    "token_komut": 17.44,
+    "token_sozcuk": 2.17,
+    "unk_orani": 0.0
+   },
+   "yeni_sozcuk": {
+    "oge": 720,
+    "token_komut": 9.91,
+    "token_sozcuk": 2.231,
+    "unk_orani": 0.0
+   },
+   "serbest": {
+    "oge": 300,
+    "token_komut": 7.78,
+    "token_sozcuk": 2.191,
+    "unk_orani": 0.0
+   }
+  },
+  "ek": {
+   "pilot_egitim": {
+    "oge": 2800,
+    "token_komut": 9.51,
+    "token_sozcuk": 2.323,
+    "unk_orani": 0.0,
+    "onbellek_orani": 0.9251
+   },
+   "pilot_gelistirme": {
+    "oge": 396,
+    "token_komut": 9.8,
+    "token_sozcuk": 2.193,
+    "unk_orani": 0.0,
+    "onbellek_orani": 0.969
+   },
+   "pilot_test": {
+    "oge": 804,
+    "token_komut": 10.13,
+    "token_sozcuk": 2.382,
+    "unk_orani": 0.0,
+    "onbellek_orani": 0.9337
+   },
+   "kalip_ayrik": {
+    "oge": 720,
+    "token_komut": 10.44,
+    "token_sozcuk": 2.425,
+    "unk_orani": 0.0,
+    "onbellek_orani": 0.8579
+   },
+   "gurultu": {
+    "oge": 1104,
+    "token_komut": 10.57,
+    "token_sozcuk": 2.494,
+    "unk_orani": 0.0,
+    "onbellek_orani": 0.7519
+   },
+   "bozuk_ek": {
+    "oge": 229,
+    "token_komut": 9.77,
+    "token_sozcuk": 2.352,
+    "unk_orani": 0.0,
+    "onbellek_orani": 0.7044
+   },
+   "uzun": {
+    "oge": 480,
+    "token_komut": 17.85,
+    "token_sozcuk": 2.221,
+    "unk_orani": 0.0,
+    "onbellek_orani": 0.9104
+   },
+   "yeni_sozcuk": {
+    "oge": 720,
+    "token_komut": 11.32,
+    "token_sozcuk": 2.549,
+    "unk_orani": 0.0,
+    "onbellek_orani": 0.8711
+   },
+   "serbest": {
+    "oge": 300,
+    "token_komut": 8.06,
+    "token_sozcuk": 2.271,
+    "unk_orani": 0.0,
+    "onbellek_orani": 0.9001
+   }
+  }
+ }
+}

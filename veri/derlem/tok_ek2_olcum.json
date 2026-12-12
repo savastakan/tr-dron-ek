@@ -1,0 +1,121 @@
+{
+ "bilgi": {
+  "karakter": 168,
+  "egitim_kok": 671,
+  "ek": 317,
+  "kok_alti": 764,
+  "derlem_kok": 2176,
+  "toplam": 4096,
+  "onbellek": 138835,
+  "egitimden_yeni_cozumlenen": 963,
+  "egitim_dosyalari": [
+   "veri/pilot/egitim.jsonl",
+   "veri/egitim2/egitim.jsonl"
+  ]
+ },
+ "egitim_kokleri": {
+  "v1": {
+   "kok": 673,
+   "ort_parca": 2.316,
+   "harflerine_bolunen": 0.2348
+  },
+  "v2": {
+   "kok": 673,
+   "ort_parca": 1.0,
+   "harflerine_bolunen": 0.0
+  }
+ },
+ "seyrek_derlem_kokleri": {
+  "v1": {
+   "kok": 5937,
+   "ort_parca": 3.021,
+   "harflerine_bolunen": 0.3426
+  },
+  "v2": {
+   "kok": 5937,
+   "ort_parca": 2.426,
+   "harflerine_bolunen": 0.0628
+  }
+ },
+ "ornek": {
+  "direğe": {
+   "v1": [
+    "di",
+    "##r",
+    "##e",
+    "##ğ",
+    "##e"
+   ],
+   "v2": [
+    "direğ",
+    "##e"
+   ]
+  },
+  "alçalsan": {
+   "v1": [
+    "al",
+    "##ça",
+    "##l",
+    "##sa",
+    "##n"
+   ],
+   "v2": [
+    "alçal",
+    "##sa",
+    "##n"
+   ]
+  },
+  "inmemelisin": {
+   "v1": [
+    "in",
+    "##me",
+    "##meli",
+    "##sin"
+   ],
+   "v2": [
+    "in",
+    "##me",
+    "##meli",
+    "##sin"
+   ]
+  },
+  "kayalığa": {
+   "v1": [
+    "kaya",
+    "##lığ",
+    "##a"
+   ],
+   "v2": [
+    "kaya",
+    "##lığ",
+    "##a"
+   ]
+  },
+  "tırmansana": {
+   "v1": [
+    "tırman",
+    "##sa",
+    "##na"
+   ],
+   "v2": [
+    "t",
+    "##ır",
+    "##man",
+    "##sana"
+   ]
+  },
+  "yanaşsana": {
+   "v1": [
+    "yana",
+    "##ş",
+    "##sa",
+    "##na"
+   ],
+   "v2": [
+    "yana",
+    "##ş",
+    "##sana"
+   ]
+  }
+ }
+}
