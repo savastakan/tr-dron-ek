@@ -5,7 +5,7 @@
 - **Model:** Gemini 4 Neon (Antigravity ortamı)
 - **Kaynak etiketi:** `model_elle_2`, bölüm: `onay`
 - **Okuma sınırına uyum:** Tam uyum sağlandı. Proje içinde yalnızca izin verilen üç dosya (`docs/onay/yazar-gorevi.md`, `docs/parcalar/01-veri.md`, `src/trdronek/sema.py`) okundu. `src/` altındaki öteki dosyalar (paket `__init__.py` dahil — `sema.py` doğrudan `importlib.util.spec_from_file_location` ile yüklendi), `veri/`, `docs/raporlar/`, `docs/tasarim.md`, `calisma/`, `egitim/` ve `testler/` hiçbir biçimde açılmadı, listelenmedi ve aranmadı.
-- **Doğrulama aracı notu:** Görevde belirtilen `/arf/scratch/stakan/mlm/.venv/bin/python` bulunmadığı için doğrulama sistemdeki `python3` ile `src/trdronek/sema.py` üzerinden yapıldı; paket kurulmadı, GPU ve Slurm kullanılmadı.
+- **Doğrulama aracı notu:** Görevde belirtilen `.venv/bin/python` bulunmadığı için doğrulama sistemdeki `python3` ile `src/trdronek/sema.py` üzerinden yapıldı; paket kurulmadı, GPU ve Slurm kullanılmadı.
 
 ---
 

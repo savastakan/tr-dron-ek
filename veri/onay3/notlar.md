@@ -127,7 +127,7 @@ Biçimbilimsel denge: 15 ünsüz yumuşamalı kök (`barınak`, `bataklık`, `ç
 ## 6. Okuma Sınırına Uyum Beyanı
 
 Bu çalışma boyunca projede **yalnızca** şu iki dosya okunmuştur:
-- `/arf/scratch/stakan/mlm/docs/parcalar/01-veri.md`
-- `/arf/scratch/stakan/mlm/src/trdronek/sema.py`
+- `docs/parcalar/01-veri.md`
+- `src/trdronek/sema.py`
 
-Projedeki başka hiçbir dosya veya dizin açılmamış, listelenmemiş ve aranmamıştır. Şema doğrulaması için sistemdeki `python3` ile `importlib.util.spec_from_file_location` kullanılarak yalnızca `/arf/scratch/stakan/mlm/src/trdronek/sema.py` doğrudan yüklenmiş, `import trdronek` yapılmamıştır. SLURM, GPU, paket kurulumu ve ağ erişimi kullanılmamış; yalnızca istenen üç dosya (`onay3.jsonl`, `yerler.txt`, `notlar.md`) yazılmıştır.
+Projedeki başka hiçbir dosya veya dizin açılmamış, listelenmemiş ve aranmamıştır. Şema doğrulaması için sistemdeki `python3` ile `importlib.util.spec_from_file_location` kullanılarak yalnızca `src/trdronek/sema.py` doğrudan yüklenmiş, `import trdronek` yapılmamıştır. SLURM, GPU, paket kurulumu ve ağ erişimi kullanılmamış; yalnızca istenen üç dosya (`onay3.jsonl`, `yerler.txt`, `notlar.md`) yazılmıştır.

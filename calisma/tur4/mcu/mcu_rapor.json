@@ -10,7 +10,7 @@
       "model": "v4_bpe_t0",
       "tur": "bpe",
       "paket": {
-        "dosya": "/arf/scratch/stakan/mlm/calisma/tur4/mcu/v4_bpe_t0.tdk",
+        "dosya": "calisma/tur4/mcu/v4_bpe_t0.tdk",
         "tur": "bpe",
         "baslik_bayt": 52,
         "agirlik_bayt": 991252,
@@ -80,7 +80,7 @@
       "model": "v4_ek2_t0",
       "tur": "ek2",
       "paket": {
-        "dosya": "/arf/scratch/stakan/mlm/calisma/tur4/mcu/v4_ek2_t0.tdk",
+        "dosya": "calisma/tur4/mcu/v4_ek2_t0.tdk",
         "tur": "ek2",
         "baslik_bayt": 52,
         "agirlik_bayt": 991252,

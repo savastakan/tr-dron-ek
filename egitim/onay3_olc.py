@@ -23,7 +23,7 @@ ONAY3 = KOK / "veri" / "onay3" / "onay3.jsonl"
 YERLER3 = KOK / "veri" / "onay3" / "yerler.txt"
 CIKTI = KOK / "calisma" / "onay3"
 DONDURMA = KOK / "docs" / "onay3" / "dondurma_tur4.sha256"
-SEAL_PY = "/arf/home/stakan/miniconda3/envs/seal/bin/python"
+SEAL_PY = os.environ.get("SEAL_PY", sys.executable)  # transformers kurulu ortam (BERTurk öğretmeni)
 VENV_PY = str(KOK / ".venv" / "bin" / "python")
 
 sys.path.insert(0, str(KOK / "egitim"))
@@ -162,7 +162,7 @@ def main():
                           "--tahmin-ek", "onay3:veri/onay3/onay3.jsonl:veri/onay3/yerler.txt"])
             tur3_tah[f"{ad}_int8"] = oku(kdir / "tahmin_onay3_int8.jsonl")
 
-    snap = str(sorted(Path("/arf/home/stakan/.cache/huggingface/hub/models--dbmdz--bert-base-turkish-cased/snapshots").glob("*"))[0])
+    snap = str(sorted((Path(os.environ.get("HF_HOME", Path.home() / ".cache" / "huggingface")) / "hub" / "models--dbmdz--bert-base-turkish-cased" / "snapshots").glob("*"))[0])
     for tur_ad, og_dir in (("ogretmen_v3", "calisma/tur3/ogretmen"), ("ogretmen_v4", "calisma/tur4/ogretmen")):
         if not (KOK / og_dir / "tahmin_onay3.jsonl").exists():
             calistir([SEAL_PY, "egitim/ogretmen.py", "--model", snap, "--cikti", og_dir,

@@ -39,7 +39,7 @@ Alanı olmayan öğeler "yok" grubuna düşer. Bootstrap her grupta ayrı ayrı 
 - **Sözlük dosyası.** `src/trdronek/taban/yerler_pilot.txt`, 58 ad. `veri/pilot/uretim_bilgisi.json` dosyasının yalnız `yer_bolmesi` anahtarından programla çıkarıldı; eğitim (40), geliştirme (6) ve test (12) birlikte. Görev yapılandırmasının kapalı sözlüğü tüm yerleri içerdiği için üç bölümü birleştirdim. Dosyadaki öteki anahtarlara (eşanlamlılar, şablon sayıları) bakmadım.
 
 ```bash
-cd /arf/scratch/stakan/mlm
+cd /path/to/tr-dron-ek
 PYTHONPATH=src .venv/bin/python -m trdronek.taban.kural_sozluk --cikar veri/pilot/uretim_bilgisi.json \
     src/trdronek/taban/yerler_pilot.txt
 PYTHONPATH=src .venv/bin/python -m trdronek.taban.kural_sozluk [--yerler DOSYA] GIRDI.jsonl CIKTI.jsonl

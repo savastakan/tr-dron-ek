@@ -13,7 +13,7 @@
 #SBATCH -o calisma/tur2/slurm-is2-%j.out
 
 set -euo pipefail
-cd /arf/scratch/stakan/mlm
+cd "${SLURM_SUBMIT_DIR:-$PWD}"
 export PYTHONPATH=src
 E=veri/egitim2/egitim.jsonl
 G=veri/egitim2/gelistirme.jsonl

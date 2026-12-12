@@ -17,7 +17,7 @@ Tarih: 9 Aralık 2026. Yazan: A3a işçisi. Görev: `docs/parcalar/gorev3-veri.m
 Çalıştırma:
 
 ```bash
-cd /arf/scratch/stakan/mlm/src
+cd src
 ../.venv/bin/python -m trdronek.zor --pilot ../veri/pilot --cikis ../veri/zor     # ~20 sn
 ../.venv/bin/python -m trdronek.sizinti ../veri/pilot ../veri/zor/{kalip_ayrik,gurultu,bozuk_ek,uzun,yeni_sozcuk}.jsonl
 cd .. && .venv/bin/python -m pytest -q -p no:warnings testler/test_zor.py testler/test_cekim.py testler/test_uret.py   # 100 test, ~50 sn

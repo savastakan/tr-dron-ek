@@ -42,12 +42,12 @@ zemberek-python 0.2.3 zaten kuruluydu. GPU düğümündeki sürücü: 580.95.05,
 ### Çalıştırma
 
 ```bash
-cd /arf/scratch/stakan/mlm; export PYTHONPATH=src
+cd /path/to/tr-dron-ek; export PYTHONPATH=src
 .venv/bin/python egitim/derlem_hazirla.py          # 65 s
 .venv/bin/python egitim/tokenizer_egit.py          # BPE 134 s, Zemberek 104 s, ölçüm
 .venv/bin/python egitim/onegitim_veri.py bpe; .venv/bin/python egitim/onegitim_veri.py ek
-ssh -o BatchMode=yes cuda-ui 'cd /arf/scratch/stakan/mlm && sbatch egitim/onegitim.slurm'   # ~39 dk
-ssh -o BatchMode=yes cuda-ui 'cd /arf/scratch/stakan/mlm && sbatch egitim/ince_ayar.slurm'  # ~2 dk
+ssh -o BatchMode=yes cuda-ui 'cd /path/to/tr-dron-ek && sbatch egitim/onegitim.slurm'   # ~39 dk
+ssh -o BatchMode=yes cuda-ui 'cd /path/to/tr-dron-ek && sbatch egitim/ince_ayar.slurm'  # ~2 dk
 .venv/bin/python egitim/olc.py bpe_on ek_on bpe_sifir
 .venv/bin/python -m pytest -q testler/test_model.py    # 11 passed
 ```

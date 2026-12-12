@@ -9,12 +9,12 @@
 #SBATCH --gres=gpu:1
 #SBATCH --mem-per-cpu=8000
 #SBATCH --time=01:30:00
-#SBATCH --output=/arf/scratch/stakan/mlm/calisma/tur3/slurm-is1-%j.out
-#SBATCH --error=/arf/scratch/stakan/mlm/calisma/tur3/slurm-is1-%j.out
+#SBATCH --output=calisma/tur3/slurm-is1-%j.out
+#SBATCH --error=calisma/tur3/slurm-is1-%j.out
 
 set -euo pipefail
 
-ROOT=/arf/scratch/stakan/mlm
+ROOT="${TRDRONEK_KOK:-${SLURM_SUBMIT_DIR:-$PWD}}"
 mkdir -p "${ROOT}/calisma/tur3"
 export PYTHONUNBUFFERED=1 OMP_NUM_THREADS=8 TOKENIZERS_PARALLELISM=false
 export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 HF_DATASETS_OFFLINE=1
@@ -29,7 +29,7 @@ date
 
 # Çevrimdışı BERTurk snapshot'ı bul
 snap() { ls -d "$1"/snapshots/*/ | head -1 | sed 's:/$::'; }
-OGRETMEN_MODEL=$(snap /arf/home/stakan/.cache/huggingface/hub/models--dbmdz--bert-base-turkish-cased)
+OGRETMEN_MODEL=$(snap "${HF_HOME:-$HOME/.cache/huggingface}/hub/models--dbmdz--bert-base-turkish-cased")
 echo "Öğretmen model: $OGRETMEN_MODEL"
 
 # 1) BPE ve Ek2 6-katmanlı ek-odaklı ön eğitim + 2) BERTurk öğretmen eğitimi (aynı H200'de paralel)
@@ -41,7 +41,7 @@ echo "Öğretmen model: $OGRETMEN_MODEL"
     --ek-metin veri/egitim3/egitim.jsonl --alan-orani 0.15 \
     --cikti calisma/tur3/onegitim_ek2 > calisma/tur3/onegitim_ek2.log 2>&1 &
 
-/arf/home/stakan/miniconda3/envs/seal/bin/python egitim/ogretmen.py --model "$OGRETMEN_MODEL" \
+"${SEAL_PY:-python}" egitim/ogretmen.py --model "$OGRETMEN_MODEL" \
     --egitim veri/egitim3/egitim.jsonl --gelistirme veri/egitim3/gelistirme.jsonl \
     --donem 4 --yigin 64 --lr 4e-5 --cikti calisma/tur3/ogretmen \
     > calisma/tur3/ogretmen.log 2>&1 &

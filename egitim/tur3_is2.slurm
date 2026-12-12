@@ -9,12 +9,12 @@
 #SBATCH --gres=gpu:1
 #SBATCH --mem-per-cpu=8000
 #SBATCH --time=02:00:00
-#SBATCH --output=/arf/scratch/stakan/mlm/calisma/tur3/slurm-is2-%j.out
-#SBATCH --error=/arf/scratch/stakan/mlm/calisma/tur3/slurm-is2-%j.out
+#SBATCH --output=calisma/tur3/slurm-is2-%j.out
+#SBATCH --error=calisma/tur3/slurm-is2-%j.out
 
 set -euo pipefail
 
-ROOT=/arf/scratch/stakan/mlm
+ROOT="${TRDRONEK_KOK:-${SLURM_SUBMIT_DIR:-$PWD}}"
 mkdir -p "${ROOT}/calisma/tur3"
 export PYTHONUNBUFFERED=1 OMP_NUM_THREADS=8 TOKENIZERS_PARALLELISM=false
 export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 HF_DATASETS_OFFLINE=1

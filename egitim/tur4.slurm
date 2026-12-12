@@ -13,12 +13,12 @@
 #SBATCH --gres=gpu:1
 #SBATCH --mem-per-cpu=8000
 #SBATCH --time=02:30:00
-#SBATCH --output=/arf/scratch/stakan/mlm/calisma/tur4/slurm-tur4-%j.out
-#SBATCH --error=/arf/scratch/stakan/mlm/calisma/tur4/slurm-tur4-%j.out
+#SBATCH --output=calisma/tur4/slurm-tur4-%j.out
+#SBATCH --error=calisma/tur4/slurm-tur4-%j.out
 
 set -euo pipefail
 
-ROOT=/arf/scratch/stakan/mlm
+ROOT="${TRDRONEK_KOK:-${SLURM_SUBMIT_DIR:-$PWD}}"
 mkdir -p "${ROOT}/calisma/tur4"
 export PYTHONUNBUFFERED=1 OMP_NUM_THREADS=8 TOKENIZERS_PARALLELISM=false
 export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 HF_DATASETS_OFFLINE=1
@@ -32,7 +32,7 @@ date
 .venv/bin/python -c "import torch; assert torch.cuda.is_available(); print('GPU:', torch.cuda.get_device_name(0))"
 
 snap() { ls -d "$1"/snapshots/*/ | head -1 | sed 's:/$::'; }
-OGRETMEN_MODEL=$(snap /arf/home/stakan/.cache/huggingface/hub/models--dbmdz--bert-base-turkish-cased)
+OGRETMEN_MODEL=$(snap "${HF_HOME:-$HOME/.cache/huggingface}/hub/models--dbmdz--bert-base-turkish-cased")
 
 E=veri/egitim4/egitim.jsonl
 G=veri/egitim4/gelistirme.jsonl
@@ -41,7 +41,7 @@ ON_BPE=calisma/tur3/onegitim_bpe/mlm.pt
 ON_EK2=calisma/tur3/onegitim_ek2/mlm.pt
 
 echo "=== Faz 1: BERTurk-v4 Öğretmen ==="; date
-/arf/home/stakan/miniconda3/envs/seal/bin/python egitim/ogretmen.py \
+"${SEAL_PY:-python}" egitim/ogretmen.py \
     --model "$OGRETMEN_MODEL" --egitim "$E" --gelistirme "$G" \
     --donem 4 --yigin 64 --lr 4e-5 --cikti calisma/tur4/ogretmen \
     --tahmin-ek onay2:veri/onay2/onay2.jsonl:veri/onay2/yerler.txt \

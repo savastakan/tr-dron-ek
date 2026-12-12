@@ -22,7 +22,7 @@ Kurulan paketler (yalnız `.venv`): `zemberek-python 0.2.3`, bağımlılıkları
 ## 2. Nasıl çalıştırılır
 
 ```bash
-cd /arf/scratch/stakan/mlm
+cd /path/to/tr-dron-ek
 .venv/bin/python -m pytest -q testler/test_cekim.py testler/test_uret.py   # 88 test, ~13 sn
 cd src
 ../.venv/bin/python -m trdronek.uret --cikis ../veri/pilot --tohum 20261209 --cift 2000

@@ -10,7 +10,7 @@
 #SBATCH --time=01:00:00
 #SBATCH -o calisma/tur2/slurm-is3-%j.out
 set -euo pipefail
-cd /arf/scratch/stakan/mlm
+cd "${SLURM_SUBMIT_DIR:-$PWD}"
 export PYTHONPATH=src
 date
 .venv/bin/python egitim/ince_ayar2.py --tur ek2 --onegitim calisma/tur2/onegitim_ek2/mlm.pt \

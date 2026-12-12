@@ -7,7 +7,7 @@
 ## Kurallar
 - İşçi olarak çalışıyorsun; başka işçi ya da pane başlatma, `ask_user_question` kullanma.
 - Yalnızca görev dosyanda sana ayrılan yollara yaz. Başka işçinin dosyalarını değiştirme; okuman serbest, yasaklanan yollar görevinde yazılı.
-- Python: `/arf/scratch/stakan/mlm/.venv/bin/python` (3.12; pytest ve pymavlink kurulu). Ek paket gerekiyorsa yalnızca bu ortama `.venv/bin/pip install` ile kur ve raporunda yaz. Sistem geneline ya da başka ortama kurma.
+- Python: `.venv/bin/python` (3.12; pytest ve pymavlink kurulu). Ek paket gerekiyorsa yalnızca bu ortama `.venv/bin/pip install` ile kur ve raporunda yaz. Sistem geneline ya da başka ortama kurma.
 - Slurm işi gönderme, GPU kullanma. Giriş düğümünde çalışıyorsun: uzun süren ya da çok çekirdek isteyen iş başlatma (en çok 4 süreç). Başlattığın arka plan süreçlerini bitince kapat.
 - Git deposu yok; `git init` yapma.
 - Kod içi adlar ve yorumlar Türkçe olabilir; kısa ve sade yaz, gereksiz soyutlama kurma.

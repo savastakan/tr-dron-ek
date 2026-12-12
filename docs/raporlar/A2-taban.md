@@ -79,7 +79,7 @@ $ .venv/bin/python -m pytest -q testler/test_puanla.py testler/test_taban.py
 ## 2. Nasıl çalıştırılır
 
 ```bash
-cd /arf/scratch/stakan/mlm
+cd /path/to/tr-dron-ek
 # tahmin üret (girdi: metin alanı olan JSON Lines)
 PYTHONPATH=src .venv/bin/python -m trdronek.taban.kural  veri/pilot/test.jsonl /tmp/kural.jsonl
 PYTHONPATH=src .venv/bin/python -m trdronek.taban.govde  veri/pilot/test.jsonl /tmp/govde.jsonl

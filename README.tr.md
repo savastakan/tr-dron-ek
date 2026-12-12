@@ -101,3 +101,9 @@ PYTHONPATH=src python -m trdronek.uret4 --kok . --cikis veri/egitim4
 - Kör `onay3` Ön Kayıt & Sonuç: [`docs/onay3/on-kayit.md`](docs/onay3/on-kayit.md), [`docs/onay3/sonuc.md`](docs/onay3/sonuc.md)
 - Tur 3 Raporu & Kör `onay2`: [`docs/rapor_tur3.md`](docs/rapor_tur3.md), [`docs/onay2/sonuc.md`](docs/onay2/sonuc.md)
 - Tur 2 Raporu & Kör `onay`: [`docs/rapor.md`](docs/rapor.md), [`docs/onay/sonuc.md`](docs/onay/sonuc.md)
+
+---
+
+## Lisans
+
+[MIT](LICENSE) © 2026 Savas Takan. Uçuş doğrulamasında kullanılan ArduCopter SITL ikilisi depoya dahil değildir; ArduPilot ayrıca GPLv3 ile lisanslıdır.

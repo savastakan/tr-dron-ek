@@ -125,7 +125,7 @@ Kör ikinci işaretçiyle yüksek uzlaşmayı korumak için şu yapılar veri k�
 
 ## 7. Okuma Sınırına Uyum ve Doğrulama Beyanı
 
-- Bu çalışma boyunca proje içinde **yalnızca** `/arf/scratch/stakan/mlm/docs/parcalar/01-veri.md` ve `/arf/scratch/stakan/mlm/src/trdronek/sema.py` dosyaları okunmuştur. Başka hiçbir proje dosyası açılmamış, listelenmemiş veya aranmamıştır.
-- Şema doğrulaması için sistemdeki `python3` ile `importlib.util.spec_from_file_location` kullanılarak doğrudan `/arf/scratch/stakan/mlm/src/trdronek/sema.py` yüklenmiş, `import trdronek` kullanılmamıştır.
-- Yalnızca `/arf/scratch/stakan/mlm/veri/onay2/onay2.jsonl`, `/arf/scratch/stakan/mlm/veri/onay2/yerler.txt` ve `/arf/scratch/stakan/mlm/veri/onay2/notlar.md` dosyaları oluşturulmuştur.
+- Bu çalışma boyunca proje içinde **yalnızca** `docs/parcalar/01-veri.md` ve `src/trdronek/sema.py` dosyaları okunmuştur. Başka hiçbir proje dosyası açılmamış, listelenmemiş veya aranmamıştır.
+- Şema doğrulaması için sistemdeki `python3` ile `importlib.util.spec_from_file_location` kullanılarak doğrudan `src/trdronek/sema.py` yüklenmiş, `import trdronek` kullanılmamıştır.
+- Yalnızca `veri/onay2/onay2.jsonl`, `veri/onay2/yerler.txt` ve `veri/onay2/notlar.md` dosyaları oluşturulmuştur.
 - Son doğrulama betiği şu kontrollerin tamamından sıfır hata ile geçmiştir: tam 500 öğe (200 çift + 100 tekil ret), 500/500 `sema.dogrula()` başarısı, 500/500 benzersiz ham ve normalize metin, 164 karşıtlık çiftinde `a.altin != b.altin`, 36 denetim çiftinde `a.altin == b.altin`, tüm geçerli `hedef` adlarının `yerler.txt` içinde yer alması, `yerler.txt`'deki 60 yer adının tamamının en az bir geçerli planda kullanılması ve `01-veri.md` örnekleriyle sıfır örtüşme.

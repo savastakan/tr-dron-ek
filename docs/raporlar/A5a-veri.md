@@ -56,7 +56,7 @@ Ret öğelerinin bütün sözcükleri `O` etiketlidir; adım sınıfı `{"eylem"
 | `testler/test_egitim2.py` | 10 test: değişmez dosyaların özetleri, yeniden üretilebilirlik, boyutlar, şema, gidiş-dönüş, `2:`/`adet` etiketleri, sızıntı, geliştirmenin ayrıklığı, yer havuzunun çözücüyle geri bulunması |
 
 ```bash
-cd /arf/scratch/stakan/mlm
+cd /path/to/tr-dron-ek
 .venv/bin/python -m trdronek.uret2 --kok . --cikis veri/egitim2     # ~40 sn (Zemberek yüklenir)
 cd src && ../.venv/bin/python -m trdronek.egitim2_rapor ..           # sızıntı + istatistik
 cd .. && .venv/bin/python -m pytest -q -p no:warnings testler/test_egitim2.py   # ~46 sn
@@ -64,7 +64,7 @@ cd .. && .venv/bin/python -m pytest -q -p no:warnings testler/test_egitim2.py   
 
 Önceki test dosyalarım da (`test_cekim`, `test_uret`, `test_zor`, `test_etiket`) çekim ve çözücü değişikliğinden sonra yeniden çalıştırıldı; 132 testin hepsi geçti. `veri/pilot/` ve `veri/zor/` dosyalarının SHA-256 özetleri görev başındakiyle aynı; bunu bir test denetliyor. Pilot üreticisi bayt düzeyinde aynı çıktıyı veriyor (`cmp` ile denetlendi).
 
-**Bir yanlış yazma ve düzeltmesi.** Bir deneme koşusunda çıktı yolunu yanlış verdim: `--kok ..` ile `--cikis ../veri/egitim2` birleşince yol proje dışına, `/arf/scratch/stakan/veri/egitim2` dizinine çıktı. Orada yalnız benim yazdığım beş dosya vardı; onları tek tek silip boş dizinleri kaldırdım. Başka bir şeye dokunulmadı.
+**Bir yanlış yazma ve düzeltmesi.** Bir deneme koşusunda çıktı yolunu yanlış verdim: `--kok ..` ile `--cikis ../veri/egitim2` birleşince yol proje dışına, `../veri/egitim2` dizinine çıktı. Orada yalnız benim yazdığım beş dosya vardı; onları tek tek silip boş dizinleri kaldırdım. Başka bir şeye dokunulmadı.
 
 ## 2. Sözcükler
 

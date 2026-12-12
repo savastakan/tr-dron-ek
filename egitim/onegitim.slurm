@@ -1,6 +1,6 @@
 #!/bin/bash
 # A4b ön eğitim: BPE ve ek tabanlı MLM aynı GPU'da paralel, koşu başına 45 dk.
-# Gönder: ssh -o BatchMode=yes cuda-ui 'cd /arf/scratch/stakan/mlm && sbatch egitim/onegitim.slurm'
+# Gönder: ssh -o BatchMode=yes cuda-ui 'cd /path/to/tr-dron-ek && sbatch egitim/onegitim.slurm'
 #SBATCH -J a4b-onegitim
 #SBATCH -p kolyoz-cuda
 #SBATCH -N 1
@@ -12,7 +12,7 @@
 #SBATCH -o calisma/slurm-onegitim-%j.out
 
 set -euo pipefail
-cd /arf/scratch/stakan/mlm
+cd "${SLURM_SUBMIT_DIR:-$PWD}"
 export PYTHONPATH=src
 nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv
 .venv/bin/python -c "import torch; print(torch.__version__, torch.cuda.is_available(), torch.cuda.get_device_name(0))"

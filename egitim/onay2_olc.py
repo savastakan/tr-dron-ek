@@ -31,7 +31,7 @@ ONAY2 = KOK / "veri" / "onay2" / "onay2.jsonl"
 YERLER2 = KOK / "veri" / "onay2" / "yerler.txt"
 CIKTI = KOK / "calisma" / "onay2"
 DONDURMA = KOK / "docs" / "onay2" / "dondurma_tur3.sha256"
-SEAL_PY = "/arf/home/stakan/miniconda3/envs/seal/bin/python"
+SEAL_PY = os.environ.get("SEAL_PY", sys.executable)  # transformers kurulu ortam (BERTurk öğretmeni)
 VENV_PY = str(KOK / ".venv" / "bin" / "python")
 
 sys.path.insert(0, str(KOK / "egitim"))
@@ -185,7 +185,7 @@ def main():
         melez_v1_tah.append(mlz)
 
     # 3) BERTurk Öğretmen (CPU/GPU tek seferlik tahmin)
-    snap_glob = sorted(Path("/arf/home/stakan/.cache/huggingface/hub/models--dbmdz--bert-base-turkish-cased/snapshots").glob("*"))
+    snap_glob = sorted((Path(os.environ.get("HF_HOME", Path.home() / ".cache" / "huggingface")) / "hub" / "models--dbmdz--bert-base-turkish-cased" / "snapshots").glob("*"))
     og_snap = str(snap_glob[0])
     calistir([SEAL_PY, "egitim/ogretmen.py", "--model", og_snap, "--cikti", "calisma/tur3/ogretmen",
               "--sadece-tahmin", "--tahmin-ek", "onay2:veri/onay2/onay2.jsonl:veri/onay2/yerler.txt"])

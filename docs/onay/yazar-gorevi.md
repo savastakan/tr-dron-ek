@@ -11,7 +11,7 @@ Bu projede yalnızca şu dosyaları okuyabilirsin:
 
 Bunların dışında hiçbir dosyayı açma, listeleme, arama: `src/` altındaki öteki dosyalar, `veri/`, `docs/raporlar/`, `docs/tasarim.md`, `calisma/`, `egitim/`, `testler/`. Gerekçe: yazacağın küme, var olan sistemlerden ve verilerden bağımsız olmalı; bunlardan birini görürsen ölçüm geçersiz olur. Yanlışlıkla bir şey görürsen raporunda yaz.
 
-Yazabileceğin yollar: `veri/onay/onay.jsonl`, `veri/onay/yerler.txt`, `veri/onay/notlar.md`. Python gerekirse `/arf/scratch/stakan/mlm/.venv/bin/python`. Paket kurma, GPU ya da Slurm kullanma.
+Yazabileceğin yollar: `veri/onay/onay.jsonl`, `veri/onay/yerler.txt`, `veri/onay/notlar.md`. Python gerekirse `.venv/bin/python`. Paket kurma, GPU ya da Slurm kullanma.
 
 ## Ne yazacaksın
 

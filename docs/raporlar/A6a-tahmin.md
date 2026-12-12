@@ -9,7 +9,7 @@ Yalnızca şu dosyalar yazıldı: `egitim/tahmin.py`, `testler/test_tahmin.py`, 
 ## 1. Betik
 
 ```bash
-cd /arf/scratch/stakan/mlm
+cd /path/to/tr-dron-ek
 PYTHONPATH=src .venv/bin/python egitim/tahmin.py --kosu calisma/tur2/ek2_t0 \
     --girdi <girdi.jsonl> --yer <yer_sozlugu.txt> --cikti <dizin> [--ad <küme adı>] [--is-parcacigi 4]
 ```

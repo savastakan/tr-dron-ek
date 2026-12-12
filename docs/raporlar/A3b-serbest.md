@@ -16,7 +16,7 @@ Tarih: 9 Aralık 2026. Yazılan yollar: `veri/zor/serbest.jsonl`, `veri/zor/serb
 ## Nasıl doğrulanır
 
 ```bash
-cd /arf/scratch/stakan/mlm
+cd /path/to/tr-dron-ek
 .venv/bin/python -c "
 import json,sys; sys.path.insert(0,'src'); from trdronek.sema import dogrula
 O=[json.loads(l) for l in open('veri/zor/serbest.jsonl',encoding='utf-8')]

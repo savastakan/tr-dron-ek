@@ -94,11 +94,11 @@ Kök bölünmesi (ikisi de test kümelerinden bağımsız):
 ## 2. Çalıştırma
 
 ```bash
-cd /arf/scratch/stakan/mlm; export PYTHONPATH=src
+cd /path/to/tr-dron-ek; export PYTHONPATH=src
 .venv/bin/python egitim/tokenizer_ek2.py veri/egitim2/egitim.jsonl      # tok_ek2.json + kök ölçümü
 .venv/bin/python egitim/onegitim_veri.py ek2
-ssh -o BatchMode=yes cuda-ui 'cd /arf/scratch/stakan/mlm && sbatch egitim/tur2_is1.slurm'  # ek2 ön eğitim + BPE taraması
-ssh -o BatchMode=yes cuda-ui 'cd /arf/scratch/stakan/mlm && sbatch egitim/tur2_is2.slurm'  # ek2 taraması + 8 ana koşu
+ssh -o BatchMode=yes cuda-ui 'cd /path/to/tr-dron-ek && sbatch egitim/tur2_is1.slurm'  # ek2 ön eğitim + BPE taraması
+ssh -o BatchMode=yes cuda-ui 'cd /path/to/tr-dron-ek && sbatch egitim/tur2_is2.slurm'  # ek2 taraması + 8 ana koşu
 .venv/bin/python egitim/olc2.py                                         # calisma/tur2/olcum.json
 .venv/bin/python -m pytest -q testler/test_model.py                     # 13 passed
 ```
