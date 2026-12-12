@@ -121,6 +121,19 @@ PYTHONPATH=src python -m trdronek.uret4 --kok . --cikis veri/egitim4
 ### 5. English Documentation
 Every Markdown document under `docs/` and `veri/` has an English translation next to it with the `.en.md` extension (e.g. [`docs/rapor_tur4.en.md`](docs/rapor_tur4.en.md)). The Turkish originals are authoritative; pre-registered and SHA-256-frozen records are left unchanged. Code identifiers and comments remain in Turkish.
 
+Metric abbreviations used in the English docs:
+
+| Abbrev. | Turkish original | Meaning |
+|---|---|---|
+| PA | ÇD (çift doğruluğu) | Pair accuracy: both members of a minimal pair parsed correctly |
+| ESM | TYE | Exact structure match |
+| EAM | TEE | Exact action match |
+| WE | YY (yanlış yürütme) | Wrong execution: wrong plan executed (not rejected) |
+| NF | OÇ (olumsuzluk çevirme) | Negation flip |
+| RE | RetY (ret yürütme) | Reject executed: an item that must be rejected is executed |
+| DER | THO (tehlikeli hata oranı) | Dangerous error rate |
+| CI | GA (güven aralığı) | Confidence interval |
+
 ---
 
 ## License
