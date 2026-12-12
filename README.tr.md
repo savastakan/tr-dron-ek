@@ -62,7 +62,6 @@ Tüm sistemler `docs/onay3/dondurma_tur4.sha256` ile dondurulduktan sonra yalıt
 ├── veri/                  # Pilot, zorlayıcı (zor/) ve bağımsız kör doğrulama kümeleri (onay, onay2, onay3) + tokenizer'lar
 ├── calisma/tur4/mcu/      # Paketlenmiş <1 MiB .tdk MCU modelleri (v4_bpe_t0.tdk, v4_ek2_t0.tdk) ve MCU raporu
 ├── docs/                  # Tasarım belgeleri, Tur 2–4 raporları, ön kayıtlar ve SHA-256 dondurma özetleri
-├── makale/                # 8 sayfalık derlenmiş Türkçe akademik makale (trdronek_makale.pdf), .tex, .bib ve vektör şekiller
 └── testler/               # 397 birim, şema, kural, model, nicemleme ve C99 MCU testi
 ```
 
@@ -88,15 +87,8 @@ Hazır `< 1 MiB` ikili modeller `calisma/tur4/mcu/v4_bpe_t0.tdk` (`1007,9 KB`) v
 PYTHONPATH=src python -m trdronek.uret4 --kok . --cikis veri/egitim4
 ```
 
-### 4. Makale ve Şekiller
-- Derlenmiş makale: [`makale/trdronek_makale.pdf`](makale/trdronek_makale.pdf)
-- Şekilleri yeniden üretme: `python makale/sekiller_uret.py`
-- XeLaTeX derleme:
-  ```bash
-  cd makale && xelatex trdronek_makale.tex && bibtex trdronek_makale && xelatex trdronek_makale.tex && xelatex trdronek_makale.tex
-  ```
 
-### 5. Raporlar ve Doğrulama Kayıtları
+### 4. Raporlar ve Doğrulama Kayıtları
 - Tur 4 Raporu: [`docs/rapor_tur4.md`](docs/rapor_tur4.md)
 - Kör `onay3` Ön Kayıt & Sonuç: [`docs/onay3/on-kayit.md`](docs/onay3/on-kayit.md), [`docs/onay3/sonuc.md`](docs/onay3/sonuc.md)
 - Tur 3 Raporu & Kör `onay2`: [`docs/rapor_tur3.md`](docs/rapor_tur3.md), [`docs/onay2/sonuc.md`](docs/onay2/sonuc.md)

@@ -86,7 +86,6 @@ All systems were frozen with `docs/onay3/dondurma_tur4.sha256`, then evaluated o
 ├── veri/                  # Pilot, hard (zor/) and independent blind validation sets (onay, onay2, onay3) + tokenizers
 ├── calisma/tur4/mcu/      # Packed <1 MiB .tdk MCU models (v4_bpe_t0.tdk, v4_ek2_t0.tdk) and MCU report
 ├── docs/                  # Design documents, Round 2–4 reports, pre-registrations and SHA-256 freeze digests
-├── makale/                # Compiled 8-page Turkish paper (trdronek_makale.pdf), .tex, .bib and vector figures
 └── testler/               # 397 unit, schema, rule, model, quantization and C99 MCU tests
 ```
 
@@ -112,16 +111,18 @@ Ready-made `< 1 MiB` binary models are in `calisma/tur4/mcu/v4_bpe_t0.tdk` (`100
 PYTHONPATH=src python -m trdronek.uret4 --kok . --cikis veri/egitim4
 ```
 
-### 4. Paper and Figures
-- Compiled paper (Turkish): [`makale/trdronek_makale.pdf`](makale/trdronek_makale.pdf)
-- Regenerate figures: `python makale/sekiller_uret.py`
-- Build with XeLaTeX:
-  ```bash
-  cd makale && xelatex trdronek_makale.tex && bibtex trdronek_makale && xelatex trdronek_makale.tex && xelatex trdronek_makale.tex
-  ```
 
-### 5. Reports and Validation Records (Turkish)
+### 4. Reports and Validation Records (Turkish)
 - Round 4 report: [`docs/rapor_tur4.md`](docs/rapor_tur4.md)
 - Blind `onay3` pre-registration & results: [`docs/onay3/on-kayit.md`](docs/onay3/on-kayit.md), [`docs/onay3/sonuc.md`](docs/onay3/sonuc.md)
 - Round 3 report & blind `onay2`: [`docs/rapor_tur3.md`](docs/rapor_tur3.md), [`docs/onay2/sonuc.md`](docs/onay2/sonuc.md)
 - Round 2 report & blind `onay`: [`docs/rapor.md`](docs/rapor.md), [`docs/onay/sonuc.md`](docs/onay/sonuc.md)
+
+### 5. English Documentation
+Every Markdown document under `docs/` and `veri/` has an English translation next to it with the `.en.md` extension (e.g. [`docs/rapor_tur4.en.md`](docs/rapor_tur4.en.md)). The Turkish originals are authoritative; pre-registered and SHA-256-frozen records are left unchanged. Code identifiers and comments remain in Turkish.
+
+---
+
+## License
+
+[MIT](LICENSE) © 2026 Savas Takan. The ArduCopter SITL binary used for flight validation is not included; ArduPilot is licensed separately under GPLv3.

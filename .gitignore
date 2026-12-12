@@ -48,3 +48,6 @@ makale/*.log
 makale/*.out
 makale/*.synctex.gz
 makale/*.toc
+
+# Makale (dergiye gönderilecek; depoda tutulmaz)
+makale/
