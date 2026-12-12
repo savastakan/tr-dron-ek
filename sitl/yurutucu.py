@@ -398,8 +398,11 @@ def hedefe_bak(a, hedef, **_):
 
 
 def foto(a, adet=1, aralik_s=None, **_):
-    a.long(M.MAV_CMD_IMAGE_START_CAPTURE, 0, aralik_s or 0, adet, 0)
-    a.sim_bekle((aralik_s or 0) * adet + 1.0)
+    # ArduPilot çoklu çekimde 0 s aralığı reddeder (AP_Camera::take_multiple_pictures);
+    # aralık verilmemişse çoklu çekim için 1 s kullan
+    aralik = aralik_s or (1.0 if (adet or 1) > 1 else 0)
+    a.long(M.MAV_CMD_IMAGE_START_CAPTURE, 0, aralik, adet, 0)
+    a.sim_bekle(aralik * (adet or 1) + 1.0)
 
 
 def video_baslat(a, **_):

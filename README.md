@@ -112,13 +112,21 @@ PYTHONPATH=src python -m trdronek.uret4 --kok . --cikis veri/egitim4
 ```
 
 
-### 4. Reports and Validation Records (Turkish)
+### 4. Live Trial in ArduCopter SITL
+Type a Turkish command → `Kural-v3` turns it into a plan → ArduCopter SITL flies it (building SITL: [`docs/sitl-kullanim.en.md`](docs/sitl-kullanim.en.md)):
+```bash
+pip install pymavlink
+PYTHONPATH=src python sitl/canli.py                      # interactive: > 10 metreye kalk
+PYTHONPATH=src python sitl/demo_ucus.py --png demo.png   # 7-command demo flight + plot
+```
+
+### 5. Reports and Validation Records (Turkish)
 - Round 4 report: [`docs/rapor_tur4.md`](docs/rapor_tur4.md)
 - Blind `onay3` pre-registration & results: [`docs/onay3/on-kayit.md`](docs/onay3/on-kayit.md), [`docs/onay3/sonuc.md`](docs/onay3/sonuc.md)
 - Round 3 report & blind `onay2`: [`docs/rapor_tur3.md`](docs/rapor_tur3.md), [`docs/onay2/sonuc.md`](docs/onay2/sonuc.md)
 - Round 2 report & blind `onay`: [`docs/rapor.md`](docs/rapor.md), [`docs/onay/sonuc.md`](docs/onay/sonuc.md)
 
-### 5. English Documentation
+### 6. English Documentation
 Every Markdown document under `docs/` and `veri/` has an English translation next to it with the `.en.md` extension (e.g. [`docs/rapor_tur4.en.md`](docs/rapor_tur4.en.md)). The Turkish originals are authoritative; pre-registered and SHA-256-frozen records are left unchanged. Code identifiers and comments remain in Turkish.
 
 Metric abbreviations used in the English docs:

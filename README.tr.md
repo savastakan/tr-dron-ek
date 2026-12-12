@@ -88,7 +88,15 @@ PYTHONPATH=src python -m trdronek.uret4 --kok . --cikis veri/egitim4
 ```
 
 
-### 4. Raporlar ve Doğrulama Kayıtları
+### 4. ArduCopter SITL'de Canlı Deneme
+Türkçe komut yaz → `Kural-v3` plana çevirsin → ArduCopter SITL uçursun (SITL derleme adımları: [`docs/sitl-kullanim.md`](docs/sitl-kullanim.md)):
+```bash
+pip install pymavlink
+PYTHONPATH=src python sitl/canli.py                      # etkileşimli: > 10 metreye kalk
+PYTHONPATH=src python sitl/demo_ucus.py --png demo.png   # 7 komutluk demo uçuşu + grafik
+```
+
+### 5. Raporlar ve Doğrulama Kayıtları
 - Tur 4 Raporu: [`docs/rapor_tur4.md`](docs/rapor_tur4.md)
 - Kör `onay3` Ön Kayıt & Sonuç: [`docs/onay3/on-kayit.md`](docs/onay3/on-kayit.md), [`docs/onay3/sonuc.md`](docs/onay3/sonuc.md)
 - Tur 3 Raporu & Kör `onay2`: [`docs/rapor_tur3.md`](docs/rapor_tur3.md), [`docs/onay2/sonuc.md`](docs/onay2/sonuc.md)
