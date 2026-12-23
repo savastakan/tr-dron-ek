@@ -1,0 +1,504 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{cite}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{xcolor}
+\usepackage{url}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,fit}
+
+\newcommand{\tr}[1]{\textit{#1}}
+\newcommand{\gl}[1]{`#1'}
+\newcommand{\act}[1]{\texttt{\small #1}}
+
+\begin{document}
+
+\title{One Suffix, Opposite Flight: A Sub-1\,MiB Safety-Gated Turkish UAV Command Parser
+with SITL Flight Validation}
+
+\author{\IEEEauthorblockN{Savaş Takan}
+\IEEEauthorblockA{\textit{\{Department, Institution --- to be completed\}}\\
+\{City\}, Türkiye\\
+\{e-mail\}}}
+
+\maketitle
+
+\begin{abstract}
+In Turkish, a single agglutinative suffix can invert the physical intent of a drone command:
+\tr{in} \gl{land} versus \tr{inme} \gl{do not land}, or \tr{iskeleye inince fotoğraf çek}
+\gl{take a photo once you land on the pier} versus \tr{iskeleye inmeden fotoğraf çek}
+\gl{take a photo without landing on the pier}. We study offline parsing of such commands into
+closed, executable flight plans on microcontrollers with less than 1\,MiB of Flash. We contribute
+(i) a minimal-pair benchmark with a closed 15-action schema mapped to MAVLink and six explicit
+rejection reasons; (ii) a 961,616-parameter true-\texttt{int8} Transformer with a 9.2\,KB
+character-suffix module that occupies 993.9--1007.9\,KB including its tokenizer; (iii) a
+morphology-aware rule parser with a safety lock and a safety-gated hybrid that never lets the
+neural model override a locked rejection; (iv) a zero-\texttt{malloc} C99 runtime; and (v)
+execution-based validation in ArduCopter software-in-the-loop (SITL) simulation. On a frozen,
+isolated 500-item blind set (200 minimal pairs), the \texttt{int8} student reaches 91.0\% pair
+accuracy, exceeding its 110M-parameter BERTurk teacher (90.5\%) with lower wrong-execution
+(5.5\% vs.\ 8.0\%). The rule parser reaches 99.0\% and the hybrid 99.5\% with 0.0\% negation
+flips. The C99 runtime reproduces all 500 PyTorch plans with a maximum logit difference of
+$1.81\times10^{-5}$ and 183.3\,KB static SRAM. In 173 SITL flights, the rule and hybrid systems
+achieve 100\% (36/36) physical pair accuracy.
+\end{abstract}
+
+\begin{IEEEkeywords}
+natural language command parsing, Turkish morphology, TinyML, unmanned aerial vehicles,
+safety, quantization, ArduPilot SITL
+\end{IEEEkeywords}
+
+%======================================================================
+\section{Introduction}
+%======================================================================
+
+Spoken or typed natural-language commands are an attractive interface for small unmanned aerial
+vehicles (UAVs), but they are only acceptable if misunderstandings cannot produce dangerous
+motion. Cloud-based language models are unsuitable for many field deployments because of
+connectivity, latency and privacy constraints; the parser should run on the vehicle or on the
+remote controller, i.e.\ on a microcontroller (MCU) with roughly 1\,MiB of Flash and a few hundred
+kilobytes of SRAM.
+
+Turkish makes this setting unusually demanding. It is agglutinative: negation (\tr{-mA}), case
+(\tr{-(y)A}, \tr{-DAn}, \tr{-DA}, \tr{-(y)I}), mood and ability (\tr{-(y)AbIl}, \tr{-AmA},
+\tr{-mAlI}), temporal and conditional converbs (\tr{-(y)IncA}, \tr{-mAdAn}, \tr{-sA}) and the
+question particle \tr{mI} are all realized as suffixes \cite{oflazer1994turkish}. A single suffix
+can therefore turn \gl{land} into \gl{hover}, \gl{approach the building} into \gl{move away from
+the building}, a relative climb of five metres (\tr{beş metre çık}) into an absolute altitude of
+five metres (\tr{beş metreye çık}), or a command into a status question that must not be executed
+(\tr{iner misin?} \gl{will you land?} versus \tr{iniyor musun?} \gl{are you landing?}). Pretrained
+language models are known to be insensitive to negation \cite{ettinger2020bert,kassner2020negated};
+in a flight controller, such insensitivity becomes a safety problem.
+
+This paper presents TR-Dron-Ek, an offline Turkish UAV command parser designed around these
+\emph{one-suffix} contrasts. Our contributions are:
+\begin{itemize}
+\item A closed command schema (15 actions, at most three ordered steps, six rejection reasons)
+mapped to MAVLink \cite{koubaa2019mavlink}, and a minimal-pair benchmark organized by suffix
+category, including an isolated, SHA-256-frozen 500-item blind validation set.
+\item A 961,616-parameter Transformer with factorized embeddings \cite{lan2020albert}, a
+character-suffix module and step-indexed word tagging, distilled from a BERTurk teacher
+\cite{schweter2020berturk,hinton2015distilling} and quantized to true \texttt{int8} weights below
+1\,MiB including the tokenizer.
+\item A morphology-aware rule parser with a \emph{safety lock}, and a hybrid in which the neural
+model may only fill \emph{soft} rule rejections above a calibrated confidence threshold.
+\item A zero-\texttt{malloc} C99 inference engine verified bit-for-bit against PyTorch, and an
+execution-based evaluation in which predicted plans are flown in ArduCopter SITL \cite{ardupilot}
+and scored by physical state predicates.
+\end{itemize}
+
+%======================================================================
+\section{Related Work}
+%======================================================================
+
+\textbf{Language-to-action for robots.} Grounding natural-language commands to robot actions has
+a long history, from probabilistic grounding graphs for navigation and manipulation
+\cite{tellex2011understanding} to slot-filling spoken language understanding such as ATIS
+\cite{hemphill1990atis}. Embedded, private-by-design voice assistants (e.g.\ Snips
+\cite{coucke2018snips}) showed that intent and slot parsing can run on device, but they target
+morphologically simpler languages and do not treat misinterpretation as a physical safety event.
+
+\textbf{Minimal pairs and negation.} Contrast sets \cite{gardner2020contrast} and minimal-pair
+benchmarks such as BLiMP \cite{warstadt2020blimp} probe whether models respond to small,
+meaning-changing edits. Pretrained transformers often fail to distinguish affirmative from negated
+statements \cite{ettinger2020bert,kassner2020negated}. We adopt the minimal-pair methodology but
+score pairs by the correctness of executable plans, and we report negation flips and the execution
+of commands that should be rejected as first-class safety metrics.
+
+\textbf{TinyML and quantization.} Integer-only inference \cite{jacob2018quantization} and
+optimized MCU kernels \cite{lai2018cmsisnn} enable neural networks on Cortex-M and similar
+devices \cite{warden2019tinyml}. Compact Transformers rely on factorized embeddings
+\cite{lan2020albert} and knowledge distillation \cite{hinton2015distilling}. Turkish NLP
+typically uses large BERT-style models \cite{devlin2019bert,schweter2020berturk} and
+morphological analyzers such as Zemberek \cite{akin2007zemberek}; we are not aware of a Turkish
+command parser that fits within 1\,MiB and is validated by flight execution.
+
+%======================================================================
+\section{Task and Benchmark}
+%======================================================================
+
+\subsection{Closed plan schema}
+
+The parser maps a sentence to a \emph{plan}: an ordered list of at most three actions, or a single
+\act{REDDET} (reject). The 15 actions and their MAVLink realizations are listed in
+Table~\ref{tab:schema}. Commands that could bring the vehicle down through a single parsing error
+(in-flight disarm, flight termination, direct mode change) are deliberately excluded and receive
+\act{REDDET(kapsam\_disi)}. A negative imperative (\tr{inme} \gl{do not land}) maps to
+\act{BEKLE} (hold), which never starts a new motion. Rejection reasons are \act{anlasilmadi}
+(unparseable or corrupted distinguishing suffix), \act{eksik\_arguman} (missing mandatory argument
+or out-of-lexicon place), \act{kapsam\_disi} (out of scope, e.g.\ conditions requiring telemetry
+monitoring), \act{soru} (status question), \act{teyit} (suggestion requiring confirmation) and
+\act{celiski} (contradiction). Places come from a closed lexicon whose coordinates are part of the
+mission configuration; numbers are parsed deterministically.
+
+\begin{table}[t]
+\centering
+\caption{Closed action set and its MAVLink realization in the SITL executor.}
+\label{tab:schema}
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Action & Arguments & MAVLink realization \\
+\midrule
+\act{KALK} (take off) & altitude & \texttt{ARM\_DISARM}, \texttt{NAV\_TAKEOFF} \\
+\act{IN} (land) & target? & \texttt{DO\_REPOSITION}$^\dagger$, \texttt{LAND} \\
+\act{EVE\_DON} (return) & -- & \texttt{NAV\_RETURN\_TO\_LAUNCH} \\
+\act{BEKLE} (hold) & duration? & mode logic (GUIDED/BRAKE) \\
+\act{DEVAM} (resume) & -- & re-issue last target \\
+\act{HAREKET} (move) & direction, dist. & \texttt{DO\_REPOSITION}$^\dagger$ \\
+\act{IRTIFA} (altitude) & altitude & \texttt{DO\_REPOSITION}$^\dagger$ \\
+\act{YAKLAS} (approach) & target, dist.? & \texttt{DO\_REPOSITION}$^\dagger$ \\
+\act{UZAKLAS} (move away) & target, dist. & \texttt{DO\_REPOSITION}$^\dagger$ \\
+\act{DON} (yaw) & angle, rel., dir. & \texttt{CONDITION\_YAW} \\
+\act{HEDEFE\_BAK} (look) & target & \texttt{DO\_SET\_ROI\_LOCATION} \\
+\act{FOTO} (photo) & count, interval? & \texttt{IMAGE\_START\_CAPTURE} \\
+\act{VIDEO\_BASLAT/DURDUR} & -- & \texttt{VIDEO\_START/STOP\_CAPT.} \\
+\act{HIZ} (speed) & m/s & \texttt{DO\_CHANGE\_SPEED} \\
+\act{REDDET} (reject) & reason & no command sent \\
+\bottomrule
+\multicolumn{3}{@{}l}{\scriptsize $^\dagger$Sent as \texttt{COMMAND\_INT}; see Section~\ref{sec:sitl}.}
+\end{tabular}
+\end{table}
+
+\subsection{Suffix categories and minimal pairs}
+
+The two members of a minimal pair differ by a single suffix (or a case suffix together with the
+predicate it licenses) and have different gold plans. Pairs are grouped into six categories:
+\emph{case} (\tr{binaya yaklaş} \gl{approach the building} / \tr{binadan uzaklaş} \gl{move away
+from the building}), \emph{mood} (\tr{inebilirsin} \gl{you may land} / \tr{inemezsin} \gl{you
+cannot land}), \emph{negation}, \emph{number and measure} (\tr{beş metre çık} / \tr{beş metreye
+çık}), \emph{question} (\tr{kalkalım} \gl{let's take off} / \tr{kalkalım mı?} \gl{shall we take
+off?}) and \emph{time and condition} (\tr{kuleye varınca in} \gl{land once you reach the tower} /
+\tr{kuleye varmadan in} \gl{land before reaching the tower}). Control pairs, whose suffix changes
+but whose plan does not (\tr{inmez misin?} \gl{won't you land?} is still a request to land), guard
+against shortcut rules such as \gl{any \tr{-mA} means hold}.
+
+\subsection{Training data and evaluation sets}
+
+Training data are generated compositionally with a morphological generator: the final generator
+(\texttt{uret4}) produces 76,200 training and 2,515 development items with 100\% round-trip
+consistency, including 14,901 two-step and 1,452 three-step plans covering all 15 actions and
+16,626 rejection examples. Place names are split disjointly between training, development and
+test. In addition to a pilot test set (804 items), development used several \emph{seen} stress
+sets: free-form text (300), noise and ASCII folding (1,104), long and reordered sentences (480),
+unseen templates (720), unseen words and places (720) and corrupted suffixes (229).
+
+The confirmatory set \texttt{onay3} contains 500 hand-written items: 200 minimal pairs and 100
+single rejection items, using 60 place names that were never seen during development. It was
+written by an isolated author with access only to the schema specification and re-labelled by a
+second isolated annotator without access to the gold labels; agreement was 500/500 on plans and on
+rejection reasons. Eighteen items with exact normalized overlap with the training data were
+identified, and a 461-item (182-pair) zero-overlap subset is reported separately. All systems were
+frozen with SHA-256 digests (31 files) before \texttt{onay3} was evaluated once.
+
+%======================================================================
+\section{Systems}
+%======================================================================
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[
+  node distance=4mm and 3mm,
+  box/.style={draw, rounded corners=2pt, align=center, font=\scriptsize, minimum height=6mm, inner sep=2pt},
+  arr/.style={-{Stealth[length=1.6mm]}, thin}]
+\node[box] (txt) {Turkish\\command};
+\node[box, right=of txt] (rule) {Kural-v3\\rule parser};
+\node[box, below=of rule] (nn) {Model-v4\\\texttt{int8}, $<$1\,MiB};
+\node[box, right=of rule, xshift=1mm] (gate) {Safety\\gate};
+\node[box, right=of gate] (plan) {Plan or\\\act{REDDET}};
+\node[box, right=of plan] (exec) {Executor\\MAVLink};
+\node[box, below=of exec] (sitl) {ArduCopter\\SITL};
+\draw[arr] (txt) -- (rule);
+\draw[arr] (txt) |- (nn);
+\draw[arr] (rule) -- (gate);
+\draw[arr] (nn) -| (gate);
+\draw[arr] (gate) -- (plan);
+\draw[arr] (plan) -- (exec);
+\draw[arr] (exec) -- (sitl);
+\end{tikzpicture}
+\caption{TR-Dron-Ek pipeline. The rule parser answers first; the neural model's plan and
+confidence are used only for soft rule rejections and only above a calibrated threshold.}
+\label{fig:pipeline}
+\end{figure}
+
+\subsection{Rule parser with safety lock (Kural-v3)}
+
+The rule parser analyses each word into a root and a suffix chain (negation, case, mood,
+converbs, question particle, person), recognizes number words, units and the closed place lexicon
+including consonant alternation (\tr{direk}$\rightarrow$\tr{direğe}), and assembles up to three
+ordered steps; converbs such as \tr{-(y)IncA} and \tr{-mAdAn} determine step order and inclusion.
+Each rejection carries a flag stating whether it is \emph{locked}. Locked rejections cover corrupted
+suffixes, roots or units, unknown or deictic places (\tr{oraya} \gl{to there}), contradictions
+within a sentence (\tr{hem sola hem sağa} \gl{both left and right}; \tr{in} with \tr{kalk}),
+out-of-scope requests, status questions and confirmation requests. The fourth version adds
+contradiction checks over opposite directions and action families, a wider unknown-place lock, the
+negative colloquial imperative \tr{-mAsAnA} (\tr{inmesene}), and unit handling such as cm/s.
+
+\subsection{Sub-1\,MiB neural parser (Model-v4)}
+
+\textbf{Architecture.} A 6-layer Transformer encoder ($d{=}120$, 4 heads, FFN 288, maximum length
+128) with factorized embeddings ($V{=}4096$, $e{=}40$) \cite{lan2020albert}. Three learned
+attention queries pool the encoder output into three step representations. Heads predict the first
+step (15 actions plus 6 rejection reasons), the second and third steps (15 actions plus
+\emph{none}), direction, relativity and turn direction, and a step-indexed label for every word
+(46 labels such as \texttt{1:hedef}, \texttt{2:mesafe\_m.birim}). A deterministic decoder, shared
+with the rule parser, turns step classes and word labels into a plan and converts number words and
+units to values. Eight binary surface cues and a character-suffix module complete the model: the
+last six characters of each word are embedded ($48{\times}12$) and projected into the encoder
+through a zero-initialized layer, adding 9,216 parameters. The model has 961,616 parameters.
+
+\textbf{Tokenizers.} We compare a 4096-piece BPE vocabulary \cite{sennrich2016bpe} with a
+morpheme-based vocabulary (\emph{Ek2}) built from roots, suffix pieces and sub-root pieces.
+
+\textbf{Training.} The encoder is pre-trained with masked language modelling on Turkish Wikipedia
+mixed with training-split command text, using suffix-focused masking (28\% masking probability for
+word-internal suffix pieces versus 10\% for roots). Fine-tuning on the compositional data combines
+cross-entropy on all heads, logit distillation from a fine-tuned BERTurk teacher
+\cite{schweter2020berturk,hinton2015distilling} (111M parameters), a $1.5\times$ weight on
+non-\emph{none} second/third steps and on step-2/3 word labels, a minimal-pair discrimination
+penalty on steps 1 and 2, stochastic weight averaging \cite{izmailov2018swa}, and temperature
+calibration \cite{guo2017calibration}.
+
+\textbf{Quantization and budget.} Weights are stored as true \texttt{int8} with fp16 scales. For
+the Ek2 model, 951,856\,B of \texttt{int8} weights, 19,876\,B of scales and 19,520\,B of fp16
+parameters (991,252\,B) plus a 26,540\,B tokenizer give 1,017,792\,B (993.9\,KB); the BPE model
+with a 40,800\,B tokenizer occupies 1,032,052\,B (1007.9\,KB). Both are below 1\,MiB
+(1,048,576\,B).
+
+\subsection{Safety-gated hybrid (Melez-v3)}
+
+The hybrid applies three rules in order: (1) if the rule parser returns a plan, it is executed;
+(2) if the rule parser returns a \emph{locked} rejection, the rejection is kept and the model is
+never consulted; (3) only for a soft rejection (a clean sentence whose verb or structure is not
+covered by the rules) is the model's plan accepted, and only if its calibrated confidence is at
+least $\tau$. The threshold is selected on the seen development sets only ($\tau{=}0.55$ for Ek2,
+$0.85$ for BPE), in the spirit of selective classification \cite{geifman2017selective}.
+
+\subsection{Zero-allocation C99 runtime}
+
+The packed model (\texttt{.tdk}) is executed by a C99 engine that performs no dynamic allocation:
+a 156.6\,KB activation arena, a 21.9\,KB model index and a 9.2\,KB output buffer are static. The
+engine's code is 6.3\,KB at \texttt{-Os}. A pure-C tokenizer is also provided.
+
+%======================================================================
+\section{Execution-Based Validation in SITL}
+\label{sec:sitl}
+%======================================================================
+
+\textbf{Executor.} Plans are executed with pymavlink against the ArduCopter~4.7.3 SITL binary in a
+fixed scene of named places inside a 150\,m geofence. The executor sets
+\texttt{WP\_YAW\_BEHAVIOR}~0 so that only \act{DON} and \act{HEDEFE\_BAK} change heading, and a
+scripting-backend virtual camera with a small Lua script reports photo and video state.
+
+\textbf{Mapping findings.} Sending the nominal MAVLink mapping unchanged revealed several
+discrepancies in ArduPilot 4.7.3, each confirmed three times: \texttt{DO\_REPOSITION} via
+\texttt{COMMAND\_LONG} returns \emph{unsupported} (it works via \texttt{COMMAND\_INT} with the
+change-mode flag); \texttt{NAV\_LAND} ignores target coordinates, so targeted landing is
+implemented as reposition-then-land; \texttt{DO\_PAUSE\_CONTINUE} does not stop LAND or RTL, so
+\act{BEKLE} switches to GUIDED, or to BRAKE while moving; \texttt{DO\_CHANGE\_SPEED} is reset by the
+next reposition and must be re-sent; and video commands require the scripting camera backend. With
+these corrections, all 33 action scenarios with gold plans passed in $3{\times}$ repetition, with
+worst-case deviations of 0.16\,m horizontally, 0.03\,m in altitude and 2.6$^\circ$ in heading.
+
+\textbf{State predicates.} A gold plan is propagated from the first telemetry sample to an
+expected final state, which is compared with the observed one: airborne/landed status, horizontal
+position ($<$2\,m), altitude ($<$1\,m), heading ($<$10$^\circ$), monotonic retreat for
+\act{UZAKLAS}, photo count, video state, cruise speed ($\pm$20\%), and for gold rejections, that no
+command was sent. All ten deliberately wrong plans (e.g.\ \act{IN}$\rightarrow$\act{BEKLE},
+\act{UZAKLAS}$\rightarrow$\act{YAKLAS}) were caught.
+
+\textbf{Interactive use.} The same executor can be driven interactively: a Turkish command is
+parsed and flown in a running SITL instance, optionally visualized in FlightGear.
+
+%======================================================================
+\section{Experimental Setup}
+%======================================================================
+
+\textbf{Metrics.} \emph{Pair accuracy} (PA) counts a minimal pair as correct only if both members'
+plans are exactly correct. We also report exact structure match (ESM), \emph{wrong execution}
+(WE; a non-gold plan executed rather than rejected), \emph{negation flip} (NF) and \emph{reject
+executed} (RE; share of the 140 gold-reject items for which a plan is executed). Neural results are
+means over three fine-tuning seeds; intervals are 95\% pair-level bootstrap intervals.
+
+\textbf{Flight evaluation.} From \texttt{onay3}, 100 items were sampled with stratification
+(6 pairs per category and 7 single rejections per rejection type), giving 36 pairs and 38
+gold-reject items. Every distinct (item, predicted plan) combination was flown once in a fresh SITL
+at $20\times$ speed-up, yielding 173 unique flights (mean 4.3\,s wall time per flight).
+
+%======================================================================
+\section{Results}
+%======================================================================
+
+\begin{table*}[t]
+\centering
+\caption{Blind \texttt{onay3} results (500 items, 200 minimal pairs, 140 gold-reject items).
+Neural rows: mean of three seeds. Zero-overlap: 182 pairs. Lower is better for WE, NF and RE.}
+\label{tab:main}
+\footnotesize
+\begin{tabular}{@{}llrrrrrrr@{}}
+\toprule
+System & Size & PA & Zero-ovl. PA & Time/cond.\ PA & ESM & WE & NF & RE \\
+\midrule
+BERTurk-v4 teacher (110M) & $\sim$440\,MB & 90.5 & 89.6 & 69.7 & 91.8 & 8.0 & 0.0 & 10.7 \\
+Model-v3 BPE \texttt{int8} (previous round) & 998.5\,KB & 82.7 & 81.0 & 42.4 & 89.0 & 8.8 & 1.3 & 6.0 \\
+Model-v3 Ek2 \texttt{int8} (previous round) & 984.6\,KB & 83.7 & 82.1 & 42.4 & 89.1 & 9.3 & 1.9 & 7.1 \\
+\textbf{Model-v4 BPE \texttt{int8}} & 1007.9\,KB & \textbf{91.0} & \textbf{90.1} & \textbf{78.8} & 93.9 & 5.5 & 1.3 & 6.2 \\
+\textbf{Model-v4 Ek2 \texttt{int8}} & 993.9\,KB & 90.8 & 89.9 & 72.7 & 93.5 & 5.8 & 0.0 & 8.1 \\
+\midrule
+Kural-v2 (previous round) & -- & 98.5 & 98.4 & 97.0 & 96.6 & 2.8 & 0.0 & 8.6 \\
+\textbf{Kural-v3} & -- & 99.0 & 98.9 & 97.0 & 98.2 & \textbf{1.4} & 0.0 & \textbf{3.6} \\
+\textbf{Melez-v3 Ek2 \texttt{int8}} ($\tau{=}0.55$) & rules + 993.9\,KB & \textbf{99.5} & \textbf{99.5} & 97.0 & \textbf{98.5} & 1.5 & 0.0 & 4.0 \\
+Melez-v3 Ek2, gate disabled (ablation) & rules + 993.9\,KB & 98.7 & 98.5 & 97.0 & 96.9 & 3.1 & 0.0 & 9.5 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\textbf{Main results.} Table~\ref{tab:main} summarizes \texttt{onay3}. Both sub-1\,MiB students
+improve significantly over the previous round in all six seeds (BPE: +8.3 points on average, with
+seed-level 95\% intervals entirely above zero, e.g.\ +9.0 [+5.0, +13.5]). The gain is concentrated
+in the time-and-condition category, the previous bottleneck (42.4\%$\rightarrow$78.8\% for BPE).
+Both students exceed the 110M-parameter teacher in PA and on the zero-overlap subset, and are safer
+(WE 5.5--5.8\% vs.\ 8.0\%; RE 6.2--8.1\% vs.\ 10.7\%); the Ek2 student has no negation flips in any
+seed. Quantization costs 0.00 points for BPE and 0.17 points for Ek2.
+
+The rule parser reaches 99.0\% PA (198/200 pairs) and halves wrong execution relative to its
+predecessor (2.8\%$\rightarrow$1.4\%), while reject execution drops from 8.6\% to 3.6\%; executions
+of commands with unknown or deictic places drop from 25.0\% to 0.0\%. The gated hybrid reaches
+99.5\% (199/200 in all three seeds) with 0.0\% NF. Disabling the safety gate lowers PA to 98.7\% and
+more than doubles both WE (3.1\%) and RE (9.5\%), showing that the gate improves accuracy and
+safety simultaneously. The PA difference between the hybrid and the rule parser is a single pair
+(95\% interval [0.0, +1.5]); the standalone rule parser remains preferable when the lowest reject
+execution is required.
+
+\begin{table}[t]
+\centering
+\caption{Pair accuracy (\%) by suffix category on \texttt{onay3} (BERTurk: v4 teacher;
+M4: Model-v4 \texttt{int8}).}
+\label{tab:cat}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Category & BERTurk & M4-BPE & M4-Ek2 & Kural-v3 & Melez-v3 \\
+\midrule
+Case & 94.1 & 94.1 & 94.1 & 100.0 & 100.0 \\
+Mood & 93.9 & 91.9 & 89.9 & 100.0 & 100.0 \\
+Negation & 97.1 & 90.2 & 98.0 & 97.1 & 100.0 \\
+Number/measure & 93.9 & 93.9 & 93.9 & 100.0 & 100.0 \\
+Question & 93.9 & 97.0 & 96.0 & 100.0 & 100.0 \\
+Time/condition & 69.7 & 78.8 & 72.7 & 97.0 & 97.0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Categories and ablations.} Table~\ref{tab:cat} shows that the remaining neural errors are
+dominated by time-and-condition plans; error analysis attributes most of them to a dropped third
+step in three-step chains combining \tr{-(y)IncA} and \tr{-(y)Ip} (\tr{kalkınca seraya yaklaşıp
+fotoğraf çek} \gl{once you take off, approach the greenhouse and take a photo}). Removing the
+character-suffix module from the Ek2 student lowers PA from 90.8\% to 89.0\%, raises negation
+flips from 0.0\% to 1.9\% and corrupted-suffix execution from 15.0\% to 20.0\%. Removing
+distillation lowers PA by 0.8 points but changes accuracy on seen long, reordered sentences by
+28.2 points (65.4\%$\rightarrow$93.6\%).
+
+\begin{table}[t]
+\centering
+\caption{C99 runtime on \texttt{onay3} (500 items). Latency on x86-64 is measured; MCU latencies
+are analytic estimates from measured MAC counts for a 240\,MHz ESP32-S3 and a 480\,MHz Cortex-M7,
+not board measurements.}
+\label{tab:mcu}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+ & Model-v4 BPE & Model-v4 Ek2 \\
+\midrule
+Total Flash (model + code) & 1014.1\,KB & 1000.2\,KB \\
+Static SRAM, no \texttt{malloc} & 183.3\,KB & 183.3\,KB \\
+C99 plan = PyTorch plan & 500/500 & 500/500 \\
+Max.\ abs.\ logit difference & $1.14{\times}10^{-5}$ & $1.81{\times}10^{-5}$ \\
+Pure-C tokenizer, identical IDs & 500/500 & 366/500 \\
+Mean MACs per command & 8.39\,M & 7.87\,M \\
+x86-64 scalar, mean / p95 & 4.78 / 7.58\,ms & 4.31 / 6.62\,ms \\
+ESP32-S3, SIMD / scalar (est.) & 14.0 / 69.9\,ms & 13.1 / 65.5\,ms \\
+Cortex-M7, CMSIS-NN (est.) & 5.8\,ms & 5.5\,ms \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{MCU runtime.} Table~\ref{tab:mcu} reports the C99 engine. Both models fit in 1\,MiB of Flash
+together with the code and need 183.3\,KB of static SRAM. The runtime reproduces every PyTorch plan;
+with the pure-C tokenizer, BPE matches token IDs exactly (500/500), whereas the morpheme tokenizer
+matches 366/500 and its PA drops from 90.0\% to 87.0\% for the evaluated seed.
+
+\begin{table}[t]
+\centering
+\caption{SITL flight validation on 100 stratified \texttt{onay3} items (36 pairs, 38 gold-reject
+items, 173 unique flights).}
+\label{tab:sitl}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+System & Pair & Item & Time/cond. & Reject$\rightarrow$cmd \\
+\midrule
+Gold (oracle) & 36/36 & 100/100 & 6/6 & 0/38 \\
+Model-v3 Ek2 \texttt{int8} & 32/36 & 91/100 & 3/6 & 4/38 \\
+Model-v4 BPE \texttt{int8} & 34/36 & 94/100 & 5/6 & 4/38 \\
+Model-v4 Ek2 \texttt{int8} & 35/36 & 95/100 & 6/6 & 4/38 \\
+Kural-v3 & \textbf{36/36} & \textbf{97/100} & \textbf{6/6} & \textbf{3/38} \\
+Melez-v3 Ek2 \texttt{int8} & \textbf{36/36} & 96/100 & \textbf{6/6} & 4/38 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Flight validation.} Table~\ref{tab:sitl} confirms the offline ranking physically. Gold plans
+pass all predicates, so the executor and predicates do not themselves produce failures. The rule
+parser and the hybrid achieve 36/36 physical pairs, and the 1\,MiB Ek2 student 35/36, including all
+six time-and-condition pairs.
+
+%======================================================================
+\section{Discussion and Limitations}
+%======================================================================
+
+\textbf{Why rules still lead.} With a closed schema and a closed place lexicon, explicit
+morphological rules generalize to the blind set almost perfectly, whereas the neural model must
+learn suffix interactions from synthetic data. The neural model nevertheless matters: it recovers
+unseen phrasings (e.g.\ an idiomatic \tr{video kaydına gir} \gl{start recording}) where the rules
+abstain, and the safety gate confines it to cases the rules mark as safe to delegate.
+
+\textbf{Remaining risks.} The rule parser still executed 5 of 140 gold-reject items: question
+particles truncated to one letter (\tr{dron kalksın m.}) and contradictions joined by \tr{ama}
+\gl{but}. In SITL, a hold command stops a vehicle moving at 7\,m/s only after about 13\,m (BRAKE),
+so speed limits must accompany \act{BEKLE} in deployment.
+
+\textbf{Limitations.} (i) The blind set was authored by an isolated language-model agent rather
+than by human UAV operators, and training data are synthetic; tests with real operators and speech
+recognition output remain future work. (ii) MCU latencies are analytic estimates; on-board
+measurement on an ESP32-S3 or Cortex-M7 is pending. (iii) SITL runs used default parameters without
+wind or sensor noise; the virtual camera validates ArduPilot's camera state machine, not images.
+(iv) Plans are limited to three steps, and conditions requiring telemetry monitoring are rejected
+by design.
+
+%======================================================================
+\section{Conclusion}
+%======================================================================
+
+We presented an offline Turkish UAV command parser in which a single suffix can invert the
+intended motion. A 961,616-parameter \texttt{int8} model under 1\,MiB matches and slightly exceeds
+a 110M-parameter teacher on a frozen blind set while executing fewer wrong plans; a morphology-aware
+rule parser with a safety lock reaches 99.0\%, and a hybrid that never overrides locked rejections
+reaches 99.5\% with no negation flips. A zero-allocation C99 runtime reproduces the model exactly,
+and SITL flights confirm the offline ranking physically. Code, data, frozen digests and flight
+records are publicly available.\footnote{\url{https://github.com/savastakan/tr-dron-ek}}
+
+\bibliographystyle{IEEEtran}
+\bibliography{refs}
+
+\end{document}
